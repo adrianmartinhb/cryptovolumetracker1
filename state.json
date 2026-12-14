@@ -1,3 +1,102 @@
 {
-  "tokens": {}
+  "tokens": {
+    "5w3wVdJaESaJKyLmStM6Hv9UyUkmZ1b9DLQquAqqpump": {
+      "t": "2026-12-14T15:06Z",
+      "symbol": "SID",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "5x6WneWRWQ3gVFUC74p4XEpEgGScAXGKhXH4jFEkJERw"
+    },
+    "7vfCXTUXx5WJV5JADk17DUJ4ksgau7utNKj4b963voxs": {
+      "t": "2026-12-14T15:06Z",
+      "symbol": "WETH",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "HktfL7iwGKT5QHjywQkcDnZXScoh811k7akrMZJkCcEF"
+    },
+    "SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb": {
+      "t": "2026-12-14T15:06Z",
+      "symbol": "SPCX",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza"
+    },
+    "A7bdiYdS5GjqGFtxf17ppRHtDKPkkRqbKtR27dxvQXaS": {
+      "t": "2026-12-14T15:06Z",
+      "symbol": "ZEC",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C"
+    },
+    "GJAFwWjJ3vnTsrQVabjBVK2TYB1YtRCQXRDfDgUnpump": {
+      "t": "2026-12-14T15:06Z",
+      "symbol": "ACT",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "B4PHSkL6CeZbxVqm1aUPQuVpc5ERFcaZj7u9dhtphmVX"
+    },
+    "4k3Dyjzvzp8eMZWUXbBCjEvwSkkk59S5iCNLY3QrkX6R": {
+      "t": "2026-12-14T15:06Z",
+      "symbol": "RAY",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "2AXXcN6oN9bBT5owwmTH53C7QHUXvhLeu718Kqt8rvY2"
+    },
+    "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump": {
+      "t": "2026-12-14T15:06Z",
+      "symbol": "JOB",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8"
+    },
+    "6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN": {
+      "t": "2026-12-14T15:06Z",
+      "symbol": "TRUMP",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9"
+    },
+    "27G8MtK7VtTcCHkpASjSDdkWWYfoqT6ggEuKidVJidD4": {
+      "t": "2026-12-14T15:06Z",
+      "symbol": "JLP",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "6NUiVmsNjsi4AfsMsEiaezsaV9N4N1ZrD4jEnuWNRvyb"
+    },
+    "MUxEsUKSMACyw5fZf68wxf5FLnZVhtU9CwH8uNNGay1": {
+      "t": "2026-12-14T15:06Z",
+      "symbol": "MU",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "13MEx6gjRadJNUdmToaGSzgeWHLH7FzScUQS9Mc5nYF5"
+    },
+    "J6pQQ3FAcJQeWPPGppWRb4nM8jU3wLyYbRrLh7feMfvd": {
+      "t": "2026-12-14T15:06Z",
+      "symbol": "2Z",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "5Guq7ooZFtNju48kVNRzCVJmE9erW4DPcTQyrAk3z4UE"
+    },
+    "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM": {
+      "t": "2026-12-14T15:06Z",
+      "symbol": "CLAUDIA",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr"
+    },
+    "98sMhvDwXj1RQi5c5Mndm3vPe9cBqPrbLaufMXFNMh5g": {
+      "t": "2026-12-14T15:06Z",
+      "symbol": "HYPE",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "6oQ9wVex4mKZti2GsGCfD8FWTMMC9PLQkztRU5cd6MK8"
+    },
+    "SKHYhSjuRWHgikq8eRKbtBbpABgJSkd7ytQV14i9EQ3": {
+      "t": "2026-12-14T15:06Z",
+      "symbol": "SKHY",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "DPAU7wDyMXDgNAfzQYMfyNqmTjzcoRsSPA2LeGH71hgi"
+    }
+  }
 }
