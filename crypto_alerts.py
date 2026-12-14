@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """
-Solana Volume Surge Alerts (standalone): scans Solana trending pools via
-GeckoTerminal, cross-checks on DexScreener, sends short alerts to Telegram,
-and logs alert history to CSV and (optionally) Google Sheets. No AI involved.
+Crypto Volume Surge Alerts (standalone): scans Solana, BNB Chain, Ethereum,
+and Robinhood Chain trending pools via GeckoTerminal, cross-checks on
+DexScreener, sends short alerts to Telegram, and logs alert history to CSV
+and (optionally) Google Sheets. No AI involved.
 
 Usage:
     python3 crypto_alerts.py --dry-run          # scan once, print alerts, send/save nothing
@@ -33,15 +34,22 @@ from pathlib import Path
 BASE_DIR = Path(__file__).resolve().parent
 LOCAL_CONFIG_FILE = BASE_DIR / "config.json"
 
+NETWORK_INFO = {
+    "solana": {"label": "Solana", "dex": "solana"},
+    "bsc": {"label": "BNB Chain", "dex": "bsc"},
+    "eth": {"label": "Ethereum", "dex": "ethereum"},
+    "robinhood": {"label": "Robinhood Chain", "dex": "robinhood"},
+}
+
 # ----------------------------------------------------------------------------
 # CONFIG: edit here, or put overrides in a JSON file (see --config).
 # ----------------------------------------------------------------------------
 CONFIG = {
-    "network": "solana",              # Solana only
+    "networks": ["solana", "bsc", "eth", "robinhood"],  # GeckoTerminal network IDs
     "scan_interval_minutes": 15,      # used by --loop
-    "gecko_pages": 2,                 # pages of trending pools per duration
+    "gecko_pages": 1,                 # top 20 trending pools per duration (8 calls across 4 chains)
     "gecko_durations": ["5m", "1h"],  # trending windows to pull
-    "request_gap_seconds": 2.0,       # at most ~1 GeckoTerminal request / 2s
+    "request_gap_seconds": 6.5,       # stays safely under GeckoTerminal's ~10 req/min burst limit
 
     # Volume surge rule
     "min_pool_age_hours": 6,          # pool must be at least this old
@@ -160,40 +168,71 @@ def http_request(method, url, params=None, headers=None, form_data=None, json_bo
 # ----------------------------------------------------------------------------
 # GeckoTerminal
 # ----------------------------------------------------------------------------
+def network_label(network):
+    info = NETWORK_INFO.get(network)
+    return info["label"] if info else network.upper()
+
+
+def dex_chain_slug(network):
+    info = NETWORK_INFO.get(network)
+    return info["dex"] if info else network
+
+
+def norm_addr(addr):
+    s = str(addr or "")
+    return s.lower() if s.startswith("0x") or s.startswith("0X") else s
+
+
+def is_already_alerted(state_tokens, network, token):
+    tok = norm_addr(token)
+    if f"{network}:{tok}" in state_tokens:
+        return True
+    # Backwards-compatible check for legacy bare Solana keys in state.json
+    if network == "solana" and token in state_tokens:
+        return True
+    return False
+
+
+def make_state_key(network, token):
+    tok = norm_addr(token)
+    return token if network == "solana" else f"{network}:{tok}"
+
+
 def gecko_get(path, cfg):
-    """GET with a polite gap between calls and one retry on rate limit."""
+    """GET with a polite gap between calls and retries on rate limit."""
     global _last_gecko_call
-    for attempt in range(2):
+    for attempt in range(3):
         wait = cfg["request_gap_seconds"] - (time.time() - _last_gecko_call)
         if wait > 0:
             time.sleep(wait)
         _last_gecko_call = time.time()
         status, raw = http_request("GET", GECKO + path, timeout=25)
-        if status == 429 and attempt == 0:
-            log("GeckoTerminal rate limit hit, waiting 20s")
-            time.sleep(20)
+        if status == 429 and attempt < 2:
+            backoff = 25 * (attempt + 1)
+            log(f"GeckoTerminal rate limit hit, waiting {backoff}s")
+            time.sleep(backoff)
             continue
         if status < 200 or status >= 300:
             raise RuntimeError(f"HTTP {status} from GeckoTerminal")
         return json.loads(raw.decode("utf-8"))
-    raise RuntimeError("GeckoTerminal request failed after retry")
+    raise RuntimeError("GeckoTerminal request failed after retries")
 
 
-def fetch_pools(cfg):
-    """Return {pool_address: pool_dict} from the trending lists."""
+def fetch_pools(network, cfg):
+    """Return {pool_address: pool_dict} from the trending lists for one network."""
     pools = {}
     errors = 0
     for duration in cfg["gecko_durations"]:
         for page in range(1, cfg["gecko_pages"] + 1):
             path = (
-                f"/networks/{cfg['network']}/trending_pools"
+                f"/networks/{network}/trending_pools"
                 f"?duration={duration}&include=base_token&page={page}"
             )
             try:
                 data = gecko_get(path, cfg)
             except Exception as exc:  # keep going with whatever else works
                 errors += 1
-                log(f"GeckoTerminal {duration} page {page} failed: {exc}")
+                log(f"GeckoTerminal [{network}] {duration} page {page} failed: {exc}")
                 continue
             tokens = {}
             for inc in data.get("included", []) or []:
@@ -207,6 +246,7 @@ def fetch_pools(cfg):
                 tinfo = tokens.get(tok_id, {})
                 symbol = tinfo.get("symbol") or (a.get("name") or "?").split(" / ")[0]
                 pools[a.get("address")] = {
+                    "chain": network,
                     "pool": a.get("address"),
                     "token": token_addr,
                     "symbol": symbol.strip(),
@@ -220,7 +260,7 @@ def fetch_pools(cfg):
                     "fdv": a.get("fdv_usd"),
                 }
     if errors and not pools:
-        raise RuntimeError("GeckoTerminal returned no data")
+        log(f"GeckoTerminal [{network}] returned no data")
     return pools
 
 
@@ -234,20 +274,21 @@ def pool_age_hours(pool):
 # ----------------------------------------------------------------------------
 # DexScreener cross-check
 # ----------------------------------------------------------------------------
-def dex_lookup(token_addrs, cfg):
-    """Return {token_address: best_pair_dict} (highest liquidity pair)."""
+def dex_lookup(network, token_addrs):
+    """Return {normalized_token_address: best_pair_dict} (highest liquidity pair)."""
     out = {}
+    dex_chain = dex_chain_slug(network)
     addrs = list(token_addrs)
     for i in range(0, len(addrs), 30):
         chunk = addrs[i:i + 30]
-        url = f"{DEXSCREENER}/tokens/v1/{cfg['network']}/{','.join(chunk)}"
+        url = f"{DEXSCREENER}/tokens/v1/{dex_chain}/{','.join(chunk)}"
         try:
             status, raw = http_request("GET", url, timeout=25)
             if status < 200 or status >= 300:
                 raise RuntimeError(f"HTTP {status}")
             pairs = json.loads(raw.decode("utf-8"))
         except Exception as exc:
-            log(f"DexScreener lookup failed: {exc}")
+            log(f"DexScreener [{network}] lookup failed: {exc}")
             continue
         if not isinstance(pairs, list):
             continue
@@ -255,9 +296,10 @@ def dex_lookup(token_addrs, cfg):
             addr = (pair.get("baseToken") or {}).get("address")
             if not addr:
                 continue
+            key = norm_addr(addr)
             liq = to_float((pair.get("liquidity") or {}).get("usd"))
-            if addr not in out or liq > to_float((out[addr].get("liquidity") or {}).get("usd")):
-                out[addr] = pair
+            if key not in out or liq > to_float((out[key].get("liquidity") or {}).get("usd")):
+                out[key] = pair
         time.sleep(0.5)
     return out
 
@@ -300,14 +342,15 @@ def evaluate_surges(pools, cfg):
             flags.append("liquidity near zero")
 
         cand = {
-            "kind": "surge", "token": p["token"], "pool": p["pool"], "symbol": p["symbol"],
+            "kind": "surge", "chain": p["chain"], "token": p["token"], "pool": p["pool"], "symbol": p["symbol"],
             "age": age, "ratio": ratio, "vol1h": p["vol1h"], "vol24h": p["vol24h"],
             "liq": p["liq"], "unique": unique, "buyers": buyers, "sellers": sellers,
             "chg1h": p["chg1h"], "flags": flags,
             "strength": "STRONG" if p["liq"] >= cfg["strong_liquidity_usd"] else "WATCH",
         }
-        if p["token"] not in best or cand["vol1h"] > best[p["token"]]["vol1h"]:
-            best[p["token"]] = cand
+        tok_key = norm_addr(p["token"])
+        if tok_key not in best or cand["vol1h"] > best[tok_key]["vol1h"]:
+            best[tok_key] = cand
     return list(best.values())
 
 
@@ -379,7 +422,7 @@ def evaluate_chatter(pools, already, cfg, bearer):
         if today >= cfg["x_min_today_count"] and multiple >= cfg["x_spike_multiple"]:
             flood = multiple >= cfg["x_flood_multiple"]
             found.append({
-                "kind": "chatter", "token": p["token"], "pool": p["pool"], "symbol": p["symbol"],
+                "kind": "chatter", "chain": p["chain"], "token": p["token"], "pool": p["pool"], "symbol": p["symbol"],
                 "today": today, "avg": avg, "multiple": multiple, "liq": p["liq"],
                 "vol1h": p["vol1h"], "vol24h": p["vol24h"], "age": pool_age_hours(p),
                 "flags": ["huge jump, may be a call-group flood"] if flood else [],
@@ -406,14 +449,16 @@ def age_text(h):
 
 
 def dex_url_for(c):
-    return ((c.get("pair") or {}).get("url")) or f"https://dexscreener.com/solana/{c['pool']}"
+    dex_chain = dex_chain_slug(c.get("chain", "solana"))
+    return ((c.get("pair") or {}).get("url")) or f"https://dexscreener.com/{dex_chain}/{c['pool']}"
 
 
 def build_message(c, pair):
-    link = (pair or {}).get("url") or f"https://dexscreener.com/solana/{c['pool']}"
+    chain_name = network_label(c.get("chain", "solana"))
+    link = (pair or {}).get("url") or dex_url_for(c)
     tag = "" if c["strength"] == "STRONG" else " (watch only, thin liquidity)"
     if c["kind"] == "surge":
-        head = f"{c['symbol']}, Solana: volume surge{tag}"
+        head = f"{c['symbol']}, {chain_name}: volume surge{tag}"
         why = (
             f"1h vol {money(c['vol1h'])} = {c['ratio']:.1f}x normal pace. "
             f"Liq {money(c['liq'])}, pool age {age_text(c['age'])}, "
@@ -423,7 +468,7 @@ def build_message(c, pair):
             why += f", price 1h {to_float(c['chg1h']):+.0f}%"
     else:
         label = "chatter up (possible call-group flood)" if c.get("flood") else "X chatter spike"
-        head = f"{c['symbol']}, Solana: {label}{tag}"
+        head = f"{c['symbol']}, {chain_name}: {label}{tag}"
         why = (
             f"X posts today {c['today']} vs {c['avg']:.0f}/day average ({c['multiple']:.1f}x). "
             f"Liq {money(c['liq'])}, 1h vol {money(c['vol1h'])}"
@@ -523,11 +568,12 @@ def log_alerts_to_spreadsheet(alerts, csv_path, sheet_webhook_url=""):
         ratio_val = f"{c['ratio']:.2f}x" if "ratio" in c else (f"{c['multiple']:.1f}x" if "multiple" in c else "N/A")
         bs = f"{c['buyers']:.0f}/{c['sellers']:.0f}" if "buyers" in c else "N/A"
         traders = int(round(c["unique"])) if "unique" in c else ""
+        chain_name = network_label(c.get("chain", "solana"))
         rows.append([
             now_str,
             c["strength"],
             c["symbol"],
-            c["kind"],
+            f"{chain_name} - {c['kind']}",
             round(to_float(c.get("vol1h")), 2),
             ratio_val,
             round(to_float(c.get("vol24h")), 2),
@@ -596,51 +642,69 @@ def scan_once(cfg, dry_run):
     sheet_url = get_secret(["GOOGLE_SHEET_WEBHOOK_URL"], ["google_sheet_webhook_url"], local_cfg)
     bearer = get_secret(["X_BEARER_TOKEN"], ["x_bearer_token"], local_cfg)
 
+    networks = cfg.get("networks") or ([cfg["network"]] if cfg.get("network") else ["solana"])
     state_path = resolve_path(cfg["state_file"])
     csv_path = resolve_path(cfg["csv_file"])
     state = load_state(state_path)
-    log(f"Scan started ({len(state['tokens'])} tokens already alerted)")
+    log(f"Scan started across {', '.join(networks)} ({len(state['tokens'])} tokens already alerted)")
 
-    pools = fetch_pools(cfg)
-    log(f"GeckoTerminal: {len(pools)} trending pools")
-
-    candidates = evaluate_surges(pools, cfg)
-    log(f"Volume surge candidates: {len(candidates)}")
-
-    surge_tokens = {c["token"] for c in candidates}
-    if bearer:
-        chatter = evaluate_chatter(pools, set(state["tokens"]) | surge_tokens, cfg, bearer)
-        log(f"X chatter candidates: {len(chatter)}")
-        candidates += chatter
-    else:
+    if not bearer:
         log("X_BEARER_TOKEN not set: skipping X chatter check (volume surges only)")
 
-    # Never re-alert a token already in state; skip dead-liquidity tokens.
-    fresh = [
-        c for c in candidates
-        if c["token"] not in state["tokens"] and c["liq"] >= cfg["near_zero_liquidity_usd"]
-    ]
-    log(f"New (not yet alerted) candidates: {len(fresh)}")
-    if not fresh:
-        return 0
-
-    # DexScreener cross-check + chart link
-    dex = dex_lookup([c["token"] for c in fresh], cfg)
+    total_pools = 0
     final = []
-    for c in fresh:
-        pair = dex.get(c["token"])
-        c["pair"] = pair
-        if pair:
-            dliq = to_float((pair.get("liquidity") or {}).get("usd"))
-            dvol = to_float((pair.get("volume") or {}).get("h1"))
-            if dliq < cfg["min_liquidity_usd"]:
-                log(f"Dropped {c['symbol']}: DexScreener liquidity {money(dliq)} is below the minimum")
-                continue
-            if c["kind"] == "surge" and dvol and dvol < 0.5 * c["vol1h"]:
-                c["dex_note"] = f"Note: DexScreener shows lower 1h vol ({money(dvol)}), double-check"
-        else:
-            c["dex_note"] = "Note: not found on DexScreener, double-check"
-        final.append(c)
+    for network in networks:
+        pools = fetch_pools(network, cfg)
+        total_pools += len(pools)
+        log(f"GeckoTerminal [{network}]: {len(pools)} trending pools")
+        if not pools:
+            continue
+
+        candidates = evaluate_surges(pools, cfg)
+        log(f"[{network}] Volume surge candidates: {len(candidates)}")
+
+        surge_tokens = {norm_addr(c["token"]) for c in candidates}
+        if bearer:
+            already = {
+                norm_addr(p["token"]) for p in pools.values()
+                if is_already_alerted(state["tokens"], network, p["token"])
+            } | surge_tokens
+            chatter = evaluate_chatter(pools, already, cfg, bearer)
+            log(f"[{network}] X chatter candidates: {len(chatter)}")
+            candidates += chatter
+
+        # Never re-alert a token already in state; skip dead-liquidity tokens.
+        fresh = [
+            c for c in candidates
+            if not is_already_alerted(state["tokens"], network, c["token"])
+            and c["liq"] >= cfg["near_zero_liquidity_usd"]
+        ]
+        log(f"[{network}] New (not yet alerted) candidates: {len(fresh)}")
+        if not fresh:
+            continue
+
+        # DexScreener cross-check + chart link
+        dex = dex_lookup(network, [c["token"] for c in fresh])
+        for c in fresh:
+            pair = dex.get(norm_addr(c["token"]))
+            c["pair"] = pair
+            if pair:
+                dliq = to_float((pair.get("liquidity") or {}).get("usd"))
+                dvol = to_float((pair.get("volume") or {}).get("h1"))
+                if dliq < cfg["min_liquidity_usd"]:
+                    log(f"Dropped {c['symbol']} [{network}]: DexScreener liquidity {money(dliq)} is below the minimum")
+                    continue
+                if c["kind"] == "surge" and dvol and dvol < 0.5 * c["vol1h"]:
+                    c["dex_note"] = f"Note: DexScreener shows lower 1h vol ({money(dvol)}), double-check"
+            else:
+                c["dex_note"] = "Note: not found on DexScreener, double-check"
+            final.append(c)
+
+    if total_pools == 0:
+        raise RuntimeError("GeckoTerminal returned no data across any network")
+    if not final:
+        log("Scan finished: 0 alert(s) to send")
+        return 0
 
     sent_alerts = []
     for c in final:
@@ -652,18 +716,19 @@ def scan_once(cfg, dry_run):
             sent_alerts.append(c)
             continue
         if send_telegram(msg, tg_token, tg_chats):
-            state["tokens"][c["token"]] = {
+            skey = make_state_key(c["chain"], c["token"])
+            state["tokens"][skey] = {
                 "t": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ"),
                 "symbol": c["symbol"],
-                "chain": cfg["network"],
+                "chain": c["chain"],
                 "trigger": c["kind"],
                 "pool": c["pool"],
             }
             save_state(state_path, state)  # save after each so a crash can't re-alert
             sent_alerts.append(c)
-            log(f"Alert sent: {c['symbol']} ({c['token']})")
+            log(f"Alert sent: {c['symbol']} [{c['chain']}] ({c['token']})")
         else:
-            log(f"Alert NOT sent for {c['symbol']}; will retry next scan")
+            log(f"Alert NOT sent for {c['symbol']} [{c['chain']}]; will retry next scan")
 
     if dry_run:
         print("-" * 60)
@@ -675,7 +740,7 @@ def scan_once(cfg, dry_run):
 
 
 def main():
-    ap = argparse.ArgumentParser(description="Solana volume surge alerts to Telegram + CSV/Google Sheets")
+    ap = argparse.ArgumentParser(description="Multi-chain volume surge alerts to Telegram + CSV/Google Sheets")
     ap.add_argument("--loop", action="store_true", help="scan every scan_interval_minutes, forever")
     ap.add_argument("--dry-run", action="store_true", help="print alerts instead of sending; state/CSV unchanged")
     ap.add_argument("--config", help="path to a JSON file overriding CONFIG values")
