@@ -944,6 +944,20 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x02f9e08e5fd2f618f63c618a1dbdf91aab5561df"
+    },
+    "eth:0xcacd6fd266af91b8aed52accc382b4e165586e29": {
+      "t": "2026-12-15T23:41Z",
+      "symbol": "frxUSD",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x9edf5d6cec09a3c4886993b7b341d1a0a82ac668a6dfbb097cbb19cf6652d9c4"
+    },
+    "robinhood:0x9fae5c14252275bea63cb5bcaac9793cd87c1e18": {
+      "t": "2026-12-15T23:41Z",
+      "symbol": "CLAWDE",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x2843b33f042108d22423760e183522b9832a06ac0ffa6a27e60626e4c00a4bc8"
     }
   }
 }
