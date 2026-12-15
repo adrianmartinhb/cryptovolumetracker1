@@ -398,6 +398,34 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0xbfeb2e8adc8ad18878cb4c625e24030b9671e44d"
+    },
+    "HzwqbKZw8HxMN6bF2yFZNrht3c2iXXzpKcFu7uBEDKtr": {
+      "t": "2026-12-15T15:41Z",
+      "symbol": "EURC",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "ArisQNcbjXPJD7RgPRvysatX3xcfHPTbcTkfD8kDoZ9i"
+    },
+    "bsc:0x7c8217517ed4711fe2deccdfeffe8d906b9ae11f": {
+      "t": "2026-12-15T15:41Z",
+      "symbol": "BLESS",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x49986efbeedea3ab962ca95caf86919860ecc9db"
+    },
+    "eth:0x57e114b691db790c35207b2e685d4a43181e6061": {
+      "t": "2026-12-15T15:41Z",
+      "symbol": "ENA",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x8c52de694f5a4ce27ea85fe4bc47e08d22c5dfb5f9b38b2a63765ed52cd3b147"
+    },
+    "eth:0x8881562783028f5c1bcb985d2283d5e170d88888": {
+      "t": "2026-12-15T15:41Z",
+      "symbol": "SHFL",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xd0a4c8a1a14530c7c9efdad0ba37e8cf4204d230"
     }
   }
 }
