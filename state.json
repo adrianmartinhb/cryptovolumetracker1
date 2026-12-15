@@ -811,6 +811,20 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x56fc29b86900aa0afa6e20b020429bffba1105cfb45070492c67529b46eb48c1"
+    },
+    "58QyXQ1UDgHh64EiTsCeevVM9cLPqBDNf3qZE6EdfUhZ": {
+      "t": "2026-12-15T21:11Z",
+      "symbol": "FRONTIER",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "FCiJLAZd28MNbSFTCqkBR1iFWcngutemqePio8wqFE44"
+    },
+    "bsc:0x0a8d6c86e1bce73fe4d0bd531e1a567306836ea5": {
+      "t": "2026-12-15T21:11Z",
+      "symbol": "COAI",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x778121b464151fe5d931587c457e48fcaaa0dc7a"
     }
   }
 }
