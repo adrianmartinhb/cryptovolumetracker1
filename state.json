@@ -685,6 +685,20 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0xe5625cdb5e195c429c82ecc657e524daa7737b67"
+    },
+    "DezXAZ8z7PnrnRJjz3wXBoRgixCa6xjnB7YaB1pPB263": {
+      "t": "2026-12-15T18:56Z",
+      "symbol": "Bonk",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777"
+    },
+    "robinhood:0xc0e6a1e1e37129b839ac8ec12a24ceedaf2b13f7": {
+      "t": "2026-12-15T18:56Z",
+      "symbol": "STARSHIP",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0xa6b95bdac38e3a13e714c4e98115531d8da7541f068b7a78b6b27268a65da179"
     }
   }
 }
