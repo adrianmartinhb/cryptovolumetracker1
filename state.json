@@ -699,6 +699,13 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0xa6b95bdac38e3a13e714c4e98115531d8da7541f068b7a78b6b27268a65da179"
+    },
+    "ANvsL4A6tJKAXJsPg7XVSHQA7KYmFcpW42jPuhVtpump": {
+      "t": "2026-12-15T19:11Z",
+      "symbol": "Slingoor",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "8ymFvPheU5TEyd7bqsDFJQKGVMrZUv4WnHPeTTNTBaSn"
     }
   }
 }
