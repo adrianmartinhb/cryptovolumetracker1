@@ -531,6 +531,41 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x6af632b8235f1a9d95a816f7a4090736346b763a8ab4e8327017aaae72d0d1d2"
+    },
+    "AMC1qwR9KhiyrQBRPrxnfo4JfMeMZqEBvt5tgTytNNoc": {
+      "t": "2026-12-15T17:11Z",
+      "symbol": "AMC",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "Crq38vJWRE7tB4iABufAATTh6QUKaidQtMDueiJkGoX4"
+    },
+    "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump": {
+      "t": "2026-12-15T17:11Z",
+      "symbol": "Punch",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq"
+    },
+    "bsc:0x8d0d000ee44948fc98c9b98a4fa4921476f08b0d": {
+      "t": "2026-12-15T17:11Z",
+      "symbol": "USD1",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x4a3218606af9b4728a9f187e1c1a8c07fbc172a9"
+    },
+    "bsc:0xda7ad9dea9397cffddae2f8a052b82f1484252b3": {
+      "t": "2026-12-15T17:11Z",
+      "symbol": "RIVER",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x35c765765132d9ba94063a26d5eab98e9f005354b614d0e3f58ba1e7dc08a679"
+    },
+    "robinhood:0xfe09fb328be1c286b4f597ed34764b7472ae72c5": {
+      "t": "2026-12-15T17:11Z",
+      "symbol": "OPENAIx1L",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x9fc198dc34217e98cd95d0fb93641810182ae002226d2d9701b57680d552374c"
     }
   }
 }
