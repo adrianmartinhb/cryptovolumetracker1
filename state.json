@@ -328,6 +328,76 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0x654e4143e82a5824445ade0824351c2a9acd95a8"
+    },
+    "jUHnqmxj37DbcVG8JWkvK5su7rhPciEGdM6x68spump": {
+      "t": "2026-12-15T15:26Z",
+      "symbol": "USOV",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "DR76AYKYsbPCT4pv3UCxagWJHFt3UnQaTHa7DaaiXT88"
+    },
+    "2M8yDmEvCNyixbJBGv6M7yU5jyKESipixQVZgFqspump": {
+      "t": "2026-12-15T15:26Z",
+      "symbol": "USOV",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "Gs5VMXdsQNa3MQGefmyZYSgXvGbQdBqbMuHAzERUjWsT"
+    },
+    "8x5VqbHA8D7NkD52uNuS5nnt3PwA8pLD34ymskeSo2Wn": {
+      "t": "2026-12-15T15:26Z",
+      "symbol": "ZEREBRO",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "3sjNoCnkkhWPVXYGDtem8rCciHSGc9jSFZuUAzKbvRVp"
+    },
+    "BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump": {
+      "t": "2026-12-15T15:26Z",
+      "symbol": "RUNE",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "6HBK5YMfFKVDSK2TYwUu2wXdKiZp5eHitpVbpT79t9gQ"
+    },
+    "bsc:0x9123400446a56176eb1b6be9ee5cf703e409f492": {
+      "t": "2026-12-15T15:26Z",
+      "symbol": "TRADOOR",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x924e62a3689e7b94f397e61ac796dabfea32e93b"
+    },
+    "eth:0xa038a26bf960451b8ce75ec4c92013c6307f8e4e": {
+      "t": "2026-12-15T15:26Z",
+      "symbol": "GDLR",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xdbf919d8a1276be708736527045b1610df27319f"
+    },
+    "eth:0x0b57b7333c43fe900d17a81bddc67c88c825afd6": {
+      "t": "2026-12-15T15:26Z",
+      "symbol": "SDLR",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x32b16ffa899ac5fd40d798abbafb4ee59de88fb1"
+    },
+    "robinhood:0x80e10255a83b257f5a8674d363f547842aa53b8e": {
+      "t": "2026-12-15T15:26Z",
+      "symbol": "TTEQ",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x59848647aff854d7ea97a9ff955653da178e8677"
+    },
+    "robinhood:0x86923f96303d656e4aa86d9d42d1e57ad2023fdc": {
+      "t": "2026-12-15T15:26Z",
+      "symbol": "AMD",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0xe6e17efdbdd916526293cf1b509171be4ffb04f47c4a5fe1a7367acdaa6ffd82"
+    },
+    "robinhood:0xc0d6457c16cc70d6790dd43521c899c87ce02f35": {
+      "t": "2026-12-15T15:26Z",
+      "symbol": "META",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0xbfeb2e8adc8ad18878cb4c625e24030b9671e44d"
     }
   }
 }
