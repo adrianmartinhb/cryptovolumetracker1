@@ -783,6 +783,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x48958606147d932771993202dc0f129af9b4abb16e4c2fb546392d791755385c"
+    },
+    "eth:0x19640000000ba88d36206beb10d0e86011c8d08c": {
+      "t": "2026-12-15T20:26Z",
+      "symbol": "RALLY",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xd6951c4cf75cba4b29efb80c0a53cb9d61abc8f07d2120d2b6138d8b8e7a6a20"
     }
   }
 }
