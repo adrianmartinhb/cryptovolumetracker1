@@ -629,6 +629,62 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x7f51bbf34156ba802deb0e38b7671dc4fa32041d"
+    },
+    "DJTu7vi8norVzdVAffgvb39VP7wjKeTsgaMBJrzfxvoF": {
+      "t": "2026-12-15T18:26Z",
+      "symbol": "DJT",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "7gkB2D1SqhUYgKrSpDU5cma4tK9efijHouYituABdJcG"
+    },
+    "BLVxek8YMXUQhcKmMvrFTrzh5FXg8ec88Crp6otEaCMf": {
+      "t": "2026-12-15T18:26Z",
+      "symbol": "BELIEVE",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "BJsSymifLkwUq8r3KMSiFH6t5JbLLBd1VJDgzD7qYNxF"
+    },
+    "CARDSccUMFKoPRZxt5vt3ksUbxEFEcnZ3H2pd3dKxYjp": {
+      "t": "2026-12-15T18:26Z",
+      "symbol": "CARDS",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "HnhpJPJgBG2KwniMTNW8cVBHvk1hFog3RC3kjnyc23tD"
+    },
+    "bsc:0x40b8129b786d766267a7a118cf8c07e31cdb6fde": {
+      "t": "2026-12-15T18:26Z",
+      "symbol": "UB",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x916f992df86795f24de6c268cfb9031fbb1155da"
+    },
+    "bsc:0x6bdcce4a559076e37755a78ce0c06214e59e4444": {
+      "t": "2026-12-15T18:26Z",
+      "symbol": "B",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x0f0cf38f67ed6fb00881cdb815e25441f7f022e0"
+    },
+    "eth:0xcccccccccc33d538dbc2ee4feab0a7a1ff4e8a94": {
+      "t": "2026-12-15T18:26Z",
+      "symbol": "CFG",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x267d01a3b23fe2340482242db5396f7544d36f398862efa591e92a079348cd9c"
+    },
+    "eth:0x6c3ea9036406852006290770bedfcaba0e23a0e8": {
+      "t": "2026-12-15T18:26Z",
+      "symbol": "PYUSD",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xe63e32b2ae40601662f760d6bf5d771057324fbd97784fe1d3717069f7b75d45"
+    },
+    "robinhood:0xd938e7a9dfc827151815f0caa2da82dca01de137": {
+      "t": "2026-12-15T18:26Z",
+      "symbol": "KO",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0xe5625cdb5e195c429c82ecc657e524daa7737b67"
     }
   }
 }
