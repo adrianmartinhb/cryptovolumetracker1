@@ -727,6 +727,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x6c3a1933a14627e3abadd768c4bcf594e008ea63dc674d35af0fd4ae3f4a0ed4"
+    },
+    "8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump": {
+      "t": "2026-12-15T19:41Z",
+      "symbol": "PENGUIN",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "DRAf8QxQY86h7yeHdo9GytXAF6GoTTT8oZjknwXV6dCS"
     }
   }
 }
