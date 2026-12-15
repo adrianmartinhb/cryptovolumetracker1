@@ -482,6 +482,34 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0xf7b5a9b7ef764606f900c9c1db39afc682049bc4"
+    },
+    "AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump": {
+      "t": "2026-12-15T16:26Z",
+      "symbol": "NOVA",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "4DNqigiczGitsusk9pkBZfQnWfV2STZbWLVYHzxpMGPv"
+    },
+    "2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH": {
+      "t": "2026-12-15T16:26Z",
+      "symbol": "BROK",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "2hAZAsB63kGThF2BvhoMxoSUGWk8mvkdWudVXGNLLKQ4"
+    },
+    "bsc:0x8dedf84656fa932157e27c060d8613824e7979e3": {
+      "t": "2026-12-15T16:26Z",
+      "symbol": "STBL",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x90166b5795250fe7f0831e844121cc91799787e9"
+    },
+    "bsc:0xf486ad071f3bee968384d2e39e2d8af0fcf6fd46": {
+      "t": "2026-12-15T16:26Z",
+      "symbol": "VELO",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x258474cd00b4f42842ed424e6c2c1da0087031b8"
     }
   }
 }
