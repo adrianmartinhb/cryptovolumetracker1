@@ -874,6 +874,20 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "CaysL4cjU1BuB9ECvhQ4yNQBVt7eug3GcZjndcJdf5JU"
+    },
+    "bsc:0x9beee89723ceec27d7c2834bec6834208ffdc202": {
+      "t": "2026-12-15T22:27Z",
+      "symbol": "AVL",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x7192966c6d3ab630ee60dbd4c1b39e9e8267f8cf"
+    },
+    "eth:0xf1c9acdc66974dfb6decb12aa385b9cd01190e38": {
+      "t": "2026-12-15T22:27Z",
+      "symbol": "osETH",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xc0652bddcff7739dadf0c9567584b35ca63eb8e1"
     }
   }
 }
