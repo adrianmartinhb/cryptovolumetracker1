@@ -888,6 +888,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0xc0652bddcff7739dadf0c9567584b35ca63eb8e1"
+    },
+    "9BB6NFEcjBCtnNLFko2FqVQBq8HHM13kCyYcdQbgpump": {
+      "t": "2026-12-15T22:41Z",
+      "symbol": "Fartcoin",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "Bzc9NZfMqkXR6fz1DBph7BDf9BroyEf6pnzESP7v5iiw"
     }
   }
 }
