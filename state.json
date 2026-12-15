@@ -930,6 +930,20 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x5becf0dbfde730443998018d82d45595b6fc77e881d18a0d37871934fce579e0"
+    },
+    "CAKEcebDN4vqwAHBgj4ApzBvYCXsLWdsqCfFHNfW6Rui": {
+      "t": "2026-12-15T23:26Z",
+      "symbol": "CAKE",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "HVqEkBAEuAcGfTGM4a96rbYdzbzaEe1DL4MkWnCebptk"
+    },
+    "bsc:0x3ddd27821a3aabac9cc8b96fd0d2be12d5e47777": {
+      "t": "2026-12-15T23:26Z",
+      "symbol": "GALAXYCOIN",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x02f9e08e5fd2f618f63c618a1dbdf91aab5561df"
     }
   }
 }
