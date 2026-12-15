@@ -832,6 +832,34 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "7Hvt1uyg9c6N7oUMujfpmenswfM25zmZPLPe2XGFpAct"
+    },
+    "SQQQAa3gUxgnqcEsdjPA4RQNQBgB97TnG2hJhk2WaGE": {
+      "t": "2026-12-15T21:56Z",
+      "symbol": "SQQQ",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "Fd1SUgkgqMbPHcdGv3ot36UoWUq5WTEuLquiY46pqvaM"
+    },
+    "bsc:0xad8c787992428cd158e451aab109f724b6bc36de": {
+      "t": "2026-12-15T21:56Z",
+      "symbol": "ASP",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0xf9452bb9b8b119dc08094b8b3b191bc88e94b319"
+    },
+    "eth:0x14d6c649292c5c9790c5196d1a9ea039307947a1": {
+      "t": "2026-12-15T21:56Z",
+      "symbol": "GULD",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x75624c04a031134ec1b56ecc7131bd3ce11bcd663d16ba57ad1d0f40a91c35c2"
+    },
+    "eth:0x9258f9ddc783fac437bea1480a1fb3ed2bfa8bbb": {
+      "t": "2026-12-15T21:56Z",
+      "symbol": "MEH",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x96aa5e97f226c866e2aeb6fc0051df983b0189060eb111a7a9a02f02f3643e44"
     }
   }
 }
