@@ -790,6 +790,27 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0xd6951c4cf75cba4b29efb80c0a53cb9d61abc8f07d2120d2b6138d8b8e7a6a20"
+    },
+    "eth:0xe7732b96b5ce9aab33963e32bc7036516208ea78": {
+      "t": "2026-12-15T20:41Z",
+      "symbol": "WARTIME",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x1d6836e19209c73f5c5419afbbedb4be58049c83c4ddd3c7736a6b59cfa84349"
+    },
+    "eth:0xe8ac81e0ad65753becabe398f76c0eda2cc4ee8e": {
+      "t": "2026-12-15T20:41Z",
+      "symbol": "MPEPE",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x221f9cc757b518f1b0be556c70a315931d3ee13d5eb5536bfd3ac541689f9910"
+    },
+    "eth:0x4c9edd5852cd905f086c759e8383e09bff1e68b3": {
+      "t": "2026-12-15T20:41Z",
+      "symbol": "USDe",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x56fc29b86900aa0afa6e20b020429bffba1105cfb45070492c67529b46eb48c1"
     }
   }
 }
