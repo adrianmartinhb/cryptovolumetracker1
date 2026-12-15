@@ -566,6 +566,34 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0x9fc198dc34217e98cd95d0fb93641810182ae002226d2d9701b57680d552374c"
+    },
+    "GPzpoXpD74E2C4CJNayuoyBqPQJEsPtdse3nhntrpump": {
+      "t": "2026-12-15T17:26Z",
+      "symbol": "LOOKSMAX",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "AWiirvWXxrjxMdrmdZK3DbXj73ZFmSQgK5PCP5zf8UW8"
+    },
+    "2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump": {
+      "t": "2026-12-15T17:26Z",
+      "symbol": "Pnut",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "4AZRPNEfCJ7iw28rJu5aUyeQhYcvdcNm8cswyL51AY9i"
+    },
+    "Hh3oTaqDCKKfdBgsQEvxp9sUwyNf8x9qmKqEMLBWpump": {
+      "t": "2026-12-15T17:26Z",
+      "symbol": "HODL",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "DTdtHUx79bmNMnesv3au7pzBKAkB3mUUi8GwUdZ6Suw"
+    },
+    "eth:0x77e06c9eccf2e797fd462a92b6d7642ef85b0a44": {
+      "t": "2026-12-15T17:26Z",
+      "symbol": "wTAO",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x433a00819c771b33fa7223a5b3499b24fbcd1bbc"
     }
   }
 }
