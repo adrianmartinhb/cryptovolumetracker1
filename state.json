@@ -860,6 +860,20 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x96aa5e97f226c866e2aeb6fc0051df983b0189060eb111a7a9a02f02f3643e44"
+    },
+    "4r48k1Fkappj8Kf9XgKVmLAttAqLjWXiVfb2FhdfZkwp": {
+      "t": "2026-12-15T22:11Z",
+      "symbol": "Anthropic",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "8NgYPb3Txp8i74dPUUzyxPZqxuFGf28mN6mxjyEFU5J2"
+    },
+    "43YakhC3TcSuTgSXnxFgw8uKL8VkuLuFa4M6Bninpump": {
+      "t": "2026-12-15T22:11Z",
+      "symbol": "LC",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "CaysL4cjU1BuB9ECvhQ4yNQBVt7eug3GcZjndcJdf5JU"
     }
   }
 }
