@@ -825,6 +825,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x778121b464151fe5d931587c457e48fcaaa0dc7a"
+    },
+    "PreweJYECqtQwBtpxHL171nL2K6umo692gTm7Q3rpgF": {
+      "t": "2026-12-15T21:26Z",
+      "symbol": "OPENAI",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "7Hvt1uyg9c6N7oUMujfpmenswfM25zmZPLPe2XGFpAct"
     }
   }
 }
