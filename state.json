@@ -762,6 +762,27 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0x714442e9a611f8561a7df108d6d925132937cfb8"
+    },
+    "eth:0x1223334444a7466fbf985b14e1f4edaf3883bca6": {
+      "t": "2026-12-15T20:11Z",
+      "symbol": "GROW",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x7bd030be33f14c5460ac03a73adfa7f589235da566944ad0b34596f38465f336"
+    },
+    "eth:0x8b1484d57abbe239bb280661377363b03c89caea": {
+      "t": "2026-12-15T20:11Z",
+      "symbol": "ADI",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x41a561b972039a9ccb975a4c17b84c9f95099e15"
+    },
+    "eth:0xd57ac2efb08ebde6a72eee74d60d2d6cc501ecc4": {
+      "t": "2026-12-15T20:11Z",
+      "symbol": "TWO",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x48958606147d932771993202dc0f129af9b4abb16e4c2fb546392d791755385c"
     }
   }
 }
