@@ -1315,6 +1315,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x08debfc510a2eb0148107da7ab8e96531323f4d4"
+    },
+    "eth:0xbc251340d491cc0750afe3bfa032b0ae500551d9": {
+      "t": "2026-12-16T08:41Z",
+      "symbol": "BROK",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xeb6019a6dcc0d38e0e0ad8b92912f6e132e689184a2a0624219448ce13ccf4e2"
     }
   }
 }
