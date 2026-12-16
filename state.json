@@ -1399,6 +1399,20 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x5628f3bb1f352f86ea173184ffee2e34b8fc2dc8"
+    },
+    "AyrQpt5xsVYiN4BqgZdd2tZJAWswT9yLUZmP1jKqpump": {
+      "t": "2026-12-16T11:26Z",
+      "symbol": "jobcoin",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "8yzZgcvzk353JqUbTHeHUUA5kJhZb1EimJwCcXLCM4LH"
+    },
+    "9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump": {
+      "t": "2026-12-16T11:26Z",
+      "symbol": "Matrioshka",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "HptCNkbHeCKARmC6nzNRaRKDBtxk5qHDuVJ9224MjNKq"
     }
   }
 }
