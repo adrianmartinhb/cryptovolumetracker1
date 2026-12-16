@@ -1749,6 +1749,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "GiNYgHNpx3YdfeDsv64dTtQuBf2mjxYgRm8EiZRPXdaE"
+    },
+    "eth:0x970a4269e6c95d06ed485a2b4c90fa6775956c76": {
+      "t": "2026-12-16T20:11Z",
+      "symbol": "AGENC",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x04badc34e11dda6f70b9f1a5ee556a257dfdad8aaeb29d94712ffac8743a6547"
     }
   }
 }
