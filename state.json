@@ -1651,6 +1651,13 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0x5480a1684776826bc7c98123635ed38accedaa6adeb49f73bc5e87975c1ef995"
+    },
+    "bsc:0xb994882a1b9bd98a71dd6ea5f61577c42848b0e8": {
+      "t": "2026-12-16T17:11Z",
+      "symbol": "WoD",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0xcf39e58ed4decc9ef7bdb2f9335602dc22be99b4"
     }
   }
 }
