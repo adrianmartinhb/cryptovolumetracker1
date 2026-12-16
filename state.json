@@ -1196,6 +1196,13 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0xcce8dcf7c4dcfee6b6588db724240d9d6a22ee456f9387bb831c8fcea970869e"
+    },
+    "robinhood:0x51250b135174ca09450ec01c4aff73cf69dbb590": {
+      "t": "2026-12-16T04:26Z",
+      "symbol": "NOVAAI",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0xa85f02f8e836e92912c8e0588f60b8868eedc154e558c10a1966269e5122b77c"
     }
   }
 }
