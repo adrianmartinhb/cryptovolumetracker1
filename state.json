@@ -1686,6 +1686,34 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0xb20351bcf606dcc3525d2ed36760a86a5dec7423b77d41125bd4a416ba93448b"
+    },
+    "BCP7KBtun1QbJXRsqxqfAZHChtyFM85WCZdijoZ1pump": {
+      "t": "2026-12-16T19:12Z",
+      "symbol": "QUOTA",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "XPL9wDDmF9gB8h94jPhrJchHh1LjdkovBbeEn9UDkw7"
+    },
+    "KENJSUYLASHUMfHyy5o4Hp2FdNqZg1AsUPhfH2kYvEP": {
+      "t": "2026-12-16T19:12Z",
+      "symbol": "GRIFFAIN",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "CpsMssqi3P9VMvNqxrdWVbSBCwyUHbGgNcrw7MorBq3g"
+    },
+    "bsc:0x6bf62ca91e397b5a7d1d6bce97d9092065d7a510": {
+      "t": "2026-12-16T19:12Z",
+      "symbol": "CROSS",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0xe6e51ea572502dbdf8b40834d0619f9a9144d3a5"
+    },
+    "robinhood:0xaa07a0e9209e16ac99708c3ec70159c6ef3128a3": {
+      "t": "2026-12-16T19:12Z",
+      "symbol": "ORBIO",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0xea9f200e13055b82f175f44f592c4c13dd8c9d9320a66487d3c5cd90d68550ef"
     }
   }
 }
