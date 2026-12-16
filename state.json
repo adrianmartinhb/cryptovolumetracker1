@@ -1462,6 +1462,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0xae02717e94c9b5bae817601a49b4584f58324015"
+    },
+    "eth:0x8292bb45bf1ee4d140127049757c2e0ff06317ed": {
+      "t": "2026-12-16T13:11Z",
+      "symbol": "RLUSD",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x9035721b23481db3888fd201b9c2b26dbc3af60258bca65e669f2ed98dc8eb4f"
     }
   }
 }
