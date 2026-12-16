@@ -986,6 +986,41 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0x57f279f2afb130b2739444079eb2781efa44e91e7ca31f6d6e9ab5405f969a13"
+    },
+    "NVDAVuiB7hwd3m5Wa1JuHNovPaPG6BH1QNztbKFxNjv": {
+      "t": "2026-12-16T00:26Z",
+      "symbol": "NVDA",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "8HLazC9JupCbmQViNXmZCaQAHZ5opSk2YHH1Yim5SLaQ"
+    },
+    "4xgqefa5WcdHWKXzqvM9MRJqWYGaHVEUnpUL4Vq5pump": {
+      "t": "2026-12-16T00:26Z",
+      "symbol": "HUNG",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "2ULaeaUQWkid31cVKyFEujx9ReF7cdGepPxuoptz57m5"
+    },
+    "eth:0xaa7a9ca87d3694b5755f213b5d04094b8d0f0a6f": {
+      "t": "2026-12-16T00:26Z",
+      "symbol": "TRAC",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xb1914469141ebb6e244e75cee3f35d43bf6b85e5"
+    },
+    "eth:0x3432b6a60d23ca0dfca7761b7ab56459d9c964d0": {
+      "t": "2026-12-16T00:26Z",
+      "symbol": "FXS",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x03b59bd1c8b9f6c265ba0c3421923b93f15036fa"
+    },
+    "eth:0x5e8422345238f34275888049021821e8e08caa1f": {
+      "t": "2026-12-16T00:26Z",
+      "symbol": "frxETH",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x9c3b46c0ceb5b9e304fcd6d88fc50f7dd24b31bc"
     }
   }
 }
