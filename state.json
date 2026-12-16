@@ -1602,6 +1602,13 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0xe40d98d88038e0b844f844dce6ae3c79ec01ec53"
+    },
+    "bsc:0xbe82f76637dba2c114c41df856c2c51e522e2cb8": {
+      "t": "2026-12-16T15:56Z",
+      "symbol": "EWYB",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0xc60ed5b770e8a3abd60ee9ed10faa0aee577a66b"
     }
   }
 }
