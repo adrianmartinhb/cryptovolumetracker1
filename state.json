@@ -1623,6 +1623,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0xadedafd06cc16dec264fb02d3f8570e072daee35"
+    },
+    "robinhood:0x5cdb7aff68bf216cc4cfbf42771c54312cf6eea1": {
+      "t": "2026-12-16T16:41Z",
+      "symbol": "YIELD",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x95e6a0b5dec1f0a5c8d5b84ae746a8bd5b01008ea662459accf1f8c7c4da391d"
     }
   }
 }
