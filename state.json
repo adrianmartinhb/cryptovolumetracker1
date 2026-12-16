@@ -1553,6 +1553,20 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x4d3bf29ba30f8bfe4624e7678709afa195689c5d"
+    },
+    "eth:0x5a98fcbea516cf06857215779fd812ca3bef1b32": {
+      "t": "2026-12-16T15:11Z",
+      "symbol": "LDO",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xa3f558aebaecaf0e11ca4b2199cc5ed341edfd74"
+    },
+    "eth:0xdc035d45d973e3ec169d2276ddab16f1e407384f": {
+      "t": "2026-12-16T15:11Z",
+      "symbol": "USDS",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x2621cc0b3f3c079c1db0e80794aa24976f0b9e3c"
     }
   }
 }
