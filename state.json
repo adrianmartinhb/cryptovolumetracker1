@@ -1329,6 +1329,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0xf0e72f2d5197ce10d07bfeb67cd2367d5bbfcf2a7f93a0dfa944c85939f20665"
+    },
+    "G7vQWurMkMMm2dU3iZpXYFTHT9Biio4F4gZCrwFpKNwG": {
+      "t": "2026-12-16T09:12Z",
+      "symbol": "BIRB",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "GUWFT7bbLphGrcpAPnnEnBbe1uErv9e6LLC2qPx2wZy1"
     }
   }
 }
