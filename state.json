@@ -1343,6 +1343,27 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x8faf0d741d6c7b9d3295621339aada1d6a5b925dcb10f780084d604ec2092c93"
+    },
+    "9PR7nCP9DpcUotnDPVLUBUZKu5WAYkwrCUx9wDnSpump": {
+      "t": "2026-12-16T09:41Z",
+      "symbol": "Ban",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "DmAsjXoceoL5vTKZbYpTpXPo7MKm16FMfNMm3PJFiUha"
+    },
+    "robinhood:0xddd4947010496b500abe96ab0965c38584413ba3": {
+      "t": "2026-12-16T09:41Z",
+      "symbol": "Nautilo",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x488776ea5ed245b14f601f753d11e4073938b4a5de7c58718aed43f549be19dd"
+    },
+    "robinhood:0xccee82fe024c36fa15e1005ede3e9e4787e23d09": {
+      "t": "2026-12-16T09:41Z",
+      "symbol": "HIMS",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0xd10e6245961d697d975963682ece9979e9917fbc"
     }
   }
 }
