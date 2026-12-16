@@ -1259,6 +1259,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x7418de766caaf03f971958d42d227509f1ffdbd0049f26bb697f209a31e6fe29"
+    },
+    "nti5rQLTGsoxTLGzQq4eyvBFZ8bGxX12yFYQbuMpump": {
+      "t": "2026-12-16T07:11Z",
+      "symbol": "MCU",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "J1fjRHoxwStsgYphA3JmZPorm89oyrNq3bBrJDg1vvhf"
     }
   }
 }
