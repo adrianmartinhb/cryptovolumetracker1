@@ -1371,6 +1371,20 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0xc2eab7d33d3cb97692ecb231a5d0e4a649cb539d"
+    },
+    "bsc:0xfe1049935c793a8ba171ea5f2e2c5562bed07777": {
+      "t": "2026-12-16T10:11Z",
+      "symbol": "FMUSK",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x3355de35d289b38d0788f4e8c79675e909dfc08a"
+    },
+    "eth:0xd31a59c85ae9d8edefec411d448f90841571b89c": {
+      "t": "2026-12-16T10:11Z",
+      "symbol": "SOL",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x127452f3f9cdc0389b0bf59ce6131aa3bd763598"
     }
   }
 }
