@@ -1392,6 +1392,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x46bb9a29bfa5397b30a96a316875496ec2556dd2"
+    },
+    "eth:0xcab254f1a32343f11ab41fbde90ecb410cde348a": {
+      "t": "2026-12-16T10:56Z",
+      "symbol": "FROGE",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x5628f3bb1f352f86ea173184ffee2e34b8fc2dc8"
     }
   }
 }
