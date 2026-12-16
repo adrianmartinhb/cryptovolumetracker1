@@ -1777,6 +1777,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x88051b0eea095007d3bef21ab287be961f3d8598"
+    },
+    "robinhood:0x94641b97010608c3827fb058074889f19868ff33": {
+      "t": "2026-12-16T20:56Z",
+      "symbol": "VRAX",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x338fce553e60c8b0acccde1956bc378586ef6f2935339ebae5804d429d461e44"
     }
   }
 }
