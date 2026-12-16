@@ -1630,6 +1630,27 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0x95e6a0b5dec1f0a5c8d5b84ae746a8bd5b01008ea662459accf1f8c7c4da391d"
+    },
+    "bsc:0x0e4f6209ed984b21edea43ace6e09559ed051d48": {
+      "t": "2026-12-16T16:56Z",
+      "symbol": "ON",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x4620f5c127a6055fbebb1f71327d60ff079c9060"
+    },
+    "eth:0x21bfbda47a0b4b5b1248c767ee49f7caa9b23697": {
+      "t": "2026-12-16T16:56Z",
+      "symbol": "OVR",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xc3f6b81fb9e6db259272026601689e383f94c0b0"
+    },
+    "robinhood:0x72be1277e198d0c476869253cb4e62807e14533c": {
+      "t": "2026-12-16T16:57Z",
+      "symbol": "RAETO",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x5480a1684776826bc7c98123635ed38accedaa6adeb49f73bc5e87975c1ef995"
     }
   }
 }
