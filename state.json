@@ -1658,6 +1658,20 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0xcf39e58ed4decc9ef7bdb2f9335602dc22be99b4"
+    },
+    "eth:0x47accd13264d8f954105256faac8376ce6a55999": {
+      "t": "2026-12-16T17:41Z",
+      "symbol": "SEND",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xfd1c4559ad314e035e2440d88574ce44ff10ab05cfc90e4c8591b2fae7c73a6f"
+    },
+    "eth:0x7fc66500c84a76ad7e9c93437bfc5ac33e2ddae9": {
+      "t": "2026-12-16T17:41Z",
+      "symbol": "AAVE",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x5ab53ee1d50eef2c1dd3d5402789cd27bb52c1bb"
     }
   }
 }
