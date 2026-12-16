@@ -1245,6 +1245,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x2a45d6e78af8531b026f2d50e2db238c2dbfdfbf5201eb0669b0fd5ac377d545"
+    },
+    "bsc:0x66661c7229901f568f16bd1551b3ba826f83ce49": {
+      "t": "2026-12-16T05:56Z",
+      "symbol": "DEBIT",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x36f0e68ef7a97744389b9b5c859566629ba7c3f3899f0cc630ca68d82b6f488f"
     }
   }
 }
