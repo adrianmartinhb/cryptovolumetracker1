@@ -1021,6 +1021,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x9c3b46c0ceb5b9e304fcd6d88fc50f7dd24b31bc"
+    },
+    "eth:0xe41d2489571d322189246dafa5ebde1f4699f498": {
+      "t": "2026-12-16T00:41Z",
+      "symbol": "ZRX",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x14424eeecbff345b38187d0b8b749e56faa68539"
     }
   }
 }
