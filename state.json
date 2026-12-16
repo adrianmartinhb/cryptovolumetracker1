@@ -1413,6 +1413,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "HptCNkbHeCKARmC6nzNRaRKDBtxk5qHDuVJ9224MjNKq"
+    },
+    "VVV4UdRywr7SLafPHzqXwRCw7myXkmgCtitXUvj8g8c": {
+      "t": "2026-12-16T11:41Z",
+      "symbol": "VVV",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "BJcSKhxWzJPs6H3pi7LddVa6PryM8NH2T1hZAeFEHeDU"
     }
   }
 }
