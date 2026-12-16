@@ -1364,6 +1364,13 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0xd10e6245961d697d975963682ece9979e9917fbc"
+    },
+    "eth:0xaaee1a9723aadb7afa2810263653a34ba2c21c7a": {
+      "t": "2026-12-16T09:56Z",
+      "symbol": "Mog",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xc2eab7d33d3cb97692ecb231a5d0e4a649cb539d"
     }
   }
 }
