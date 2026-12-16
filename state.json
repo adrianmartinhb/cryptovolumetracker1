@@ -1483,6 +1483,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x6546055f46e866a4b9a4a13e81273e3152bae5da"
+    },
+    "EWiVNxCqNatzV2paBHyfKUwGLnk7WKs9uZTA5jkTpump": {
+      "t": "2026-12-16T13:41Z",
+      "symbol": "SAKURA",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "9WTHZuyJwCXwxKaunPaowBwv3iFdBGeEuBS9GykLPHmp"
     }
   }
 }
