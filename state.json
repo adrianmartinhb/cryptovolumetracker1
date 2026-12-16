@@ -1791,6 +1791,20 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x7469666fbe1935485b983f7eeb6b9a736cebe38788dbdebcdf6fd8fce28e226e"
+    },
+    "bsc:0xbab528425edb1e0e36d3719bc3307d9c8cce8888": {
+      "t": "2026-12-16T22:41Z",
+      "symbol": "Moolah",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x04930d4f0a2092f2bf9065bde009d2f1281a6fed"
+    },
+    "eth:0xb032a9fe75ca62606d15bb095b385060860e6906": {
+      "t": "2026-12-16T22:42Z",
+      "symbol": "DMR",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xf13d27abeef04aed8a0865dbb48c5334dc4c6f7568c691cacb46ab780170663c"
     }
   }
 }
