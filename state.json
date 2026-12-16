@@ -1735,6 +1735,20 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0xd4e7a6e2d03e4e48dfc27dd3f46df1c176647e38"
+    },
+    "CSocnzcRpgSCr1naKcNTieWZUxb6rABe45j844m7pump": {
+      "t": "2026-12-16T19:56Z",
+      "symbol": "Kimchi",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "6DNxwecbtdNNstpB5tdnxZsfGe3HmsNgEUZhdue4b1PH"
+    },
+    "F4gebe8e9JAwkMNS9PKkVg5htRfrTvC7JHDuCgh6FDp7": {
+      "t": "2026-12-16T19:56Z",
+      "symbol": "ULTIMA",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "GiNYgHNpx3YdfeDsv64dTtQuBf2mjxYgRm8EiZRPXdaE"
     }
   }
 }
