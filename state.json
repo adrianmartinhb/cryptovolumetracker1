@@ -1609,6 +1609,20 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0xc60ed5b770e8a3abd60ee9ed10faa0aee577a66b"
+    },
+    "bsc:0xe32f9e8f7f7222fcd83ee0fc68baf12118448eaf": {
+      "t": "2026-12-16T16:12Z",
+      "symbol": "XCX",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x8c4c97d6a279c6a3eb63348c760ff0153aa779ee"
+    },
+    "bsc:0x53ec33cd4fa46b9eced9ca3f6db626c5ffcd55cc": {
+      "t": "2026-12-16T16:12Z",
+      "symbol": "AIA",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0xadedafd06cc16dec264fb02d3f8570e072daee35"
     }
   }
 }
