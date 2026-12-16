@@ -1287,6 +1287,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0xc1cd3d0913f4633b43fcddbcd7342bc9b71c676f"
+    },
+    "eth:0xa1313eb9f3a445606d9583bcac3ebeb56a858279": {
+      "t": "2026-12-16T07:42Z",
+      "symbol": "TAC",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x213bc9633cb834926ae1728bf427b1c69ca9bc4c"
     }
   }
 }
