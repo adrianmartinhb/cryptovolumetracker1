@@ -1784,6 +1784,13 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0x338fce553e60c8b0acccde1956bc378586ef6f2935339ebae5804d429d461e44"
+    },
+    "bsc:0x46f2564e0fa8248d15125e7e54173cfbdef91be7": {
+      "t": "2026-12-16T21:26Z",
+      "symbol": "GRVT",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x7469666fbe1935485b983f7eeb6b9a736cebe38788dbdebcdf6fd8fce28e226e"
     }
   }
 }
