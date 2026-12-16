@@ -972,6 +972,20 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x73ee72b8cc2c7ea032d8051e1cfa740a2db84331"
+    },
+    "eth:0xf57e7e7c23978c3caec3c3548e3d615c346e79ff": {
+      "t": "2026-12-16T00:11Z",
+      "symbol": "IMX",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xfd76be67fff3bac84e3d5444167bbc018f5968b6"
+    },
+    "robinhood:0x5ddf9e040c792498bbc2274d5fdf0e60bec0412e": {
+      "t": "2026-12-16T00:11Z",
+      "symbol": "HAMX",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x57f279f2afb130b2739444079eb2781efa44e91e7ca31f6d6e9ab5405f969a13"
     }
   }
 }
