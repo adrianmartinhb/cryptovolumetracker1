@@ -1203,6 +1203,27 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0xa85f02f8e836e92912c8e0588f60b8868eedc154e558c10a1966269e5122b77c"
+    },
+    "bsc:0x544028231562a43b106fbceca722b65cb5c861b0": {
+      "t": "2026-12-16T04:41Z",
+      "symbol": "OLY",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x6865704ff097b1105ed42b8517020e14fe9a2abd"
+    },
+    "robinhood:0xc9a981fee1f9dec688bb123ccdecc63d0debfc4e": {
+      "t": "2026-12-16T04:41Z",
+      "symbol": "gld",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x7a6a053eccf1446a2633e05aa6d40d09381997ec"
+    },
+    "robinhood:0x411efb0e7f985935daec3d4c3ebaea0d0ad7d89f": {
+      "t": "2026-12-16T04:41Z",
+      "symbol": "SLV",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x48abc7052509caf820c4c22559f08381f9afd823"
     }
   }
 }
