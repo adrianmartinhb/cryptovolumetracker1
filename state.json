@@ -1084,6 +1084,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0xf0750c373ebbb3baeef7e03d8300caad1983d67c"
+    },
+    "eth:0x18084fba666a33d37592fa2633fd49a74dd93a88": {
+      "t": "2026-12-16T02:11Z",
+      "symbol": "tBTC",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x73a38006d23517a1d383c88929b2014f8835b38b"
     }
   }
 }
