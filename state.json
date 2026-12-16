@@ -1679,6 +1679,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0xce2899b16743cfd5a954d8122d5e07f410305b1aebee39fd73d9f3b9ebf10c2f"
+    },
+    "eth:0x9d39a5de30e57443bff2a8307a4256c8797a3497": {
+      "t": "2026-12-16T18:56Z",
+      "symbol": "sUSDe",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xb20351bcf606dcc3525d2ed36760a86a5dec7423b77d41125bd4a416ba93448b"
     }
   }
 }
