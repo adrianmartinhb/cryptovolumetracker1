@@ -1322,6 +1322,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0xeb6019a6dcc0d38e0e0ad8b92912f6e132e689184a2a0624219448ce13ccf4e2"
+    },
+    "bsc:0x0e63b9c287e32a05e6b9ab8ee8df88a2760225a9": {
+      "t": "2026-12-16T08:56Z",
+      "symbol": "PIEVERSE",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0xf0e72f2d5197ce10d07bfeb67cd2367d5bbfcf2a7f93a0dfa944c85939f20665"
     }
   }
 }
