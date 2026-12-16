@@ -1567,6 +1567,41 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x2621cc0b3f3c079c1db0e80794aa24976f0b9e3c"
+    },
+    "bsc:0x783c3f003f172c6ac5ac700218a357d2d66ee2a2": {
+      "t": "2026-12-16T15:41Z",
+      "symbol": "B2",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0xc1a780989734a0e5df875cebe410748562e1c5e6"
+    },
+    "bsc:0x9bafc8d4b487cebff201721702507a3e2c67ad79": {
+      "t": "2026-12-16T15:41Z",
+      "symbol": "KAVA",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x99e1a43e738b026a2cd4359409594debab61b48d"
+    },
+    "eth:0xba5bde662c17e2adff1075610382b9b691296350": {
+      "t": "2026-12-16T15:41Z",
+      "symbol": "RARE",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xc5e82ff54924a7232a3e91ca252d505f4e4417afa2b6a8507dfb691182cd0b16"
+    },
+    "eth:0x5f7827fdeb7c20b443265fc2f40845b715385ff2": {
+      "t": "2026-12-16T15:41Z",
+      "symbol": "EURCV",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x1f195908f2ee7a6fc15d33b30c82298f568e805c"
+    },
+    "robinhood:0xf2915d1e3c1b0c769d0c756ec43f1c1f6c99cd03": {
+      "t": "2026-12-16T15:41Z",
+      "symbol": "ARROW",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0xe40d98d88038e0b844f844dce6ae3c79ec01ec53"
     }
   }
 }
