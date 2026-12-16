@@ -1063,6 +1063,20 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0xc98b3b8c7cc0d7d925d1a407347b845d9f001391"
+    },
+    "eth:0x467bccd9d29f223bce8043b84e8c8b282827790f": {
+      "t": "2026-12-16T01:26Z",
+      "symbol": "TEL",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xf359492d26764481002ed88bd2acae83ca50b5c9"
+    },
+    "eth:0x7e13b43065380acdec1c2d138c579cbbbafa0731": {
+      "t": "2026-12-16T01:26Z",
+      "symbol": "TEL",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x272e0968e2fb347236c6060cc9395f13591968f3f83056c600c755066dd214a6"
     }
   }
 }
