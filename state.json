@@ -1091,6 +1091,55 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x73a38006d23517a1d383c88929b2014f8835b38b"
+    },
+    "D7DMwk8rdvAbR3E2uDfFJYBEbRDGtEoahLfPfyXquxVw": {
+      "t": "2026-12-16T02:26Z",
+      "symbol": "ASTRA",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "Ccwut9Zh3xSHDJKdqkFSLsfmGEUxr1VTZA6d3bYsDroc"
+    },
+    "DoGEV7LASBkQbibMc5k5vKnTZoMg423GpJ5QtJEGfm7R": {
+      "t": "2026-12-16T02:26Z",
+      "symbol": "DOGE",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "4n9rkpKkPUGFquBh6UXqNYbaCNyBcFq9VwNbutwGX5d6"
+    },
+    "bsc:0xba2ae424d960c26247dd6c32edc70b295c744c43": {
+      "t": "2026-12-16T02:26Z",
+      "symbol": "DOGE",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0xac109c8025f272414fd9e2faa805a583708a017f"
+    },
+    "bsc:0x5e0d6791edbeeba6a14d1d38e2b8233257118eb1": {
+      "t": "2026-12-16T02:26Z",
+      "symbol": "MGO",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x83bd3ceadc3c19af0264157f4b70f0402c9bb3a8"
+    },
+    "eth:0xae7ab96520de3a18e5e111b5eaab095312d7fe84": {
+      "t": "2026-12-16T02:26Z",
+      "symbol": "stETH",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xdc24316b9ae028f1497c275eb9192a3ea0f67022"
+    },
+    "eth:0xcd5fe23c85820f7b72d0926fc9b05b43e359b7ee": {
+      "t": "2026-12-16T02:26Z",
+      "symbol": "weETH",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x202a6012894ae5c288ea824cbc8a9bfb26a49b93"
+    },
+    "eth:0x919ad8872e15119011917cc370460f5a49331738": {
+      "t": "2026-12-16T02:26Z",
+      "symbol": "SKYNET",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x29a1e80b841045f8ecfc90273d28448e0a8362faff0f04fa845ff68142cfa2ec"
     }
   }
 }
