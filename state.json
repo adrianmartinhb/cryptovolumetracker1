@@ -1168,6 +1168,20 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0xb26a868ffa4cbba926970d7ae9c6a36d088ee38c"
+    },
+    "bsc:0x904567252d8f48555b7447c67dca23f0372e16be": {
+      "t": "2026-12-16T03:26Z",
+      "symbol": "KITE",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0xf99ac6209c0413299383fd836f878372e6398e6d9da52cee18fbccb8d9e810e0"
+    },
+    "robinhood:0xce24439f2d9c6a2289f741120fe202248b666666": {
+      "t": "2026-12-16T03:26Z",
+      "symbol": "U",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0xf399bd1544377680d48c62fd85c2105b869e55906c4189cc5ab3b4e83446928c"
     }
   }
 }
