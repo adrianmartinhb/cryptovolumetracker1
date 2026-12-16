@@ -1035,6 +1035,34 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x43de4318b6eb91a7cf37975dbb574396a7b5b5c6"
+    },
+    "GkyPYa7NnCFbduLknCfBfP7p8564X1VZhwZYJ6CZpump": {
+      "t": "2026-12-16T01:12Z",
+      "symbol": "CHILLHOUSE",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "35TqQMeiRwEbK6FR5qiPwastuAAvo32VjnULJpxVSxUK"
+    },
+    "bsc:0x4fa7c69a7b69f8bc48233024d546bc299d6b03bf": {
+      "t": "2026-12-16T01:12Z",
+      "symbol": "quq",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x9485ff32b6b4444c21d5abe4d9a2283d127075a2"
+    },
+    "eth:0xe53ec727dbdeb9e2d5456c3be40cff031ab40a55": {
+      "t": "2026-12-16T01:12Z",
+      "symbol": "SUPER",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x25647e01bd0967c1b9599fa3521939871d1d0888"
+    },
+    "eth:0xff56cc6b1e6ded347aa0b7676c85ab0b3d08b0fa": {
+      "t": "2026-12-16T01:12Z",
+      "symbol": "ORBS",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xc98b3b8c7cc0d7d925d1a407347b845d9f001391"
     }
   }
 }
