@@ -1308,6 +1308,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x4ef6c1d83cbe0d81bd42282212e9d2722579b83f"
+    },
+    "bsc:0xd955c9ba56fb1ab30e34766e252a97ccce3d31a6": {
+      "t": "2026-12-16T08:26Z",
+      "symbol": "XPIN",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x08debfc510a2eb0148107da7ab8e96531323f4d4"
     }
   }
 }
