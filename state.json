@@ -1805,6 +1805,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0xf13d27abeef04aed8a0865dbb48c5334dc4c6f7568c691cacb46ab780170663c"
+    },
+    "eth:0x37119f639a4ffd8d8db0328cc23e8623713b0b82": {
+      "t": "2026-12-16T22:58Z",
+      "symbol": "Ether",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xb16ad766050a84ea0ca489ab8311d12f910609551af4fd56feb392831d178251"
     }
   }
 }
