@@ -1490,6 +1490,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "9WTHZuyJwCXwxKaunPaowBwv3iFdBGeEuBS9GykLPHmp"
+    },
+    "GpXKFmoAkQpgLH8Srsin1syTQJUHsHyNkggcH5gYpump": {
+      "t": "2026-12-16T13:56Z",
+      "symbol": "WAVE",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "HJirG743McvmCNCSRUb3MyDASoqZMMqUtEogdECrV1Bn"
     }
   }
 }
