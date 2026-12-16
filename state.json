@@ -1819,6 +1819,13 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0xcbdfea90430a30ee4469c9902e120a77e7c7e4711d5643671c1d1957f2f1ce27"
+    },
+    "bsc:0xfed13d0c40790220fbde712987079eda1ed75c51": {
+      "t": "2026-12-16T23:41Z",
+      "symbol": "BTR",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x787abd73593bed588852163402d191c302c7f8b6"
     }
   }
 }
