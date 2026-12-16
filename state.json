@@ -1427,6 +1427,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x8d23f1230c18b8a6e2c7fd5f74fb5b11e3c023018438328022278fd8cd015263"
+    },
+    "bsc:0xed9ae3def8d6f052971bb8b6d1975ff267cf9aad": {
+      "t": "2026-12-16T12:26Z",
+      "symbol": "BLUAI",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0xba20fe9506a904a30ebb8b7c348f4969f5a5ea07"
     }
   }
 }
