@@ -1147,6 +1147,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x35167b326e9dedc88a3b593064220209db3735ef35b0a23b3991cef3720d09d4"
+    },
+    "eEeceMfDqgeHUCo8AxaRTad3WUnRC4kY1rKDf7Hpump": {
+      "t": "2026-12-16T02:56Z",
+      "symbol": "popferret",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "DVAL9XNYX2YnDLtwRkb3KLarJxwVGmNYYXBg46Hp8kZK"
     }
   }
 }
