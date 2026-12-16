@@ -1672,6 +1672,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x5ab53ee1d50eef2c1dd3d5402789cd27bb52c1bb"
+    },
+    "eth:0xa27ec0006e59f245217ff08cd52a7e8b169e62d2": {
+      "t": "2026-12-16T18:25Z",
+      "symbol": "AZTEC",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xce2899b16743cfd5a954d8122d5e07f410305b1aebee39fd73d9f3b9ebf10c2f"
     }
   }
 }
