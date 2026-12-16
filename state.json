@@ -1756,6 +1756,20 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x04badc34e11dda6f70b9f1a5ee556a257dfdad8aaeb29d94712ffac8743a6547"
+    },
+    "9cRCn9rGT8V2imeM2BaKs13yhMEais3ruM3rPvTGpump": {
+      "t": "2026-12-16T20:26Z",
+      "symbol": "ANSEM",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "FnzKY6x7entQ1eR3D225dQyT7ybfka4PskBMQhb8L3CC"
+    },
+    "bsc:0x7427bd9542e64d1ac207a540cfce194b7390a07f": {
+      "t": "2026-12-16T20:26Z",
+      "symbol": "XAN",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x049f1009bc8c5d0048732fe2f95c27c240214634"
     }
   }
 }
