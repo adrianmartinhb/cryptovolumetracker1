@@ -1224,6 +1224,20 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0x48abc7052509caf820c4c22559f08381f9afd823"
+    },
+    "9yABYQpocMmrJq3HNvLUKeN3MdHsxeaj1XUY5x6Ppump": {
+      "t": "2026-12-16T05:11Z",
+      "symbol": "BitBalls",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "8QKm39V2nWb5rXUaHkyYfczfCVXXkcyXk5sXTjdUmMDv"
+    },
+    "eth:0x4691937a7508860f876c9c0a2a617e7d9e945d4b": {
+      "t": "2026-12-16T05:11Z",
+      "symbol": "WOO",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x8ff6c1e698799b6cdc4e556f18ce6f2f0bd24e9f607d2266207aa2be8640760d"
     }
   }
 }
