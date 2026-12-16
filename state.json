@@ -1826,6 +1826,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x787abd73593bed588852163402d191c302c7f8b6"
+    },
+    "robinhood:0x45242320dbb855eea8fd36804c6487e10e97fcf9": {
+      "t": "2026-12-16T23:56Z",
+      "symbol": "TENDIES",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x237609918f330add285b8bc5f8f2922283d1c4c5"
     }
   }
 }
