@@ -1952,6 +1952,20 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x5bd808ab85c124f99080da5f864edcb39950ede5"
+    },
+    "Xsc9qvGR1efVDFGLrVsmkzv3qi45LTBjeUKSPmx9qEh": {
+      "t": "2026-12-17T03:12Z",
+      "symbol": "NVDAx",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "49iMatQtoyabsYAQc8GafVq6aeBFVDxSRH44oiatyyw6"
+    },
+    "robinhood:0x225bdb45ad23f5da348898810b93c1d3e67a1e18": {
+      "t": "2026-12-17T03:12Z",
+      "symbol": "POICHONK",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x22356d6fde24c75b3d9d7819ab57f3f0449341c1db637db0b49ea5fb49b9fe3b"
     }
   }
 }
