@@ -2036,6 +2036,20 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x85aa97537837514a9229fcaeb66eeef7242122bf"
+    },
+    "bsc:0x85e43bf8faaf04ceddcd03d6c07438b72606a988": {
+      "t": "2026-12-17T06:29Z",
+      "symbol": "VIN",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0xcf470b9e36d99691b1f52998b368df5be318ff9f"
+    },
+    "robinhood:0xc4a5be0df0fd20127aa554cccb3999f19f1f66d8": {
+      "t": "2026-12-17T06:29Z",
+      "symbol": "NANA",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0xbb28952f37eadec7459374413558666b5688a789"
     }
   }
 }
