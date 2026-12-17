@@ -2078,6 +2078,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "AZaaQaRhp1ys9VaJBRZYbmPz3JSBSp7m8cSSrLBn4BP9"
+    },
+    "Pre2ce4UVGe12icCHmg8Q1DLg2pYoQ6688ewYB1dnFZ": {
+      "t": "2026-12-17T08:59Z",
+      "symbol": "HIGGSFIELD",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "2iDaxyRLeT48triSUm8E84tdMMVyzzhmG1JS1S4gFGub"
     }
   }
 }
