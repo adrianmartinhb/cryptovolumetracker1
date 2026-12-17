@@ -1931,6 +1931,27 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0x9c89b04303dfa76f3f6fb02c2b77be0e8a00ab8fa00d507119acd54ab3e8640d"
+    },
+    "9TKhP1GyjztJucJNfzqEePMd7r2ffRemU8WfqWdupump": {
+      "t": "2026-12-17T02:41Z",
+      "symbol": "Pablo",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "Hq3CVvEPkLpRN11xV5DV75TKAUMUgii35eB23bNzWgHY"
+    },
+    "bsc:0xc0041ef357b183448b235a8ea73ce4e4ec8c265f": {
+      "t": "2026-12-17T02:41Z",
+      "symbol": "COOKIE",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0xd4fb9d253739c5db6aad90ad2409757d224ccc0c"
+    },
+    "bsc:0x61fac5f038515572d6f42d4bcb6b581642753d50": {
+      "t": "2026-12-17T02:42Z",
+      "symbol": "IN",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x5bd808ab85c124f99080da5f864edcb39950ede5"
     }
   }
 }
