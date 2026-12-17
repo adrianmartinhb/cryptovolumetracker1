@@ -2218,6 +2218,20 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0xd9434e63fe78a6e77dafe2abc504121bf8500822f6d3a59eccba577cf0a070f2"
+    },
+    "Ce2gx9KGXJ6C9Mp5b5x1sn9Mg87JwEbrQby4Zqo3pump": {
+      "t": "2026-12-17T15:56Z",
+      "symbol": "neet",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "5wNu5QhdpRGrL37ffcd6TMMqZugQgxwafgz477rShtHy"
+    },
+    "eth:0x2744ea5ac9b11cb5e3cd63d3a88e858336aeddc2": {
+      "t": "2026-12-17T15:57Z",
+      "symbol": "rsFIRO",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x385cd0e67ceae18d38c415bb01df62bace0c25ba"
     }
   }
 }
