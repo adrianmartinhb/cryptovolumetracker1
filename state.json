@@ -2309,6 +2309,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "84ur2ZfNvubS6cw8WzRGFfiUQLioYw7c81NuR7ctfsh7"
+    },
+    "98kfF7rmsg1QDUEoCqNE7g7M1FdrTt92TEp2CLzypump": {
+      "t": "2026-12-17T21:41Z",
+      "symbol": "PAID",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "6e3jZLtf4tQbWZm3f7A66jF8tfZn6MRQVrbDFgcNWarA"
     }
   }
 }
