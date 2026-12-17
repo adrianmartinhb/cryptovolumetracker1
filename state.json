@@ -2288,6 +2288,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x83e98cac01259a0d00729cfb722810472c421459"
+    },
+    "RBLXDGRD64AtRamHMFVcjqne3Ar7NLWtFtYNtsrf1cE": {
+      "t": "2026-12-17T20:12Z",
+      "symbol": "RBLX",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "9uSc8XrFbKJBcFpcsNXaWJ4vu6YYDUVf8cQTsJJ8u5Wd"
     }
   }
 }
