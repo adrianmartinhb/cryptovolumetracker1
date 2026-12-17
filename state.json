@@ -2281,6 +2281,13 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0x6b90edf6741519e1a8e188a484eb4dbc0a8f08f02576c8c2cd9f19aed593f4f7"
+    },
+    "bsc:0xaf53d56ff99f1322515e54fdde93ff8b3b7dafd5": {
+      "t": "2026-12-17T19:49Z",
+      "symbol": "PROM",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x83e98cac01259a0d00729cfb722810472c421459"
     }
   }
 }
