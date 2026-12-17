@@ -2106,6 +2106,13 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0x42ce003822cbaa9eb94e9e07ef8d988e5a998ded86b189fd4f3e25b68f001d01"
+    },
+    "bsc:0x9be61a38725b265bc3eb7bfdf17afdfc9d26c130": {
+      "t": "2026-12-17T10:12Z",
+      "symbol": "AT",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x0022f0dcd574a1e646250eebd086781823434504"
     }
   }
 }
