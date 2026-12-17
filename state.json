@@ -1987,6 +1987,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "FnHWfV49ywCtGCDTyf34AVN8BiXxcgXUKqLctkrkP1gQ"
+    },
+    "bsc:0x997a58129890bbda032231a52ed1ddc845fc18e1": {
+      "t": "2026-12-17T03:56Z",
+      "symbol": "SIREN",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0xb2af49dbf526054faf19602860a5e298a79f3d05"
     }
   }
 }
