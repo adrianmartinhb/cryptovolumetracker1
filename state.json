@@ -1861,6 +1861,34 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0xffd41513dff8f09edf8dec08790a1f41c1e6e8ee"
+    },
+    "he1iusmfkpAdwvxLNGV8Y1iSbj4rUy6yMhEA3fotn9A": {
+      "t": "2026-12-17T01:26Z",
+      "symbol": "hSOL",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "9m6cYJ8dd26Smzh35qDvFjkyqvMWYw1CwG5R5F7xWg9Q"
+    },
+    "bsc:0xc07e1300dc138601fa6b0b59f8d0fa477e690589": {
+      "t": "2026-12-17T01:26Z",
+      "symbol": "Q",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x8bafe0bdd3eb9ae0539f5b32e771c1a72a189b7f"
+    },
+    "bsc:0xb0f09ea9ae0515c3551080d4a745c8115aa30e37": {
+      "t": "2026-12-17T01:27Z",
+      "symbol": "DOS",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0xcbeaad783ffd2cea125e9d9b2ec21e639d20fa59"
+    },
+    "eth:0x163f8c2467924be0ae7b5347228cabf260318753": {
+      "t": "2026-12-17T01:27Z",
+      "symbol": "WLD",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x841820459769cd629b10a36fd12e603938cc2679"
     }
   }
 }
