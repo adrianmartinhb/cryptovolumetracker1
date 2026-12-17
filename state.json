@@ -2029,6 +2029,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x76a411f14a704099ba476ce8dffc288a53295218"
+    },
+    "eth:0x25b4f5d4c314bcd5d7962734936c957b947cb7cf": {
+      "t": "2026-12-17T05:43Z",
+      "symbol": "TGC",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x85aa97537837514a9229fcaeb66eeef7242122bf"
     }
   }
 }
