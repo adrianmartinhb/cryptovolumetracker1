@@ -2295,6 +2295,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "9uSc8XrFbKJBcFpcsNXaWJ4vu6YYDUVf8cQTsJJ8u5Wd"
+    },
+    "bsc:0x1d2f0da169ceb9fc7b3144628db156f3f6c60dbe": {
+      "t": "2026-12-17T20:27Z",
+      "symbol": "XRP",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0xe3d9f8ef633666771b7f1995aaedeb67d1b3c853"
     }
   }
 }
