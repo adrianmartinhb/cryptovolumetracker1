@@ -1994,6 +1994,27 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0xb2af49dbf526054faf19602860a5e298a79f3d05"
+    },
+    "qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5": {
+      "t": "2026-12-17T04:11Z",
+      "symbol": "MIMI",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "AQ1JPK8Wumtr6cAtybgqarzVZ6F3W2zZo9x9W5TNKw3j"
+    },
+    "CzLSujWBLFsSjncfkh59rUFqvafWcY5tzedWJSuypump": {
+      "t": "2026-12-17T04:11Z",
+      "symbol": "GOAT",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "9Tb2ohu5P16BpBarqd3N27WnkF51Ukfs8Z1GzzLDxVZW"
+    },
+    "bsc:0xb9e1fd5a02d3a33b25a14d661414e6ed6954a721": {
+      "t": "2026-12-17T04:12Z",
+      "symbol": "SOON",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x0b2eb4332a15e5165477aad2c79721925920a383"
     }
   }
 }
