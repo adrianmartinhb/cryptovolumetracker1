@@ -1966,6 +1966,20 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0x22356d6fde24c75b3d9d7819ab57f3f0449341c1db637db0b49ea5fb49b9fe3b"
+    },
+    "bsc:0xf8a0bf9cf54bb92f17374d9e9a321e6a111a51bd": {
+      "t": "2026-12-17T03:26Z",
+      "symbol": "LINK",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x0e1893beeb4d0913d26b9614b18aea29c56d94b9"
+    },
+    "eth:0xcf0c122c6b73ff809c693db761e7baebe62b6a2e": {
+      "t": "2026-12-17T03:27Z",
+      "symbol": "FLOKI",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xca7c2771d248dcbe09eabe0ce57a62e18da178c0"
     }
   }
 }
