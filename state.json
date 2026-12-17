@@ -2085,6 +2085,27 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "2iDaxyRLeT48triSUm8E84tdMMVyzzhmG1JS1S4gFGub"
+    },
+    "bsc:0xf39e4b21c84e737df08e2c3b32541d856f508e48": {
+      "t": "2026-12-17T09:48Z",
+      "symbol": "ESPORTS",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x83738a0b95cbd7dfd6989569a99edaed3dd704d0"
+    },
+    "bsc:0x6261963ebe9ff014aad10ecc3b0238d4d04e8353": {
+      "t": "2026-12-17T09:48Z",
+      "symbol": "HANA",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0xd21bc2291c1aef340f5265e257b18aa5dafed759"
+    },
+    "robinhood:0x2eb2849cde7957b86d0dfd4b59e450a9f9d15559": {
+      "t": "2026-12-17T09:48Z",
+      "symbol": "GH0ST",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x42ce003822cbaa9eb94e9e07ef8d988e5a998ded86b189fd4f3e25b68f001d01"
     }
   }
 }
