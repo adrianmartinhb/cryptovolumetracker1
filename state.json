@@ -2134,6 +2134,34 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x90512722b19945c7ec2746e34f45c301a5dadc830bb669056fa5fd5ad943e06e"
+    },
+    "MRNAzXzhNcaEXJPibHEn8cd4vyekCDiivTyEwswLUCT": {
+      "t": "2026-12-17T11:59Z",
+      "symbol": "MRNA",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "7F8VBHnZuLgVXjWydMXqfpMiNk9zzYNoqHdcknabpxVb"
+    },
+    "FtXH4AAgR8KMBR8zDfTfHnYdSStw2Am3iwq8TpoHpump": {
+      "t": "2026-12-17T11:59Z",
+      "symbol": "Intismeran",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "F1w2HgzJHTGVhDdH8u95gjSuWTjchGJfmukTyhXnTJYx"
+    },
+    "bsc:0x5fd86da9b05abe396fe9d02a4a213a7c00556503": {
+      "t": "2026-12-17T11:59Z",
+      "symbol": "MRNAB",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0xcc992887e9cee37a698541e2f6d1675453fbcfcc"
+    },
+    "robinhood:0x43b07d15ce533bec5476d70c22a78a1b2b662155": {
+      "t": "2026-12-17T11:59Z",
+      "symbol": "mrna",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0xb40196272a6d2eb5edf6d93bc4dc39856ad95e0e"
     }
   }
 }
