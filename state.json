@@ -1889,6 +1889,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x841820459769cd629b10a36fd12e603938cc2679"
+    },
+    "6d9fD5SxvN4DAG4SHQD8pebm8TM6XeSbYezPDjdapump": {
+      "t": "2026-12-17T01:41Z",
+      "symbol": "PINO",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "BHKyty1uDDxSwAkhkefn8ZwNQZjfQrmC672D2UW874dD"
     }
   }
 }
