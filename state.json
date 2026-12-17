@@ -2330,6 +2330,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "DA4pM4xSDY4M9V4CgAKKBVH1pw1yscTQQa5nEkGHuKpt"
+    },
+    "eth:0x0d8775f648430679a709e98d2b0cb6250d2887ef": {
+      "t": "2026-12-17T22:56Z",
+      "symbol": "BAT",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xb6909b960dbbe7392d405429eb2b3649752b4838"
     }
   }
 }
