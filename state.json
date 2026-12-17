@@ -1840,6 +1840,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x9aac67deef711d438ad711ae495b8cb43a6ee1a8"
+    },
+    "robinhood:0xca9c78dd337a67f6e0077f65f5e9218719d30edf": {
+      "t": "2026-12-17T00:41Z",
+      "symbol": "NET",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x0d662a58507a46cd6a22632228306dc0d9c26f5fce90c37ced3b8358db33deb3"
     }
   }
 }
