@@ -2267,6 +2267,20 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0xbf00c4eace0c7c0e014f73077b4511b832f315b3"
+    },
+    "bsc:0xcf3232b85b43bca90e51d38cc06cc8bb8c8a3e36": {
+      "t": "2026-12-17T18:47Z",
+      "symbol": "Beat",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0xb2842060d68177ff202e81b3bd8588630fe7ede60e1a19f4d327125f73ae92be"
+    },
+    "robinhood:0x92cf5e75a8f434e0beef197f4578093a24c11e18": {
+      "t": "2026-12-17T18:47Z",
+      "symbol": "NEMOCHONK",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x6b90edf6741519e1a8e188a484eb4dbc0a8f08f02576c8c2cd9f19aed593f4f7"
     }
   }
 }
