@@ -2232,6 +2232,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x385cd0e67ceae18d38c415bb01df62bace0c25ba"
+    },
+    "robinhood:0xa30fa36db767ad9ed3f7a60fc79526fb4d56d344": {
+      "t": "2026-12-17T16:11Z",
+      "symbol": "USO",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x02175608f1b5e6b5ed221ccfdc7be197d111d915"
     }
   }
 }
