@@ -2302,6 +2302,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0xe3d9f8ef633666771b7f1995aaedeb67d1b3c853"
+    },
+    "63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump": {
+      "t": "2026-12-17T20:56Z",
+      "symbol": "DMR",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "84ur2ZfNvubS6cw8WzRGFfiUQLioYw7c81NuR7ctfsh7"
     }
   }
 }
