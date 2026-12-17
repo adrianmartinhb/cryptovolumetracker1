@@ -2239,6 +2239,13 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0x02175608f1b5e6b5ed221ccfdc7be197d111d915"
+    },
+    "eth:0x8ed97a637a790be1feff5e888d43629dc05408f6": {
+      "t": "2026-12-17T17:23Z",
+      "symbol": "NPC",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x69c7bd26512f52bf6f76fab834140d13dda673ca"
     }
   }
 }
