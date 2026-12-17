@@ -1917,6 +1917,20 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x1d42064fc4beb5f8aaf85f4617ae8b3b5b8bd801"
+    },
+    "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump": {
+      "t": "2026-12-17T02:26Z",
+      "symbol": "ASSTRA",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "4sJTpNb8yQthAaq3ixM3fxohG71kytBB6BF1nrwLR2Mi"
+    },
+    "robinhood:0x98096d17e191b3da1d5f99a6d7b3584351b11e18": {
+      "t": "2026-12-17T02:27Z",
+      "symbol": "BONER",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x9c89b04303dfa76f3f6fb02c2b77be0e8a00ab8fa00d507119acd54ab3e8640d"
     }
   }
 }
