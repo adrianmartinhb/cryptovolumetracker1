@@ -2323,6 +2323,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x97a5a0b2d7ed3accb7fd6404a1f5ca29320905af"
+    },
+    "MukLDtJ8Cx9DxLbeyLRSWPSposTMWuwHANbuaudpump": {
+      "t": "2026-12-17T22:11Z",
+      "symbol": "OTC",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "DA4pM4xSDY4M9V4CgAKKBVH1pw1yscTQQa5nEkGHuKpt"
     }
   }
 }
