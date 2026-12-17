@@ -2162,6 +2162,34 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0xb40196272a6d2eb5edf6d93bc4dc39856ad95e0e"
+    },
+    "bsc:0xfb5b838b6cfeedc2873ab27866079ac55363d37e": {
+      "t": "2026-12-17T12:29Z",
+      "symbol": "FLOKI",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x231d9e7181e8479a8b40930961e93e7ed798542c"
+    },
+    "bsc:0xd5df4d260d7a0145f655bcbf3b398076f21016c7": {
+      "t": "2026-12-17T12:30Z",
+      "symbol": "AOP",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0xca3f029a70d5d90000e614afd29e5c833f33cea5"
+    },
+    "bsc:0x0f0df6cb17ee5e883eddfef9153fc6036bdb4e37": {
+      "t": "2026-12-17T12:30Z",
+      "symbol": "BAS",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0xa341e8e8ee6bf97fa1d18c2d12f00555dc78207e"
+    },
+    "robinhood:0x0b7c6c138dc75622f4200d157b13fb93e6bd94fa": {
+      "t": "2026-12-17T12:30Z",
+      "symbol": "MOW",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x5291cfd042d8a771a510534ee31090bc4f4dc72724871e8f321aecfd12332a9a"
     }
   }
 }
