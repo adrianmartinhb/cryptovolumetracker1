@@ -2022,6 +2022,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "EWhJZaM3t89x8d8wUJ5WrP1TMW8CBFJuySF837EBD5Wo"
+    },
+    "eth:0xf280b16ef293d8e534e370794ef26bf312694126": {
+      "t": "2026-12-17T05:26Z",
+      "symbol": "ASTEROID",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x76a411f14a704099ba476ce8dffc288a53295218"
     }
   }
 }
