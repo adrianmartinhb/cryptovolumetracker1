@@ -2113,6 +2113,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x0022f0dcd574a1e646250eebd086781823434504"
+    },
+    "eth:0x56072c95faa701256059aa122697b133aded9279": {
+      "t": "2026-12-17T10:28Z",
+      "symbol": "SKY",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x764510ab1d39cf300e7abe8f5b8977d18f290628"
     }
   }
 }
