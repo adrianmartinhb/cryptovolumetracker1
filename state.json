@@ -2015,6 +2015,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x0b2eb4332a15e5165477aad2c79721925920a383"
+    },
+    "2s9ycNwMgVCB4SWtXmTu14w1ospd88MVYZdHLVEHLdVC": {
+      "t": "2026-12-17T04:41Z",
+      "symbol": "SKYNET",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "EWhJZaM3t89x8d8wUJ5WrP1TMW8CBFJuySF837EBD5Wo"
     }
   }
 }
