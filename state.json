@@ -2120,6 +2120,20 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x764510ab1d39cf300e7abe8f5b8977d18f290628"
+    },
+    "bsc:0x8a01da0a917d6478fe45779d31f512f304e38129": {
+      "t": "2026-12-17T11:26Z",
+      "symbol": "POPMARTB",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x99a519838d9684d850f1c7f557e908347a6f6e71"
+    },
+    "eth:0x8236a87084f8b84306f72007f36f2618a5634494": {
+      "t": "2026-12-17T11:26Z",
+      "symbol": "LBTC",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x90512722b19945c7ec2746e34f45c301a5dadc830bb669056fa5fd5ad943e06e"
     }
   }
 }
