@@ -2253,6 +2253,20 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "DSUvc5qf5LJHHV5e2tD184ixotSnCnwj7i4jJa4Xsrmt"
+    },
+    "eth:0xb795d0f43edd388e1f392eaed005f80e03868a3e": {
+      "t": "2026-12-17T18:18Z",
+      "symbol": "DOOMSDAY",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x9260e5b4a31b9e3a6324e97a799a92df8e4e6b58f74471a673fc98a81d2529e3"
+    },
+    "eth:0x1f38d22f4ec3479c8268c85476b9418716bdb115": {
+      "t": "2026-12-17T18:18Z",
+      "symbol": "MEH",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xbf00c4eace0c7c0e014f73077b4511b832f315b3"
     }
   }
 }
