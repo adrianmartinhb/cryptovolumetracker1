@@ -2379,6 +2379,13 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0xe3de69c2f82a6aef9a97c67b3a908e46c2e78fcea81e17f111fc58810e455726"
+    },
+    "CGdXQv8HSMjB5XVc3TDD519EKKZx9cdiK7TUhy3upump": {
+      "t": "2026-12-18T01:42Z",
+      "symbol": "POLSIA",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "9zTgxX2GnkQkmfKv8EyG49dFhpeHUudWnDYVG2Jcbh9j"
     }
   }
 }
