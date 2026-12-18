@@ -2365,6 +2365,20 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x31d0e24bdb9359a09d810623112e257dabf0e974"
+    },
+    "xCpaBAXepo1YTYM4RHiMbhtkg6vfUaJz42HVSpepump": {
+      "t": "2026-12-18T01:27Z",
+      "symbol": "NOF",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "5TA5A7iNL9iGY13QjLqWabeCUkjTu2ahMqNmUJdvcvRm"
+    },
+    "robinhood:0x23885bc6321001ebaa0258a49f1467608b1dddab": {
+      "t": "2026-12-18T01:27Z",
+      "symbol": "JARIL",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0xe3de69c2f82a6aef9a97c67b3a908e46c2e78fcea81e17f111fc58810e455726"
     }
   }
 }
