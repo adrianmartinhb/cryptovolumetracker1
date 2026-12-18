@@ -2519,6 +2519,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0xb4c8930e5cd7628c70191dd91ba81741047af4b19951f9d02d846acd95eda026"
+    },
+    "bsc:0x7ab8d02cbb51ff7223fde700eaaa2a91bf750314": {
+      "t": "2026-12-18T13:21Z",
+      "symbol": "TART",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x30000a407fabebe29439f8e437050512ff6661be"
     }
   }
 }
