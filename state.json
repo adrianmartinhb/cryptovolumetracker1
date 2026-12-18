@@ -2694,6 +2694,27 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x913a4ed1636c474e6451b5e9249d94046a24bb33"
+    },
+    "C4KLpyAgKL65VQB4TgsLoE1nSt8pRBb4cMRdkEe1pump": {
+      "t": "2026-12-18T23:11Z",
+      "symbol": "e/opt",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "EpZ1PtJzqCVD9d2REGBEm4TP8C9V7yK9ifBt1U2XawSp"
+    },
+    "robinhood:0x6245e67affa44a23077f0ea7f981a8dc743a0c47": {
+      "t": "2026-12-18T23:12Z",
+      "symbol": "FRONG",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0xacea8920877840033f0275c37f9b61550b5326917e948bcf8339714d96f9521a"
+    },
+    "robinhood:0x477ecbd7ce29b9af5b608e0d34cf7e3a5dbe3f58": {
+      "t": "2026-12-18T23:12Z",
+      "symbol": "SINGULARITY",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x3afe9df2e934f2bf557f9ad090ebab5ee71d8c8b598f0b9f3fd3e1a6af57fa10"
     }
   }
 }
