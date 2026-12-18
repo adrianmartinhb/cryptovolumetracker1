@@ -2393,6 +2393,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x180efc1349a69390ade25667487a826164c9c6e4"
+    },
+    "robinhood:0x4db7374e966097be94c6680d49156d580f097bbf": {
+      "t": "2026-12-18T03:41Z",
+      "symbol": "TIBBIR",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0xbf7dc545ff6d3b0e23f6264f7c23d4fa16a0f3bb1b26eda350593bd63a94da97"
     }
   }
 }
