@@ -2715,6 +2715,13 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0x3afe9df2e934f2bf557f9ad090ebab5ee71d8c8b598f0b9f3fd3e1a6af57fa10"
+    },
+    "8xochELe6NSu6rY27L4JRJfEnbpoy8ZCGqh6ztzxpump": {
+      "t": "2026-12-18T23:41Z",
+      "symbol": "e/opt",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "Ha4Ah1mCE82hJzHthaUGxqg3rSA93bZwiDJPPyk7Sn3T"
     }
   }
 }
