@@ -2617,6 +2617,13 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0x9cc8c4f6118419a27f113723f1dea646685be55f"
+    },
+    "eth:0xc61d0af7ab4db058070915b7ef53d84f42ed6daf": {
+      "t": "2026-12-18T20:13Z",
+      "symbol": "LAURA",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x4941f10000894a474b82f668a2ec134664ad55d032752a73e532b367ee94d218"
     }
   }
 }
