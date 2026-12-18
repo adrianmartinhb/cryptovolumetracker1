@@ -2526,6 +2526,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x30000a407fabebe29439f8e437050512ff6661be"
+    },
+    "aT4HuPLLb5gYAzKQUCCaJ2PsYRwX1uscez3bvVDpump": {
+      "t": "2026-12-18T13:47Z",
+      "symbol": "USFF",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "BaKQ1HKAHFqsLi5oFFBfPHPpiRURG1A1sWmtp9xb3byg"
     }
   }
 }
