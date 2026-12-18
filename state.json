@@ -2547,6 +2547,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "DChXQ4qFPpNPEDfZLNiwvPhrVuuFGfqEDLAAZbiZHUWf"
+    },
+    "GbbesPbaYh5uiAZSYNXTc7w9jty1rpg3P9L4JeN4LkKc": {
+      "t": "2026-12-18T16:26Z",
+      "symbol": "TRX",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "HpgV2jnzgrGfrZjeZGkHgTnEgRFAhtzCVuk3BRFTFJwk"
     }
   }
 }
