@@ -2386,6 +2386,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "9zTgxX2GnkQkmfKv8EyG49dFhpeHUudWnDYVG2Jcbh9j"
+    },
+    "eth:0x62d0a8458ed7719fdaf978fe5929c6d342b0bfce": {
+      "t": "2026-12-18T02:28Z",
+      "symbol": "BEAM",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x180efc1349a69390ade25667487a826164c9c6e4"
     }
   }
 }
