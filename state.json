@@ -2421,6 +2421,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "7o3bfXjeDL6Wzuwk1VR8nvEwSJTA2hHJhBgUA95nFDDa"
+    },
+    "robinhood:0xa25b2ab5e74227445177479216626ccffc42019a": {
+      "t": "2026-12-18T07:16Z",
+      "symbol": "Pnut",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x4ceea6a552ed791e496d287fe07176130ccc92660260b2920ed4ad423d9f0f6c"
     }
   }
 }
