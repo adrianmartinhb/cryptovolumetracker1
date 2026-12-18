@@ -2533,6 +2533,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "BaKQ1HKAHFqsLi5oFFBfPHPpiRURG1A1sWmtp9xb3byg"
+    },
+    "DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump": {
+      "t": "2026-12-18T13:58Z",
+      "symbol": "AVA",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "GjvW8JQSpKG5ogjyD3zozfaeJSShTajS5ZFrexT8L12k"
     }
   }
 }
