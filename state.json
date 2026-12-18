@@ -2631,6 +2631,13 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0x3df16f271060e4941c0386047def159f42e629dc0455db623c5b363eeacbcc1d"
+    },
+    "eth:0xfd36fa88bb3fea8d1264fc89d70723b6a2b56958": {
+      "t": "2026-12-18T20:42Z",
+      "symbol": "wXTM",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x530581e8b4dff575d96af96cbfb74d0cc4ed0ec0cb7c953f491c7a60a787412d"
     }
   }
 }
