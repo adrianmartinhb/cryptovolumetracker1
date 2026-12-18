@@ -2582,6 +2582,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "8Vt1G5VnQnvLHFfbKek4bCLSrnC7sUjMXWP6hhNNWbUy"
+    },
+    "eth:0xa12cc123ba206d4031d1c7f6223d1c2ec249f4f3": {
+      "t": "2026-12-18T19:04Z",
+      "symbol": "ZAMA",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x4d68b530920d26c3b01c99fecc19e21011b72bbd"
     }
   }
 }
