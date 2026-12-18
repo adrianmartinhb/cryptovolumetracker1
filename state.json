@@ -2554,6 +2554,27 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "HpgV2jnzgrGfrZjeZGkHgTnEgRFAhtzCVuk3BRFTFJwk"
+    },
+    "orcaEKTdK7LKz57vaAYr9QeNsVEPfiu6QeMU1kektZE": {
+      "t": "2026-12-18T17:50Z",
+      "symbol": "ORCA",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "Hxw77h9fEx598afiiZunwHaX3vYu9UskDk9EpPNZp1mG"
+    },
+    "bsc:0xea37a8de1de2d9d10772eeb569e28bfa5cb17707": {
+      "t": "2026-12-18T17:50Z",
+      "symbol": "JCT",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x7bb2f6dab157e444ad8717b0178035c1b1cf24958b37c2a205e61a3582283249"
+    },
+    "eth:0xfaba6f8e4a5e8ab82f62fe7c39859fa577269be3": {
+      "t": "2026-12-18T17:51Z",
+      "symbol": "ONDO",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x7b1e5d984a43ee732de195628d20d05cfabc3cc7"
     }
   }
 }
