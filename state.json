@@ -2680,6 +2680,13 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0x64113adb65868db9f7f4606af80ba813035abc4f90b5cf53fb5111e6ef6a67e5"
+    },
+    "bsc:0xe50e3d1a46070444f44df911359033f2937fcc13": {
+      "t": "2026-12-18T22:26Z",
+      "symbol": "SQD",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x43256d0dcc2571e564311edb6d7e8f076a72fc46"
     }
   }
 }
