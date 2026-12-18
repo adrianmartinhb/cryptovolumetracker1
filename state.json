@@ -2673,6 +2673,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x22af7297243c4eef12e2d5a4f888b92e56bf127c"
+    },
+    "robinhood:0xb1d3ea3466d3b0598d2f7a308840965a3b771e18": {
+      "t": "2026-12-18T21:56Z",
+      "symbol": "CALYPSO",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x64113adb65868db9f7f4606af80ba813035abc4f90b5cf53fb5111e6ef6a67e5"
     }
   }
 }
