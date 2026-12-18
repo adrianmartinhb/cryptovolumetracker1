@@ -2624,6 +2624,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x4941f10000894a474b82f668a2ec134664ad55d032752a73e532b367ee94d218"
+    },
+    "robinhood:0xc60ba256b44334a0cd2c7242e98b88f031abb006": {
+      "t": "2026-12-18T20:27Z",
+      "symbol": "V4",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x3df16f271060e4941c0386047def159f42e629dc0455db623c5b363eeacbcc1d"
     }
   }
 }
