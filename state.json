@@ -2652,6 +2652,27 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0xc61284332117c3fb23a2a56cceffd07f7af60029"
+    },
+    "5XyKkFaJpAmsH4Tf2EFj3S61W3hC5cJhxNZQQ5h1pump": {
+      "t": "2026-12-18T21:29Z",
+      "symbol": "Luigi",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "AWcXGpmBGvhyZgWE4rEfSTFoDgHHrHa12fhyjqBvqeUL"
+    },
+    "6AVAUKa9uxQpruHZUinFECpXEh1usRVtzQWK8N2wpump": {
+      "t": "2026-12-18T21:29Z",
+      "symbol": "SCAM",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "B5K3qfft5ALRJBskL7qJPDzbbW76TXLkfKSd1mP4MtgN"
+    },
+    "bsc:0xeccbb861c0dda7efd964010085488b69317e4444": {
+      "t": "2026-12-18T21:29Z",
+      "symbol": "\u9f99\u867e",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x22af7297243c4eef12e2d5a4f888b92e56bf127c"
     }
   }
 }
