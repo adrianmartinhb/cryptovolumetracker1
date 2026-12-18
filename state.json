@@ -2400,6 +2400,20 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0xbf7dc545ff6d3b0e23f6264f7c23d4fa16a0f3bb1b26eda350593bd63a94da97"
+    },
+    "BMKdM4yUxX12moFqVk195k7coMbaybd4RUKCUdm7D1Sk": {
+      "t": "2026-12-18T05:28Z",
+      "symbol": "IBM",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "ABrbDSKbDZRvn4oByMksSTQLmc5JZZ7c7U2zx1Lkmq1w"
+    },
+    "eth:0x7558ea4428f96c321c3e9088a111dc3cabe7f4b9": {
+      "t": "2026-12-18T05:29Z",
+      "symbol": "CLAUDIA",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x51fda61d2b7e6510a1e0a1aedd3262117accb692c3214db0695ea920b0095ec0"
     }
   }
 }
