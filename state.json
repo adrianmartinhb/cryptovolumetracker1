@@ -2435,6 +2435,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "HEfCgvrxoHKZziu2kZL98oqQudbNBkFSHsUMyWMEW1xT"
+    },
+    "bsc:0x69c98386f337109d5e3afc734a8c07c4251f6666": {
+      "t": "2026-12-18T08:14Z",
+      "symbol": "RATS",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0xc87f80ffd7847c0e4f4aca38c6810608fe5a2461"
     }
   }
 }
