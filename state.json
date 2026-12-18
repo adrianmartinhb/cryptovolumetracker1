@@ -2470,6 +2470,20 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0xa5f23cae4e5c3388c5a8a6b08a83f53e56df8f1a63757e606b362994b68a2361"
+    },
+    "BXDaQiQRQrkE3rUihGyiKr6V9qw3GfWWC1bgu9pbpump": {
+      "t": "2026-12-18T10:01Z",
+      "symbol": "CHADMAS",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "4MuMsXshDf9ZEqcQNDMfjPrhwHMLzWwvTSr7F9wkiNBU"
+    },
+    "eth:0xb1d1eae60eea9525032a6dcb4c1ce336a1de71be": {
+      "t": "2026-12-18T10:01Z",
+      "symbol": "DRV",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xe365888210ce70d627e4dfe6b6a1d4bac77eabfb063bd0e4724595282bb1c1cc"
     }
   }
 }
