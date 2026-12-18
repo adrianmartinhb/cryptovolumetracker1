@@ -2575,6 +2575,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x7b1e5d984a43ee732de195628d20d05cfabc3cc7"
+    },
+    "BLKKYfF41c6xRPrtX1rdYbxLE1xxEdZUnxQsB5hcZ8Nf": {
+      "t": "2026-12-18T18:41Z",
+      "symbol": "BLK",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "8Vt1G5VnQnvLHFfbKek4bCLSrnC7sUjMXWP6hhNNWbUy"
     }
   }
 }
