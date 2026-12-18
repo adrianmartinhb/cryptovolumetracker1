@@ -2687,6 +2687,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x43256d0dcc2571e564311edb6d7e8f076a72fc46"
+    },
+    "bsc:0xbf5140a22578168fd562dccf235e5d43a02ce9b1": {
+      "t": "2026-12-18T22:41Z",
+      "symbol": "UNI",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x913a4ed1636c474e6451b5e9249d94046a24bb33"
     }
   }
 }
