@@ -2463,6 +2463,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0xc555d55279023e732ccd32d812114caf5838fd46"
+    },
+    "robinhood:0x5d3a1ff2b6bab83b63cd9ad0787074081a52ef34": {
+      "t": "2026-12-18T09:33Z",
+      "symbol": "USDe",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0xa5f23cae4e5c3388c5a8a6b08a83f53e56df8f1a63757e606b362994b68a2361"
     }
   }
 }
