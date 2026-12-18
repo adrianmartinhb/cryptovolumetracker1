@@ -2540,6 +2540,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "GjvW8JQSpKG5ogjyD3zozfaeJSShTajS5ZFrexT8L12k"
+    },
+    "9hjBLBrc7WZW2H8UQvBAvG5WiTZotXUv2Bdcn4f4pump": {
+      "t": "2026-12-18T14:28Z",
+      "symbol": "DCTY",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "DChXQ4qFPpNPEDfZLNiwvPhrVuuFGfqEDLAAZbiZHUWf"
     }
   }
 }
