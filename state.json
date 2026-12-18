@@ -2491,6 +2491,34 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "CLbgx4CERXguPAuFWKmUHYkk2EftguU6dr3WhCAH7sYr"
+    },
+    "9VgxBSbNXQNqLXeuiB5Rc5zrZKvTTzVBbdHdqewcpump": {
+      "t": "2026-12-18T12:42Z",
+      "symbol": "ABTC",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "EMjbuimTa6MWjnHdWULT7UXh63NMnjHZX5MjUshzYZTm"
+    },
+    "HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump": {
+      "t": "2026-12-18T12:42Z",
+      "symbol": "EARTH",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "3YpY2LNzeo4cYhFTEL8VvxyU8cot2FaVT3rsDZmgHnpa"
+    },
+    "d5uta73dmjDdqSkjXKtToxDhXNA1Vnvs5N1uyyZpump": {
+      "t": "2026-12-18T12:42Z",
+      "symbol": "USFF",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "BU8ehrkiwpJvZNybpVNbFDKZ36tugbGLvvBVioAXkWDZ"
+    },
+    "eth:0xf35894f2ae1396a1ec0d5d240ff34e14f637f268": {
+      "t": "2026-12-18T12:43Z",
+      "symbol": "SAKURA",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xb4c8930e5cd7628c70191dd91ba81741047af4b19951f9d02d846acd95eda026"
     }
   }
 }
