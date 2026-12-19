@@ -2925,6 +2925,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "1zZFhweiSVLkAUYgMUUtH8KSmq6yozQksLWbFwqJEzZ"
+    },
+    "Xs2yquAgsHByNzx68WJC55WHjHBvG9JsMB7CWjTLyPy": {
+      "t": "2026-12-19T17:13Z",
+      "symbol": "DFDVx",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "3gWCs8qSArPeiksbmFbJrjD5UXYEdq7us8u1j64VU6Xy"
     }
   }
 }
