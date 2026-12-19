@@ -2820,6 +2820,20 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "AiGRqBm8zaM3ZKrEdDCg3bsTZYoh2YBvx71hzUSz5AXA"
+    },
+    "5z3EqYQo9HiCEs3R84RCDMu2n7anpDMxRhdK8PSWmrRC": {
+      "t": "2026-12-19T07:56Z",
+      "symbol": "PONKE",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "5uTwG3y3F5cx4YkodgTjWEHDrX5HDKZ5bZZ72x8eQ6zE"
+    },
+    "robinhood:0x89b76dcdda801f2e456765742c64950eb2a0c93c": {
+      "t": "2026-12-19T07:56Z",
+      "symbol": "BORRO",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x8f6f9a474cbaa1b6b7cab7efa61073f08cc0dc9768214f65fa66a158208fd115"
     }
   }
 }
