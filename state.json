@@ -2995,6 +2995,27 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "6W2rCGgHgS9XDFP6p3UWcjk2Q5zvceysvJj8kq9keEi2"
+    },
+    "HLSZxBtsx4hhLv2xACtS2wySNMzVHr5r2Yf3ZwPPMihQ": {
+      "t": "2026-12-19T21:41Z",
+      "symbol": "TRENCHES",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "EDjb7WiU9mRDBvW8AovqvF3HPvNM6mJWx1VSbpfubtwD"
+    },
+    "BWJoHnBQd4d9fiP7jbAa1EeJiyssU6CdmjaqcmmYpump": {
+      "t": "2026-12-19T21:42Z",
+      "symbol": "PEPEMAS",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "ADCCBcyxPCS8CqJcY4m91fVmiXHJvk3FQiTZ37VSvae4"
+    },
+    "eth:0x8bb6aa42be6551d9843ce3f4ec5297b6c0d9179c": {
+      "t": "2026-12-19T21:42Z",
+      "symbol": "SP",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x7b0462ffc91785028b67d6411a410661e909fc98e7f8d7657c8fc9f23f45df0a"
     }
   }
 }
