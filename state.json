@@ -2792,6 +2792,13 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0x8cd848ce18b829c5c769aff27164078bb52e0e97"
+    },
+    "bsc:0x5c85d6c6825ab4032337f11ee92a72df936b46f6": {
+      "t": "2026-12-19T07:00Z",
+      "symbol": "mubarak",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x90a54475d512b8f3852351611c38fad30a513491"
     }
   }
 }
