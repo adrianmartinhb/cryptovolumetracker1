@@ -2736,6 +2736,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0xb467d2f040944f2dbdff34c4454bd6a1fba0d828"
+    },
+    "bsc:0x570a5d26f7765ecb712c0924e4de545b89fd43df": {
+      "t": "2026-12-19T00:41Z",
+      "symbol": "SOL",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0xbffec96e8f3b5058b1817c14e4380758fada01ef"
     }
   }
 }
