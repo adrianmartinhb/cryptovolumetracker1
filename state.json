@@ -2855,6 +2855,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x5a0963ae18c4ae2b33e2f2f15c0a91f969ffe69f"
+    },
+    "robinhood:0xd904827954c675ab1e5b6bea0e27129fd755c9b2": {
+      "t": "2026-12-19T12:12Z",
+      "symbol": "CATRO",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x3991330e637dfcba5dca3bda9289384eea2fe9fc3b753a6f2c3de8462527a0ff"
     }
   }
 }
