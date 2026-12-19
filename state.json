@@ -2869,6 +2869,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0xe783283adf1c9ddc61cf23eea4a71b9e43b68f78"
+    },
+    "robinhood:0x4128984cb968be2f8864f5b44221b960659bae9e": {
+      "t": "2026-12-19T12:56Z",
+      "symbol": "EARTH",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0xb8dc4075602f850c919b243cf4995beaa64d1d50"
     }
   }
 }
