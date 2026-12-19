@@ -2939,6 +2939,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0xf0a949d3d93b833c183a27ee067165b6f2c9625e"
+    },
+    "robinhood:0x57c0e45cb534413d1c20a4240955d6bb250bb4f1": {
+      "t": "2026-12-19T18:27Z",
+      "symbol": "UP",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x23d641feccd207e8794c593e8240444a0674c4ba"
     }
   }
 }
