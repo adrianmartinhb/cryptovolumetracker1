@@ -2848,6 +2848,13 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0x058f3541690fc25f9a45817443cd45a4dfc7d14f9d36c825a2265bbbc3a652a1"
+    },
+    "bsc:0x05296f8ede17a56ff900213b5a973f280f94a599": {
+      "t": "2026-12-19T11:12Z",
+      "symbol": "T21B",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x5a0963ae18c4ae2b33e2f2f15c0a91f969ffe69f"
     }
   }
 }
