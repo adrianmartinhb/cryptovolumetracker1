@@ -2918,6 +2918,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x71b01ebddd797c8e9e0b003ea2f4fd207fbf46cc"
+    },
+    "MRVLSjkR2ceUBukujaD3xCyHP1H3B2SzpsNTZF546jo": {
+      "t": "2026-12-19T16:56Z",
+      "symbol": "MRVL",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "1zZFhweiSVLkAUYgMUUtH8KSmq6yozQksLWbFwqJEzZ"
     }
   }
 }
