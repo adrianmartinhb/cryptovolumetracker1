@@ -2743,6 +2743,20 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0xbffec96e8f3b5058b1817c14e4380758fada01ef"
+    },
+    "robinhood:0x8eaa17be69ae9616cede4671e6d837bb89491e18": {
+      "t": "2026-12-19T02:41Z",
+      "symbol": "CPU",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0xaf8aa959b7e460fbbc61d25b9896a6e3f92cbf3a2bde01fa2b5ac811f2d6a986"
+    },
+    "robinhood:0xc72b96e0e48ecd4dc75e1e45396e26300bc39681": {
+      "t": "2026-12-19T02:42Z",
+      "symbol": "INTC",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x7fb585f108d921de3b197cf7e26b5aebc96b035fec13f972b868e008ea062394"
     }
   }
 }
