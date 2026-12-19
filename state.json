@@ -2771,6 +2771,27 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "Af5BpQNUnxVLHs6dkJfEctfBr5Px5amyt4cX8nuKhNna"
+    },
+    "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump": {
+      "t": "2026-12-19T06:14Z",
+      "symbol": "three",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "5ByL7MZoLABYnwMPZKPKjf4MGkZ7FeBzrAnos19Pre2z"
+    },
+    "robinhood:0x8650b622ba084ee0d570baa3c66da9f541761e18": {
+      "t": "2026-12-19T06:14Z",
+      "symbol": "BOB",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x01ab11ce086d348bd36564f650f5e7424294b6fe64158f148dea0bf5d7a58f93"
+    },
+    "robinhood:0x980dcf6766fa79f5cf0c4aadb3ab477ff15a9619": {
+      "t": "2026-12-19T06:14Z",
+      "symbol": "ibm",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x8cd848ce18b829c5c769aff27164078bb52e0e97"
     }
   }
 }
