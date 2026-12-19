@@ -2967,6 +2967,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "29ih2LoBUjozC8Zi7wiWwHqYBwZ5er4FmpPfYykPiZJL"
+    },
+    "robinhood:0xae384197cc8172ff6299f36bca538e690fccd48d": {
+      "t": "2026-12-19T19:42Z",
+      "symbol": "HINE",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x8468662bb6410e5e12c49459b563a8ac56be1295f2bb964f200c3852da49f1a2"
     }
   }
 }
