@@ -2960,6 +2960,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0xbb7dcdf040346422341c7b844a18663932336606"
+    },
+    "XsoBhf2ufR8fTyNSjqfU71DYGaE6Z3SUGAidpzriAA4": {
+      "t": "2026-12-19T19:26Z",
+      "symbol": "PLTRx",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "29ih2LoBUjozC8Zi7wiWwHqYBwZ5er4FmpPfYykPiZJL"
     }
   }
 }
