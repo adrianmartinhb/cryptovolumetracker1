@@ -2988,6 +2988,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "2ZJpQEnyTugE237Cs9X5FHPrXhPauC6DBx5jLV5FqyV7"
+    },
+    "8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump": {
+      "t": "2026-12-19T21:13Z",
+      "symbol": "BAWK",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "6W2rCGgHgS9XDFP6p3UWcjk2Q5zvceysvJj8kq9keEi2"
     }
   }
 }
