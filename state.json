@@ -2764,6 +2764,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x3cd338c3bb249b6b3c55799f85a589febbbff9dd"
+    },
+    "218CeqjzrL5ZnAn8xk3PXn97U4TxjX9VRTNTttLUBAGS": {
+      "t": "2026-12-19T04:56Z",
+      "symbol": "STEVE",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "Af5BpQNUnxVLHs6dkJfEctfBr5Px5amyt4cX8nuKhNna"
     }
   }
 }
