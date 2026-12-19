@@ -2722,6 +2722,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "Ha4Ah1mCE82hJzHthaUGxqg3rSA93bZwiDJPPyk7Sn3T"
+    },
+    "METAewgxyPbgwsseH8T16a39CQ5VyVxZi9zXiDPY18m": {
+      "t": "2026-12-19T00:11Z",
+      "symbol": "MPLX",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "BxRhW4q1wTRwJkJ1C4NR4yJCRL2uusoju4g1bVenspZK"
     }
   }
 }
