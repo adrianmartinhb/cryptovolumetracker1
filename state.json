@@ -2813,6 +2813,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "6wXTJaLNN3GCUJajJ9Vj2te51zsNgPVXV37EbFGRAjLz"
+    },
+    "AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump": {
+      "t": "2026-12-19T07:41Z",
+      "symbol": "RATTLE",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "AiGRqBm8zaM3ZKrEdDCg3bsTZYoh2YBvx71hzUSz5AXA"
     }
   }
 }
