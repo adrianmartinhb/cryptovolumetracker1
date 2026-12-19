@@ -2841,6 +2841,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0xdd2d5c73eb05df10fa06aac63cb6178116b5e2f6"
+    },
+    "robinhood:0xf71bbe05659ab9da7b47716b92e96c52ca005c43": {
+      "t": "2026-12-19T09:56Z",
+      "symbol": "CLANKER",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x058f3541690fc25f9a45817443cd45a4dfc7d14f9d36c825a2265bbbc3a652a1"
     }
   }
 }
