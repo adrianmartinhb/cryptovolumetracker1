@@ -2806,6 +2806,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x230ecd3c25b44af30db59c15f70df7794eb13f67a200f230b7400daa96fe804d"
+    },
+    "6zzzG49KX5nksnqfogs31dwoMYSHaJXkropKbv1QZVga": {
+      "t": "2026-12-19T07:27Z",
+      "symbol": "Malfoid",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "6wXTJaLNN3GCUJajJ9Vj2te51zsNgPVXV37EbFGRAjLz"
     }
   }
 }
