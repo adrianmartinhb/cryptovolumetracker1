@@ -2904,6 +2904,20 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0xa46466ad5507be77ff5abdc27df9dfeda9bd7aee"
+    },
+    "cbLTC4T5NpzSUtQ7ekgEMZGaUPVJY1ko6BUikqa4gGf": {
+      "t": "2026-12-19T16:41Z",
+      "symbol": "cbLTC",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "5CjfHvX8LhU3Phmu4fQWo91cHPtKGemFTC2xm7Us4Koc"
+    },
+    "bsc:0x4338665cbb7b2485a8855a139b75d5e34ab0db94": {
+      "t": "2026-12-19T16:42Z",
+      "symbol": "LTC",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x71b01ebddd797c8e9e0b003ea2f4fd207fbf46cc"
     }
   }
 }
