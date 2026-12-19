@@ -2757,6 +2757,13 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0x7fb585f108d921de3b197cf7e26b5aebc96b035fec13f972b868e008ea062394"
+    },
+    "bsc:0x85eac5ac2f758618dfa09bdbe0cf174e7d574d5b": {
+      "t": "2026-12-19T04:41Z",
+      "symbol": "TRX",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x3cd338c3bb249b6b3c55799f85a589febbbff9dd"
     }
   }
 }
