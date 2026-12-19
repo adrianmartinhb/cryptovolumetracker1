@@ -2729,6 +2729,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "BxRhW4q1wTRwJkJ1C4NR4yJCRL2uusoju4g1bVenspZK"
+    },
+    "eth:0x579cea1889991f68acc35ff5c3dd0621ff29b0c9": {
+      "t": "2026-12-19T00:26Z",
+      "symbol": "IQ",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xb467d2f040944f2dbdff34c4454bd6a1fba0d828"
     }
   }
 }
