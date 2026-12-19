@@ -2890,6 +2890,20 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0xfe2bcf62896f50c30b1aaff71262cb102b4c5d08354d3181fc1d68874f51324a"
+    },
+    "bsc:0x9b0189b80c7041c98ce354531e039b8f0fa7258d": {
+      "t": "2026-12-19T15:26Z",
+      "symbol": "STRN",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0xc387743f4e9482eb45322f5ff8a4e6704824420c312f81b77891132bf1de1c0c"
+    },
+    "eth:0x6810e776880c02933d47db1b9fc05908e5386b96": {
+      "t": "2026-12-19T15:27Z",
+      "symbol": "GNO",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xa46466ad5507be77ff5abdc27df9dfeda9bd7aee"
     }
   }
 }
