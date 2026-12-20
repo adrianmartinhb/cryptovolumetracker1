@@ -3016,6 +3016,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x7b0462ffc91785028b67d6411a410661e909fc98e7f8d7657c8fc9f23f45df0a"
+    },
+    "ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump": {
+      "t": "2026-12-20T00:56Z",
+      "symbol": "PEARL",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "GjKi5jDvEHafFppMU7cLorkRptAQfyrxbzVwZZfapA14"
     }
   }
 }
