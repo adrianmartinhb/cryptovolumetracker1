@@ -3254,6 +3254,27 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x35e7dc4068b1af8375ac0fea6db7fcec8ee0dcdd2288117aa415bee73c91dbd8"
+    },
+    "T9P5KPHPgg27pMrSQ1Vy4GmhqmKRJhgPmYoR2U6pump": {
+      "t": "2026-12-20T20:27Z",
+      "symbol": "FASTERMP",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "8u9kLava4XHrZKxVpDgtf3ASKpmzatdf6wgHc4t8Bnt9"
+    },
+    "5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump": {
+      "t": "2026-12-20T20:27Z",
+      "symbol": "PARTY",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "FMZamDcVJZBtpUKFao2q9JF7FHLDhWuWHPcZSvVnsY2i"
+    },
+    "eth:0x6c5ba91642f10282b576d91922ae6448c9d52f4e": {
+      "t": "2026-12-20T20:27Z",
+      "symbol": "PHA",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x8867f20c1c63baccec7617626254a060eeb0e61e"
     }
   }
 }
