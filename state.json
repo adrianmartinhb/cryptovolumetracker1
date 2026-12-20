@@ -3114,6 +3114,13 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0x5406a612db5cb20780a4de5ca1b1a68697f1270b657511d20337250aced5139f"
+    },
+    "bsc:0x0b00494577c64b852a3530bd2069ea88e1b67777": {
+      "t": "2026-12-20T08:11Z",
+      "symbol": "ZGOAT",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x6354484dbba1cdbc6e33751506f87b79b2b3a098"
     }
   }
 }
