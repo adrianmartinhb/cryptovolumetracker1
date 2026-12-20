@@ -3163,6 +3163,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "HEPMmzJFWSdxXsdwaZxBuzrwEDzMjV7ybka1NCVKWEdN"
+    },
+    "eth:0x50d1c9771902476076ecfc8b2a83ad6b9355a4c9": {
+      "t": "2026-12-20T15:42Z",
+      "symbol": "FTX Token",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x7825de5586e4d2fd04459091bbe783fa243e1bf3"
     }
   }
 }
