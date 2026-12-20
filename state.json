@@ -3170,6 +3170,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x7825de5586e4d2fd04459091bbe783fa243e1bf3"
+    },
+    "robinhood:0xe934e36a439c94017b64a3fece66af12099abf50": {
+      "t": "2026-12-20T16:11Z",
+      "symbol": "STONKBROKER",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0xd33c8fd38b06e989cdbd4dffdefab71c4bdd415b24964c8d69e38ff35b068f92"
     }
   }
 }
