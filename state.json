@@ -3023,6 +3023,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "GjKi5jDvEHafFppMU7cLorkRptAQfyrxbzVwZZfapA14"
+    },
+    "BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH": {
+      "t": "2026-12-20T01:15Z",
+      "symbol": "OPCAT",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "GjTpwasQpHWQGCaCqG5V4WHfUWXxsWLD47giJ5qQVEHR"
     }
   }
 }
