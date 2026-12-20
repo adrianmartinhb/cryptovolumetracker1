@@ -3065,6 +3065,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x309ae73ef85ab81f3b400072eb8bf765fa3bfa45d9070918f8055a6ac1c86136"
+    },
+    "bsc:0xd5eaaac47bd1993d661bc087e15dfb079a7f3c19": {
+      "t": "2026-12-20T05:41Z",
+      "symbol": "KOMA",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x0ec12db33551afba853b691b4edf49196ea0e99a"
     }
   }
 }
