@@ -3086,6 +3086,20 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0xd57467b3114eb68dd57ee541875d157ec71ecd0fdb3fc5d3e87a91f0b7f9991a"
+    },
+    "eth:0x8390a1da07e376ef7add4be859ba74fb83aa02d5": {
+      "t": "2026-12-20T06:56Z",
+      "symbol": "GROK",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x69c66beafb06674db41b22cfc50c34a93b8d82a2"
+    },
+    "robinhood:0x7ec2f47dee7188d3344d44c306d55148c5232bee": {
+      "t": "2026-12-20T06:57Z",
+      "symbol": "INUTILITY",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x40a7fac977781350a1491915de26ce3d3d8de50f"
     }
   }
 }
