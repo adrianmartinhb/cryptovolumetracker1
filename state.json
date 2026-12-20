@@ -3247,6 +3247,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0xac4fd96fcf729390a3c8044422a529028ec36751"
+    },
+    "eth:0xcc4e173760b7444a0ed069d25a66ac91e9ccec60": {
+      "t": "2026-12-20T19:56Z",
+      "symbol": "ULTIMATE",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x35e7dc4068b1af8375ac0fea6db7fcec8ee0dcdd2288117aa415bee73c91dbd8"
     }
   }
 }
