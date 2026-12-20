@@ -3275,6 +3275,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x8867f20c1c63baccec7617626254a060eeb0e61e"
+    },
+    "eth:0x6de037ef9ad2725eb40118bb1702ebb27e4aeb24": {
+      "t": "2026-12-20T20:57Z",
+      "symbol": "RNDR",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xe936f0073549ad8b1fa53583600d629ba9375161"
     }
   }
 }
