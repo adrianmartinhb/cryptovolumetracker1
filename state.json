@@ -3282,6 +3282,20 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0xe936f0073549ad8b1fa53583600d629ba9375161"
+    },
+    "robinhood:0xb273604af236a979ae5d2b9899ae5ef6a81a1e18": {
+      "t": "2026-12-20T21:11Z",
+      "symbol": "AGI",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x21d3d14bfdd1f03dd8121f42c0175642bf21c0e6f12fc7dfb89af94371ab81dd"
+    },
+    "robinhood:0xce4c9418b8e9bcad3e4ba2bd84123a49a6911e18": {
+      "t": "2026-12-20T21:12Z",
+      "symbol": "RSI",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0xba032a22521f6eda5ded133a1b0e5cbb74c5e84e0579310f7aa8161a5aaff49b"
     }
   }
 }
