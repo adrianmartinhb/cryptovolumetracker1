@@ -3030,6 +3030,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "GjTpwasQpHWQGCaCqG5V4WHfUWXxsWLD47giJ5qQVEHR"
+    },
+    "4EaAQNk8PJxP3YYbFYxPkMgQas6W2uGMAHAmzNb8JbcC": {
+      "t": "2026-12-20T01:56Z",
+      "symbol": "GEMINI HEL",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "BupsQ5CbmVL5RkSQBe2RbmrKn9U3KzuyKNoHU3fkWd1W"
     }
   }
 }
