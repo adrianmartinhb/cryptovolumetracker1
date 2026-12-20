@@ -3149,6 +3149,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "EEPewRCTsB5c5VfyWF7NnoACDegzVMDdTwNzqoTfe9K"
+    },
+    "eth:0xfa6c0088f99b8a5394363b1f9f9a7c0cb337f9d8": {
+      "t": "2026-12-20T13:11Z",
+      "symbol": "FLOKIMAS",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x71cfb73992ec1e4dfc3edbe5b774a53d275ba11ec4a932e3ede405a4d9967fcf"
     }
   }
 }
