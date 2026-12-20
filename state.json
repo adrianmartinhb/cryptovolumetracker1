@@ -3317,6 +3317,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "5jUWCq5Z7RZGXuP6xt5cpPvwYB1zXPJPoii5fiNL7Kts"
+    },
+    "jupSoLaHXQiZZTSfEWMTRRgpnyFm8f6sZdosWBjx93v": {
+      "t": "2026-12-20T23:57Z",
+      "symbol": "JupSOL",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "bNcdL9Hy85c9qb4hRavAUFtJUiyRPh3u96jerFqZQq6"
     }
   }
 }
