@@ -3226,6 +3226,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "APdJXdfg1BtzGn5nr9uiVsASBf7s7aYwJ5HjEHW25iGE"
+    },
+    "DCHLn5uLCDjPcmyxqeV3EFA1hAT518RR3u7gQe8iUiYQ": {
+      "t": "2026-12-20T18:41Z",
+      "symbol": "DHC",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "7ZRtFcgfxKcUfdACiWf9abqBs9mVy569VeDLdLxb7Ztx"
     }
   }
 }
