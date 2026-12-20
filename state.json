@@ -3205,6 +3205,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x30305b22fc2830b42908993e668b31b7234a9737"
+    },
+    "bsc:0x67ee3cb086f8a16f34bee3ca72fad36f7db929e2": {
+      "t": "2026-12-20T17:41Z",
+      "symbol": "DODO",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0xa9986fcbdb23c2e8b11ab40102990a08f8e58f06"
     }
   }
 }
