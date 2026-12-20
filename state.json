@@ -3184,6 +3184,20 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x69eef1f381daeeb3584700939b174c84fdf374972eb37bd1d932d07675044a48"
+    },
+    "eth:0x2260fac5e5542a773aa44fbcfedf7c193bc2c599": {
+      "t": "2026-12-20T16:56Z",
+      "symbol": "WBTC",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x4585fe77225b41b697c938b018e2ac67ac5a20c0"
+    },
+    "eth:0x514910771af9ca656af840dff83e8264ecf986ca": {
+      "t": "2026-12-20T16:57Z",
+      "symbol": "LINK",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xa6cc3c2531fdaa6ae1a3ca84c2855806728693e8"
     }
   }
 }
