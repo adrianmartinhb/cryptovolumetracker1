@@ -3128,6 +3128,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x0e6e1f47c64f517fc9dc35698718c7dfc708d534"
+    },
+    "bsc:0x87d00066cf131ff54b72b134a217d5401e5392b6": {
+      "t": "2026-12-20T10:56Z",
+      "symbol": "PUFFER",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0xda7630a141dbb6382ddb6409aea7331da543b0bb"
     }
   }
 }
