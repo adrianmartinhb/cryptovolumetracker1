@@ -3296,6 +3296,13 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0xba032a22521f6eda5ded133a1b0e5cbb74c5e84e0579310f7aa8161a5aaff49b"
+    },
+    "PrekqLJvJ3qVdXmBGDiexvwUTF4rLFDa6HWS4HJbw9S": {
+      "t": "2026-12-20T21:57Z",
+      "symbol": "NEURALINK",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "FrXXHbGiDG2v4bVZqtXGGiiJmg1BQUw4CVXpLSXN58WF"
     }
   }
 }
