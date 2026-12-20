@@ -3219,6 +3219,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x68fa181c720c07b7ff7412220e2431ce90a65a14"
+    },
+    "HKzqchyHpkRTdQ2m8KibZqMNEUtGny35Y584XWdpump": {
+      "t": "2026-12-20T18:35Z",
+      "symbol": "CATCAB",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "APdJXdfg1BtzGn5nr9uiVsASBf7s7aYwJ5HjEHW25iGE"
     }
   }
 }
