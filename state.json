@@ -3240,6 +3240,13 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0xdf0d52d5a2d5c9ac2e2e0d61641b11909f5a7b5eea1e9cee75c886cb6cc5edb1"
+    },
+    "eth:0xca14007eff0db1f8135f4c25b34de49ab0d42766": {
+      "t": "2026-12-20T18:56Z",
+      "symbol": "STRK",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xac4fd96fcf729390a3c8044422a529028ec36751"
     }
   }
 }
