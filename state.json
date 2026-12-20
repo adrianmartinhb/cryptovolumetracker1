@@ -3121,6 +3121,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x6354484dbba1cdbc6e33751506f87b79b2b3a098"
+    },
+    "bsc:0x10d4183389e99233db3cc981c43443ebd28ebd5e": {
+      "t": "2026-12-20T09:41Z",
+      "symbol": "DGAI",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x0e6e1f47c64f517fc9dc35698718c7dfc708d534"
     }
   }
 }
