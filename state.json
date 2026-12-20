@@ -3303,6 +3303,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "FrXXHbGiDG2v4bVZqtXGGiiJmg1BQUw4CVXpLSXN58WF"
+    },
+    "FG53WF6VGMb3eg19A76p4x6Ht267q2kze89h79MhZ9CB": {
+      "t": "2026-12-20T22:11Z",
+      "symbol": "CB",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "GjL64phbYz8E5UxuFtfCGNLXU9hsrG4aja2zFHJZtzEQ"
     }
   }
 }
