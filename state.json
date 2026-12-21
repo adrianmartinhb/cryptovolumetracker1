@@ -3583,6 +3583,20 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x86fef14c27c78deaeb4349fd959caa11fc5b5d75"
+    },
+    "ondohH8Vssxiqcy5u6Efi4AYN17KZrzQtv2a91dnrgW": {
+      "t": "2026-12-21T19:41Z",
+      "symbol": "ONDO",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "DscQujJtYFBzJ15WitCrQPcJ3ezSqY7GiqHgWtt5Yt9"
+    },
+    "jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY": {
+      "t": "2026-12-21T19:42Z",
+      "symbol": "CLANKER",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "F1r3oqnaeTEAqgRrsyyZEnhexf8nQWtQhyhKwgdMpHNe"
     }
   }
 }
