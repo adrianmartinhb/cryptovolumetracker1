@@ -3576,6 +3576,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "7jhhyxPUKpu42hPGSYwgMXbR2dtVJHKhs8DW3sAAgAvX"
+    },
+    "eth:0xfca59cd816ab1ead66534d82bc21e7515ce441cf": {
+      "t": "2026-12-21T18:41Z",
+      "symbol": "RARI",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x86fef14c27c78deaeb4349fd959caa11fc5b5d75"
     }
   }
 }
