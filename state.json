@@ -3338,6 +3338,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0xee8aaa362a75fbf8e0a38a50ddc27f38551e16ea"
+    },
+    "HgBRWfYxEfvPhtqkaeymCQtHCrKE46qQ43pKe8HCpump": {
+      "t": "2026-12-21T00:26Z",
+      "symbol": "Bert",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "BmsZE6TkZYskyS1PatPKRyyazGdxWFxdia4BuvLg9AgY"
     }
   }
 }
