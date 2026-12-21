@@ -3408,6 +3408,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0xa4a6217d4c2b7546fd5f78830be914bd19d4b09f"
+    },
+    "eth:0x626e8036deb333b408be468f951bdb42433cbf18": {
+      "t": "2026-12-21T06:56Z",
+      "symbol": "AIOZ",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x2a0330c7e979a4d18e5b0c987b877da24dd37d04"
     }
   }
 }
