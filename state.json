@@ -3471,6 +3471,13 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0x97bcdd384fc144899545deb749b6daf2aa52a2c5"
+    },
+    "robinhood:0xf695599fbeeb00d9baaeb0c3a71866749716488f": {
+      "t": "2026-12-21T12:56Z",
+      "symbol": "QFOX",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x6f66b170b512e3b05c3ba62929ddc2ccf94b9626d5889ae34ebebe9e0ce35867"
     }
   }
 }
