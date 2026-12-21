@@ -3352,6 +3352,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "9ZQxp6KhtP1382cCowMrruP1FiuUEn5QqP6SxW51ZQ5a"
+    },
+    "7JA5eZdCzztSfQbJvS8aVVxMFfd81Rs9VvwnocV1mKHu": {
+      "t": "2026-12-21T01:11Z",
+      "symbol": "GEOD(SOL)",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "BkX9RSHoDJGkU7pbHiksv3DprdLM3KWGoDSfGN9cGJ5d"
     }
   }
 }
