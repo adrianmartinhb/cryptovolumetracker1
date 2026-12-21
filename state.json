@@ -3681,6 +3681,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "BSjw4Nhx3KYr5m3NL12RcPFmtyBnBa5ncMw2PazSTeVv"
+    },
+    "J4ZkcGKp1pdvMW6w8DK2mwLVQQ5DSMD2fyHEWHYgpump": {
+      "t": "2026-12-21T23:41Z",
+      "symbol": "NWB",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "AJnFzEw6vtnEo7ejHU982oDyNfPTEaPKxkyferAaKkaQ"
     }
   }
 }
