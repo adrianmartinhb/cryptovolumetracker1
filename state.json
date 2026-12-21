@@ -3464,6 +3464,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x909e4a022a7505d44b19b36fe76ee18567379ee4c9697438acde2e159c006c32"
+    },
+    "robinhood:0x385f4f8ae47651ce5f58f5265395a669f8281e18": {
+      "t": "2026-12-21T12:11Z",
+      "symbol": "MEME",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x97bcdd384fc144899545deb749b6daf2aa52a2c5"
     }
   }
 }
