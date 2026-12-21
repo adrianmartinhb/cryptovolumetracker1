@@ -3562,6 +3562,13 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0xcba855c9414d25ef93de99c965752653a82b03028bee97cf1e2280adc4d7d876"
+    },
+    "robinhood:0x6ceda95ef5af9e5b3c8ea082c634b5d0f3f68e46": {
+      "t": "2026-12-21T16:56Z",
+      "symbol": "SHAREHOLDER",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0xd4bb8fc36724fd996f51c3c7dc6d0d7a42f52212bd4f1952bb7a7c2313354ba3"
     }
   }
 }
