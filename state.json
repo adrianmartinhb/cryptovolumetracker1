@@ -3527,6 +3527,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x90f5a1fd1e61f15817121a394cf229821a38b00a"
+    },
+    "NETqruv6aqCknkyHpuMCBiBM3kxkhTEMPqhqNNUWFUe": {
+      "t": "2026-12-21T15:41Z",
+      "symbol": "NET",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "5SyWJtZgSGVqWnrmRStNPabik1ugGrXZb1wGEYq4py8B"
     }
   }
 }
