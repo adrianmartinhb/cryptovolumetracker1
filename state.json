@@ -3646,6 +3646,13 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0x3c8b091a934fb769da969e84fffc3eb09e69ad389d3a20617ea34f87dc3ea022"
+    },
+    "a3W4qutoEJA4232T2gwZUfgYJTetr96pU4SJMwppump": {
+      "t": "2026-12-21T21:56Z",
+      "symbol": "WhiteWhale",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "4qxSqMh6iEdbdvtMp8r5MK2psAGKNk57PfGeVo2VhczQ"
     }
   }
 }
