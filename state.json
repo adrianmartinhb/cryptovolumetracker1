@@ -3394,6 +3394,20 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "EXpXkwcWDhjEYyC5pfNfxsu8fUtK4CDCYTZR4ApQNRzo"
+    },
+    "BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump": {
+      "t": "2026-12-21T06:41Z",
+      "symbol": "MISANTHROPIC",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "DckxsvzbRf9a1AEWBQ2yBUT24mivSpKeqxSeZPJJRaHw"
+    },
+    "bsc:0x868fced65edbf0056c4163515dd840e9f287a4c3": {
+      "t": "2026-12-21T06:42Z",
+      "symbol": "SIGN",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0xa4a6217d4c2b7546fd5f78830be914bd19d4b09f"
     }
   }
 }
