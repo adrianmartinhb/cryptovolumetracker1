@@ -3618,6 +3618,13 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0x9501a20bedb8bea0798fe5d4c411f5e270965d49"
+    },
+    "DBRiDgJAMsM95moTzJs7M9LnkGErpbv9v6CUR1DXnUu5": {
+      "t": "2026-12-21T21:28Z",
+      "symbol": "DBR",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "E5H5BXLranyJFHEzvR3R2j6kGDQ3Fnx8sPKSsgYqyya8"
     }
   }
 }
