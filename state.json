@@ -3653,6 +3653,20 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "4qxSqMh6iEdbdvtMp8r5MK2psAGKNk57PfGeVo2VhczQ"
+    },
+    "8f62NyJGo7He5uWeveTA2JJQf4xzf8aqxkmzxRQ3mxfU": {
+      "t": "2026-12-21T22:56Z",
+      "symbol": "FIGHT",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "GueLj9zGt35QNiJW4RWf7WvtJi1rid9hPYpMP25wuR5A"
+    },
+    "eth:0x0d223c6794047c1dedd92c57bf67ea3283880d7b": {
+      "t": "2026-12-21T22:57Z",
+      "symbol": "PEPEMAS",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xe72017f58042b47d84712024177617df4c4d4a0cac59fa9e4f4fa55a111066b3"
     }
   }
 }
