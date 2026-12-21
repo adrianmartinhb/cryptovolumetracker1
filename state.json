@@ -3534,6 +3534,34 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "5SyWJtZgSGVqWnrmRStNPabik1ugGrXZb1wGEYq4py8B"
+    },
+    "78DBj47j3BfW8WSJub3ToQ3m2X4RYzGtEtsmTvkfpump": {
+      "t": "2026-12-21T16:12Z",
+      "symbol": "Billi",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "GbuBzsep1AEUhhi9adsReEwvuSepuZsguhTKWWbG5bXy"
+    },
+    "ZBeU8aubtPCgCPBxt31LiwfgboFdtpsBN7PKGwJpump": {
+      "t": "2026-12-21T16:12Z",
+      "symbol": "GTFS",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "2YKmqKfuLoJ6X6HYZ29dKtRoSKp9rYUzc1em2kfQmLqo"
+    },
+    "bsc:0x30117e4bc17d7b044194b76a38365c53b72f7d49": {
+      "t": "2026-12-21T16:12Z",
+      "symbol": "GWEI",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x473e34fad874524a146022cfd7c9df2af73988adeea0f21629dbb8c301305a17"
+    },
+    "robinhood:0x8966f4867ce1244b3eea88338f7055d17edfe576": {
+      "t": "2026-12-21T16:12Z",
+      "symbol": "CSM",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0xcba855c9414d25ef93de99c965752653a82b03028bee97cf1e2280adc4d7d876"
     }
   }
 }
