@@ -3387,6 +3387,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x80968a476e0235a026fd1f33aaac5a3b7b76110f"
+    },
+    "METAwkXcqyXKy1AtsSgJ8JiUHwGCafnZL38n3vYmeta": {
+      "t": "2026-12-21T06:26Z",
+      "symbol": "META",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "EXpXkwcWDhjEYyC5pfNfxsu8fUtK4CDCYTZR4ApQNRzo"
     }
   }
 }
