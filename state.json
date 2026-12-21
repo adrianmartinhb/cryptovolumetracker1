@@ -3345,6 +3345,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "BmsZE6TkZYskyS1PatPKRyyazGdxWFxdia4BuvLg9AgY"
+    },
+    "5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump": {
+      "t": "2026-12-21T00:41Z",
+      "symbol": "Cheese",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "9ZQxp6KhtP1382cCowMrruP1FiuUEn5QqP6SxW51ZQ5a"
     }
   }
 }
