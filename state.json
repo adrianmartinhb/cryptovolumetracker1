@@ -3870,6 +3870,34 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0xfd9467287aaf6a89961f8fe82ca980852a2ec284"
+    },
+    "DvjbEsdca43oQcw2h3HW1CT7N3x5vRcr3QrvTUHnXvgV": {
+      "t": "2026-12-22T13:12Z",
+      "symbol": "DOOD",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "5KXE8RMF7iW9Ptn665AHfzsMFjYb4LV2Ta8eZEtsTwWC"
+    },
+    "bsc:0x6a2608dabe09bc1128eec7275b92dfb939d5db3f": {
+      "t": "2026-12-22T13:12Z",
+      "symbol": "TOSHI",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x27820f8b2e7c5dbe1eef6805577c222afde1a191"
+    },
+    "bsc:0x722294f6c97102fb0ddb5b907c8d16bdeab3f6d9": {
+      "t": "2026-12-22T13:12Z",
+      "symbol": "DOOD",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0xc1d32d62a81b98410395a30e3a336f319e5e90be"
+    },
+    "eth:0xb131f4a55907b10d1f0a50d8ab8fa09ec342cd74": {
+      "t": "2026-12-22T13:12Z",
+      "symbol": "MEME",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x70cf99553471fe6c0d513ebfac8acc55ba02ab7b"
     }
   }
 }
