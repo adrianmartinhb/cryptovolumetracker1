@@ -3800,6 +3800,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "2XhQqp1vDVxtaa21bPsekQF5gjts9euqRPSZ6Urs41qk"
+    },
+    "eth:0x7cf9a80db3b29ee8efe3710aadb7b95270572d47": {
+      "t": "2026-12-22T06:26Z",
+      "symbol": "NIL",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xc63eb6794f7b98afa83a350eceb9052401c6da65e2e27d8b3479e12bbc720b91"
     }
   }
 }
