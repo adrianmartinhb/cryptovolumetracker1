@@ -3842,6 +3842,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "CpwRwknno29U5gcuRN56yroo9FbVuEpYtLs9AcFPEjfo"
+    },
+    "EZw3SQjyjeSTbeSQUoPf5cYSrMyBhffbU5ih9sfppump": {
+      "t": "2026-12-22T09:56Z",
+      "symbol": "SANTADOGE",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "35GFTzSWUthAcHnb4TDQi4tG5CS7G7C5ttveog2S8bx2"
     }
   }
 }
