@@ -3849,6 +3849,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "35GFTzSWUthAcHnb4TDQi4tG5CS7G7C5ttveog2S8bx2"
+    },
+    "GUtW8xWkcDwh4bS8GM6chs6UsPhhFMWDtPkGfmdUpump": {
+      "t": "2026-12-22T11:28Z",
+      "symbol": "SANTAPILL",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "2XoJKVKW5zqkwGsdrNoDChgSpwSaFiswwX38Qp7e1sKr"
     }
   }
 }
