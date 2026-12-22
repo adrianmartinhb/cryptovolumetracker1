@@ -3807,6 +3807,20 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0xc63eb6794f7b98afa83a350eceb9052401c6da65e2e27d8b3479e12bbc720b91"
+    },
+    "eth:0x046eee2cc3188071c02bfc1745a6b17c656e3f3d": {
+      "t": "2026-12-22T07:11Z",
+      "symbol": "RLB",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x2322e5517a3cbc75a3f02d74c96f82dda120d841"
+    },
+    "eth:0xf6b1117ec07684d3958cad8beb1b302bfd21103f": {
+      "t": "2026-12-22T07:12Z",
+      "symbol": "TSLAon",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xf2006d44339e5c2c479d450a97884d4e20d028ad"
     }
   }
 }
