@@ -3905,6 +3905,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "TT7DKs9YjJZj1fwMGoPmKBmDreZzyMAMrHoDCGdfwqN"
+    },
+    "robinhood:0x56910d4409f3a0c78c64dd8d0545ff0705389870": {
+      "t": "2026-12-22T13:57Z",
+      "symbol": "Index",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0xd29893ffac8b29ec4db2cfe0cdb3fe1377c028ff"
     }
   }
 }
