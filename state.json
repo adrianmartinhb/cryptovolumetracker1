@@ -4087,6 +4087,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0xb6736a7f6b4773b45bbae6f30c8c4efd97c9d1219ed3b0aacf9d2bc0a78d87fe"
+    },
+    "eth:0x70bef3bb2f001da2fddb207dae696cd9faff3f5d": {
+      "t": "2026-12-22T20:26Z",
+      "symbol": "NST",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x75507bab932fc47531bf1654f243c088a3fa1f69"
     }
   }
 }
