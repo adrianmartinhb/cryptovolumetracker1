@@ -4122,6 +4122,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0xa2b1926cb477e92445cf70602f1a7200361f761d"
+    },
+    "bsc:0x4c067de26475e1cefee8b8d1f6e2266b33a2372e": {
+      "t": "2026-12-22T22:28Z",
+      "symbol": "RHEA",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x05f4a518fe9271cb45d4a1d708ece2ac04bc6a6c"
     }
   }
 }
