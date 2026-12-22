@@ -3961,6 +3961,20 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x55d5c232d921b9eaa6b37b5845e439acd04b4dba"
+    },
+    "4AkCN6KLeCmUDjWLg4XyQpuZuWtwBdPcbtBQjsA2pump": {
+      "t": "2026-12-22T16:11Z",
+      "symbol": "PIZZA",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "7YTniE16mzq7vcAAZ52oguBGU3NhFF49LuypVt5E8jKZ"
+    },
+    "GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump": {
+      "t": "2026-12-22T16:12Z",
+      "symbol": "SWEENY",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "AYBq4dKeyRtvrHmhPvKtT2rMYRcNpG1Hv3fq6xmZ5F58"
     }
   }
 }
