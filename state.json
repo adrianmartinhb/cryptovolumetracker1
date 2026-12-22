@@ -4045,6 +4045,20 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0xa27e05a64e6e5b1d967438c6ce6a2796bb95c7396ca7c40ae35373f37d29b77f"
+    },
+    "2nP9yKQNSGQy851iyawDvBkzkK2R2aqKArQCKc2gpump": {
+      "t": "2026-12-22T19:26Z",
+      "symbol": "PsyopAnime",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "FpyosQzp5ijfrxqqBVNm67rfam7VsbVNAm7PUf8Yvt1c"
+    },
+    "eth:0x67466be17df832165f8c80a5a120ccc652bd7e69": {
+      "t": "2026-12-22T19:27Z",
+      "symbol": "WOLF",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x67324985b5014b36b960273353deb3d96f2f18c2"
     }
   }
 }
