@@ -3947,6 +3947,13 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0xd64e833a804c3b807974d9df9101c06db2c44bdc2d3ba6326b9e350281851f33"
+    },
+    "robinhood:0x69a9d0d81e029212feb17128dcef16d5388d1e18": {
+      "t": "2026-12-22T15:27Z",
+      "symbol": "MN",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x7a08cc9eb9ee266d3bff1028e23e55034443f2be77029830d090268f414a3b46"
     }
   }
 }
