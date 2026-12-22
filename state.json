@@ -3856,6 +3856,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "2XoJKVKW5zqkwGsdrNoDChgSpwSaFiswwX38Qp7e1sKr"
+    },
+    "7MxvAbWGHEsqrP1uUCLydTkGaAjeRyVAZxNdyRS5pump": {
+      "t": "2026-12-22T11:56Z",
+      "symbol": "fomo",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "4ztyVjJ88ZK6g96zsTMPrAbkGCZEchX4DxrHeeJzxG16"
     }
   }
 }
