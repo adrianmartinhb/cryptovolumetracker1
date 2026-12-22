@@ -3779,6 +3779,20 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0xc44c3d8d6beb97b4bc0967c7ac3dd03873c3e5f2183a8c581be128c8a8a8ffcc"
+    },
+    "Hax9LTgsQkze1YFychnBLtFH8gYbQKtKfWKKg2SP6gdD": {
+      "t": "2026-12-22T05:56Z",
+      "symbol": "TAI",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "99a2qtfLAxv9LVhKesjEawjKy8Pwb4cypC5ccuCB4VUS"
+    },
+    "eth:0x9052a51567bd81d008903217959ed660c4287529": {
+      "t": "2026-12-22T05:57Z",
+      "symbol": "TOGO",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xa4cd3ab8578467b891b7f5930fd1066689858b33595f04107861507b6d1ecffa"
     }
   }
 }
