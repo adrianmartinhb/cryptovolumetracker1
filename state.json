@@ -4031,6 +4031,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0xda2c39f8bfc69cfa555c770e4bee86b37ea525faff377caa296d22522b7fe6f4"
+    },
+    "BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump": {
+      "t": "2026-12-22T18:26Z",
+      "symbol": "CLANKER",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "2xsdunaTFkMXMP4JAFHMLvcDU5qVh1cytmjjeP1hU2G8"
     }
   }
 }
