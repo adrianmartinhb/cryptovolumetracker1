@@ -4101,6 +4101,20 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "6ejg4aYJM3Mk1t2zBKjbJ43df3s7rBMpC9mgo526K51G"
+    },
+    "bsc:0x3ee2200efb3400fabb9aacf31297cbdd1d435d47": {
+      "t": "2026-12-22T21:56Z",
+      "symbol": "ADA",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x673516e510d702ab5f2bbf0c6b545111a85f7ea7"
+    },
+    "eth:0x3632dea96a953c11dac2f00b4a05a32cd1063fae": {
+      "t": "2026-12-22T21:57Z",
+      "symbol": "CRCLon",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x070bfcc3797b879cbb3efebc501e5ee05963f513"
     }
   }
 }
