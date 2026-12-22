@@ -4094,6 +4094,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x75507bab932fc47531bf1654f243c088a3fa1f69"
+    },
+    "BZFYNPeQAEW3HWQ4DNsTVahC1n4ZjTgn6jB2nnBbB96W": {
+      "t": "2026-12-22T21:26Z",
+      "symbol": "SAPLING",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "6ejg4aYJM3Mk1t2zBKjbJ43df3s7rBMpC9mgo526K51G"
     }
   }
 }
