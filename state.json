@@ -4017,6 +4017,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0xfa7421f1ed6ad1548316a847e8437af7219a8f18"
+    },
+    "eth:0x2bfdc4da0a803431259421255324c13661f65472": {
+      "t": "2026-12-22T18:11Z",
+      "symbol": "wojak",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xcd9ecf0d30eff19e09720e9d55e73a6e98f96a7b8b66851101ed0601cb30ce19"
     }
   }
 }
