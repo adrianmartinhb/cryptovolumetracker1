@@ -3898,6 +3898,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x70cf99553471fe6c0d513ebfac8acc55ba02ab7b"
+    },
+    "GexThZHgaswpAQ7Fi8QrHFubjPimUNSYhJiAA7XZpump": {
+      "t": "2026-12-22T13:41Z",
+      "symbol": "WASTED",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "TT7DKs9YjJZj1fwMGoPmKBmDreZzyMAMrHoDCGdfwqN"
     }
   }
 }
