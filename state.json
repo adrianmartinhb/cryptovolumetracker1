@@ -3793,6 +3793,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0xa4cd3ab8578467b891b7f5930fd1066689858b33595f04107861507b6d1ecffa"
+    },
+    "FTu55MyigXns96jz4nTCDDiTCjYJjyrHSceCgG9Upump": {
+      "t": "2026-12-22T06:11Z",
+      "symbol": "FOOD",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "2XhQqp1vDVxtaa21bPsekQF5gjts9euqRPSZ6Urs41qk"
     }
   }
 }
