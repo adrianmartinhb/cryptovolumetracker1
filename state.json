@@ -3730,6 +3730,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x0d5da0cf2ab747310b1b8e58fbe08183f95a2df8f850ff5f7f8d62daa6ca447c"
+    },
+    "eth:0x349961c6583386408dfee756b4893a640693bd45": {
+      "t": "2026-12-22T02:11Z",
+      "symbol": "DAUGHTER",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x39f9aaa9d6b80f7d501121d20d0c0db2add99900525d5e22a8feafc0606cfb46"
     }
   }
 }
