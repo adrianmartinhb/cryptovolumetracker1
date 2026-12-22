@@ -3751,6 +3751,13 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0xe503c093b79da5d2a7c8c5bf0af625f006b8581b"
+    },
+    "robinhood:0x30db03a051205ccbeb1b6524ddf87fbc6c0127bc": {
+      "t": "2026-12-22T04:56Z",
+      "symbol": "TA",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x9b64026574395b1cfaa68458761b9f492a266be6"
     }
   }
 }
