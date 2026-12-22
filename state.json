@@ -3716,6 +3716,20 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "F1KKNyUCsQcZLRjwQ4abX6Ri8gDAQ46nHwSHFKA5sFQv"
+    },
+    "eth:0x9aab071b4129b083b01cb5a0cb513ce7eca26fa5": {
+      "t": "2026-12-22T01:12Z",
+      "symbol": "HUNT",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xe2680fd7cdbb04e9087a647ad4d023ef6c8fb4e2"
+    },
+    "eth:0xd533a949740bb3306d119cc777fa900ba034cd52": {
+      "t": "2026-12-22T01:12Z",
+      "symbol": "CRV",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x0d5da0cf2ab747310b1b8e58fbe08183f95a2df8f850ff5f7f8d62daa6ca447c"
     }
   }
 }
