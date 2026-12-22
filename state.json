@@ -4010,6 +4010,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x6aa382bff27b6d74d3546ad6419398ad2fe1b236"
+    },
+    "bsc:0x539ae81a166e5e80aed211731563e549c411b140": {
+      "t": "2026-12-22T17:57Z",
+      "symbol": "TA",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0xfa7421f1ed6ad1548316a847e8437af7219a8f18"
     }
   }
 }
