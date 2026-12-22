@@ -4024,6 +4024,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0xcd9ecf0d30eff19e09720e9d55e73a6e98f96a7b8b66851101ed0601cb30ce19"
+    },
+    "eth:0x30267ecfe5cab034fca49dfe089c33c421fb6fb4": {
+      "t": "2026-12-22T18:21Z",
+      "symbol": "SANTAPEPE",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xda2c39f8bfc69cfa555c770e4bee86b37ea525faff377caa296d22522b7fe6f4"
     }
   }
 }
