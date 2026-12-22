@@ -3975,6 +3975,20 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "AYBq4dKeyRtvrHmhPvKtT2rMYRcNpG1Hv3fq6xmZ5F58"
+    },
+    "EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump": {
+      "t": "2026-12-22T16:26Z",
+      "symbol": "Imagine",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "4uUZpgTTnksnD8cwAD3wxsxPcPpxcKvoYwyKHLDfmon1"
+    },
+    "PreZad18qfPtbxNpMtMuAuX2zVpvkEU8DnJx56faCWd": {
+      "t": "2026-12-22T16:27Z",
+      "symbol": "FIGUREAI",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "7SzMpbFLyJvreNi2b8LB59DiTSTi7pebr4i5o7NoYN1s"
     }
   }
 }
