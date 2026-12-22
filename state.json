@@ -3835,6 +3835,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "9AzDyB3MdGvKyZEqKUZ48SKJ2zj3Ebrz559cKcZutMqC"
+    },
+    "47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump": {
+      "t": "2026-12-22T09:26Z",
+      "symbol": "SPILLY",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "CpwRwknno29U5gcuRN56yroo9FbVuEpYtLs9AcFPEjfo"
     }
   }
 }
