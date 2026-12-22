@@ -4115,6 +4115,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x070bfcc3797b879cbb3efebc501e5ee05963f513"
+    },
+    "bsc:0xe9bc5c6a86caa44fd7b469bf3cc7c563e4f77777": {
+      "t": "2026-12-22T22:11Z",
+      "symbol": "Max",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0xa2b1926cb477e92445cf70602f1a7200361f761d"
     }
   }
 }
