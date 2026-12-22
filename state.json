@@ -4059,6 +4059,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x67324985b5014b36b960273353deb3d96f2f18c2"
+    },
+    "bsc:0xe0f94ac5462997d2bc57287ac3a3ae4c31345d66": {
+      "t": "2026-12-22T19:41Z",
+      "symbol": "CEEK",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x119d6ebe840966c9cf4ff6603e76208d30ba2179"
     }
   }
 }
