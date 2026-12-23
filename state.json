@@ -4283,6 +4283,13 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0xb6a9b9975002b9022e61f7581ab3b424bcabe0c1"
+    },
+    "bsc:0xf2ec508422174ee564de98187db9359d318afb6b": {
+      "t": "2026-12-23T12:56Z",
+      "symbol": "DJTB",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x9aadbd51515432dbb77c0a7f69c2b2c211f0c837"
     }
   }
 }
