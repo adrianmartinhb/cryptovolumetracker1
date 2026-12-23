@@ -4437,6 +4437,34 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "JAe55Dx5TRR1oXBEs8ergXGCsP6MpuDLQwwBF5dveVsZ"
+    },
+    "FThrNpdic79XRV6i9aCWQ2UTp7oRQuCXAgUWtZR2cs42": {
+      "t": "2026-12-23T18:11Z",
+      "symbol": "KM",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "C3KrnLguJ59pEwpTC3BHhqLu7RNvSLhy8CpnpQAeP61X"
+    },
+    "5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump": {
+      "t": "2026-12-23T18:12Z",
+      "symbol": "Pilly",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "vYVCAUs1VBxVNJvsrLgVz6uH2RS2iQJTtZTLQwkgZ9D"
+    },
+    "eth:0x26e550ac11b26f78a04489d5f20f24e3559f7dd9": {
+      "t": "2026-12-23T18:12Z",
+      "symbol": "KEKIUS",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xfff8d5fff6ee3226fa2f5d7d5d8c3ff785be9c74"
+    },
+    "robinhood:0xf98a8eb4d51f8b7ab087ca7251795f82e81d1e18": {
+      "t": "2026-12-23T18:12Z",
+      "symbol": "KEKIUS",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x7f26801bd0ab94451a9191a9ae2f5067f831ec5924194f595f685ae31bab78ae"
     }
   }
 }
