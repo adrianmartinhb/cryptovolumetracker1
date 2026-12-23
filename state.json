@@ -4521,6 +4521,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x61593bd74acab9fc7f09a8729534517c65564bc274e5b2d7732c6f6836a31b92"
+    },
+    "oPAiAikWTaFj9RYoRFD35ccfwhnMcB3ThgBZRHSkjTZ": {
+      "t": "2026-12-23T23:56Z",
+      "symbol": "tOpenAI",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "2ZWxT3niYjyudmDMDVar9ajNE42RkwYdzZBh6TiMuKQY"
     }
   }
 }
