@@ -4143,6 +4143,20 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "AqqQuXtFzNHrJ8vWfemRipANptDvviB42C3gf3nR3z9J"
+    },
+    "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8": {
+      "t": "2026-12-23T01:43Z",
+      "symbol": "Poppy",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "GR2Fb1RPzX6xqwFEx1TF3hNAuckDhxvG21Vqf2yNz5JL"
+    },
+    "eth:0xfe0c30065b384f05761f15d0cc899d4f9f9cc0eb": {
+      "t": "2026-12-23T01:43Z",
+      "symbol": "ETHFI",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x06f00544c0bc62e6db10f46d370dfccdc23d8189"
     }
   }
 }
