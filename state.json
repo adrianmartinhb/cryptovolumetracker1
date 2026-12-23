@@ -4507,6 +4507,20 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x6a091a3406e0073c3cd6340122143009adac0eda"
+    },
+    "BKXtSJWJk8s6DGEv71a3HohqHMhzn1iXLAzxMm6ZXjmy": {
+      "t": "2026-12-23T20:56Z",
+      "symbol": "GPRO",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "3BJjyr6E33WqjdnjoqSkbPLFYNHEFSXyZxVJV4wSYA3U"
+    },
+    "eth:0xb850c561552f3fddbbad818d21350d37a01c3741": {
+      "t": "2026-12-23T20:57Z",
+      "symbol": "Pepemas",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x61593bd74acab9fc7f09a8729534517c65564bc274e5b2d7732c6f6836a31b92"
     }
   }
 }
