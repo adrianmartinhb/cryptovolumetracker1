@@ -4276,6 +4276,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0xa9a6651fba74df1aab94065ffaabe750d6ed835b94a9e28925ec79beec2d5f73"
+    },
+    "robinhood:0xe2e14c10dd69f399c814247879d9f16dbd0c9d1a": {
+      "t": "2026-12-23T12:42Z",
+      "symbol": "Grinch",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0xb6a9b9975002b9022e61f7581ab3b424bcabe0c1"
     }
   }
 }
