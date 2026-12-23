@@ -4318,6 +4318,20 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "Y8YyWu9gyCYSomE99JkDvsfR4eHNEeQpWtR8quGpBwX"
+    },
+    "AZsHEMXd36Bj1EMNXhowJajpUXzrKcK57wW4ZGXVa7yR": {
+      "t": "2026-12-23T14:56Z",
+      "symbol": "GUAC",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "FLLWCMwqLyhSfqKwDtuNK5eUd6qfErACXGpaPMSEgGjo"
+    },
+    "robinhood:0x04d985b9d9d7babb5bf2aee64140f2255863231e": {
+      "t": "2026-12-23T14:57Z",
+      "symbol": "GOD IS GOOD",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0xe0f207dbf2acc5cb79ecaa984f444514b0a1aaa036acad2882a126fa873ba8a3"
     }
   }
 }
