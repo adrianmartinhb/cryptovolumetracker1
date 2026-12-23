@@ -4500,6 +4500,13 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0xc749412e31087a6e6f9210af575bc9100159fbc9f45da3ca8b26b31f3bf5777e"
+    },
+    "eth:0x767fe9edc9e0df98e07454847909b5e959d7ca0e": {
+      "t": "2026-12-23T20:26Z",
+      "symbol": "ILV",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x6a091a3406e0073c3cd6340122143009adac0eda"
     }
   }
 }
