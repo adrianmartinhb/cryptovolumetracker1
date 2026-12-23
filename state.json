@@ -4234,6 +4234,20 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x8908749b4b370b75434949c8dff08aa493b3d28d2509a4b6dd7058d7484c031a"
+    },
+    "F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump": {
+      "t": "2026-12-23T10:27Z",
+      "symbol": "Qavvi",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "9wvufh1ZEwi4ejtKUTuoFkBuWCnJd75Qv1XZenv8sHmj"
+    },
+    "HPitGrdotHxv5jqqtDirEGhXJKiM1Tyw8zWNa8Apump": {
+      "t": "2026-12-23T10:27Z",
+      "symbol": "SLUSH",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "4mCPhHRr2d2ZpjEVd17k4SXJFMJ8GPfJ7MLNvjrAMLvt"
     }
   }
 }
