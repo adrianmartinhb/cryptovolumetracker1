@@ -4395,6 +4395,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x2a6c340bcbb0a79d3deecd3bc5cbc2605ea9259f"
+    },
+    "bsc:0x99991c6aabba5a096f24f250b73580f5179b9999": {
+      "t": "2026-12-23T16:11Z",
+      "symbol": "CAP",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x3bca91b9b847cff6f4b666fa1d966981678975e13fd69d647bd11bed99f5fa14"
     }
   }
 }
