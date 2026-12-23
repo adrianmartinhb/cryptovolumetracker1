@@ -4213,6 +4213,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "GgwjQaHvx1JCctqPBgxfnYLHqc5SvEQs1rgY2gqtXb2A"
+    },
+    "9AvytnUKsLxPxFHFqS6VLxaxt5p6BhYNr53SD2Chpump": {
+      "t": "2026-12-23T09:26Z",
+      "symbol": "67",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "DMAFL613XTipuA3jFNYczavWT7XsiYf9cR3qmRMZQhB6"
     }
   }
 }
