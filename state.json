@@ -4430,6 +4430,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "3DVhx8tKjuxdJS9xvhwkgVdAXite7wtBhn7Pt46Xfee4"
+    },
+    "6UpQcMAb5xMzxc7ZfPaVMgx3KqsvKZdT5U718BzD5We2": {
+      "t": "2026-12-23T17:56Z",
+      "symbol": "wXRP",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "JAe55Dx5TRR1oXBEs8ergXGCsP6MpuDLQwwBF5dveVsZ"
     }
   }
 }
