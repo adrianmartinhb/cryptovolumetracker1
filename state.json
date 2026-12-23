@@ -4185,6 +4185,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0xc965bc2cf23d54ccf41a7d3af10572580e9b8078"
+    },
+    "FeyC1kmxxz1frKvRqWV8NRRH17wnVs5TK8YDyKk4pump": {
+      "t": "2026-12-23T07:56Z",
+      "symbol": "PUMPILLIONS",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "FDwSNygRU4wA9etWwEo8NgLW6c4sJWPgjqRfV3CSd1Qd"
     }
   }
 }
