@@ -4486,6 +4486,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x9f494008df3f5d573d05afd0352bdff8a4302796b7cdb1a44ce4a6820c81f70e"
+    },
+    "8sWe4GzK1YqG3vyzKHf8ZyB1WB5asofw2o6TqgFePtPo": {
+      "t": "2026-12-23T19:56Z",
+      "symbol": "LOAD",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "DCyrA6dumbKmSZk77cWv1wfZfjtBDYQjLjoHwvBxK3U1"
     }
   }
 }
