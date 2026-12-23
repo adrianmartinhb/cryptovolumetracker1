@@ -4388,6 +4388,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x1e49768714e438e789047f48fd386686a5707db2"
+    },
+    "eth:0x14fee680690900ba0cccfc76ad70fd1b95d10e16": {
+      "t": "2026-12-23T15:56Z",
+      "symbol": "$PAAL",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x2a6c340bcbb0a79d3deecd3bc5cbc2605ea9259f"
     }
   }
 }
