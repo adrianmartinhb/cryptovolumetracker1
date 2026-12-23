@@ -4290,6 +4290,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x9aadbd51515432dbb77c0a7f69c2b2c211f0c837"
+    },
+    "H5XqmkxGAgMBVB2CQHn3u65RvqYexpBZz8QQLm6pump": {
+      "t": "2026-12-23T13:26Z",
+      "symbol": "Blizzard",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "2huYuc5Af2XxWYwP7aTFHgPE1ZP39TitMksbKGXdJHET"
     }
   }
 }
