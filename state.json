@@ -4248,6 +4248,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "4mCPhHRr2d2ZpjEVd17k4SXJFMJ8GPfJ7MLNvjrAMLvt"
+    },
+    "eth:0x6985884c4392d348587b19cb9eaaf157f13271cd": {
+      "t": "2026-12-23T10:41Z",
+      "symbol": "ZRO",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x82d873ee46d1187a39787572e426caddf0d2eef7"
     }
   }
 }
