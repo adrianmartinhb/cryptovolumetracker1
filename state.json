@@ -4220,6 +4220,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "DMAFL613XTipuA3jFNYczavWT7XsiYf9cR3qmRMZQhB6"
+    },
+    "7U1x6vRB67XJvXefLygFpURJHQph3L1MDRttHaXpump": {
+      "t": "2026-12-23T09:41Z",
+      "symbol": "BTCC",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "2QvJEMxwDaTLyVP6J4uasriMxT2zJHi4mXqdTMcgJX5c"
     }
   }
 }
