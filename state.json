@@ -4311,6 +4311,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x82b8ee01e63af40bec3cb555795d2a12c495ee23"
+    },
+    "H2c31USxu35MDkBrGph8pUDUnmzo2e4Rf4hnvL2Upump": {
+      "t": "2026-12-23T14:43Z",
+      "symbol": "Shoggoth",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "Y8YyWu9gyCYSomE99JkDvsfR4eHNEeQpWtR8quGpBwX"
     }
   }
 }
