@@ -4374,6 +4374,20 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0xb44cc02c4ffa5ad68cc66ab404800a4f0029e5b6a9752b7cffc1bf8bbaaa92a3"
+    },
+    "bsc:0x3510fbbc13090f991ffa523527113a166161683e": {
+      "t": "2026-12-23T15:42Z",
+      "symbol": "Deod",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x185d73ec966d464a40372cd7e737bb68b0b95f1f"
+    },
+    "eth:0x1bbf25e71ec48b84d773809b4ba55b6f4be946fb": {
+      "t": "2026-12-23T15:42Z",
+      "symbol": "VOW",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x1e49768714e438e789047f48fd386686a5707db2"
     }
   }
 }
