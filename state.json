@@ -4353,6 +4353,27 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x95073d7b958f6a4ccc46fab5154997fe819695d9"
+    },
+    "DiQ2Lom6L6X1yGzGU8FhrYYcq63NmqduW2hNtzQmpump": {
+      "t": "2026-12-23T15:26Z",
+      "symbol": "NOCLAUDE",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "2f8oMNzs6497PdBJCBmiMcLyWBuv4HdXrSWgQNZNHssy"
+    },
+    "bsc:0x9c8b5ca345247396bdfac0395638ca9045c6586e": {
+      "t": "2026-12-23T15:27Z",
+      "symbol": "RWA",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x757651b39d4d13509b60b5784ba0e504a8ef6691"
+    },
+    "eth:0x249130f5e2dd4cf278180c0df8273f3592ad1247": {
+      "t": "2026-12-23T15:27Z",
+      "symbol": "dmt-nat",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xb44cc02c4ffa5ad68cc66ab404800a4f0029e5b6a9752b7cffc1bf8bbaaa92a3"
     }
   }
 }
