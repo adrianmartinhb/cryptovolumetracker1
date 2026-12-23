@@ -4409,6 +4409,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "6ctZeeUB8NzDirtDt7VZtyUEFUvwAqXs5LQtj6ejuWpy"
+    },
+    "eth:0xc0e88378407003f65689dfb0f723bf7b2ce151f1": {
+      "t": "2026-12-23T17:11Z",
+      "symbol": "DIA",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x24e52ecd6aa49ee8fff15117c7575a703cb49124"
     }
   }
 }
