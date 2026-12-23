@@ -4262,6 +4262,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "C8Gr6AUuq9hEdSYJzoEpNcdjpojPZwqG5MtQbeouNNwg"
+    },
+    "eth:0x1f4d1c4b0a1169c8318721cd07f560d5c834ca0f": {
+      "t": "2026-12-23T11:26Z",
+      "symbol": "OPTIMAS",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xa10891302de51ce925fdbea05137924eaed02332d7e96fdf766249e587315a70"
     }
   }
 }
