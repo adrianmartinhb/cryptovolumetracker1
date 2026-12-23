@@ -4465,6 +4465,13 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0x7f26801bd0ab94451a9191a9ae2f5067f831ec5924194f595f685ae31bab78ae"
+    },
+    "GPRR2u6NS5yBQHWGauoJ9HXgjrTH8dDsrBfTV5zAYvDH": {
+      "t": "2026-12-23T18:41Z",
+      "symbol": "GPRO",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "BpGrPWCEdcVYUwEp1trczxQHj8hHuzzup4DXcjF57VHn"
     }
   }
 }
