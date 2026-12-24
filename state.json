@@ -4528,6 +4528,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "2ZWxT3niYjyudmDMDVar9ajNE42RkwYdzZBh6TiMuKQY"
+    },
+    "robinhood:0x1b0e319c6a659f002271b69db8a7df2f911c153e": {
+      "t": "2026-12-24T00:11Z",
+      "symbol": "GME",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0xe2b46c905e12ab8e2f864e4821a4325884c1b126"
     }
   }
 }
