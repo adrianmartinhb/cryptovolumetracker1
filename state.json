@@ -4542,6 +4542,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x0bd5ded695d61c2db15c703c345d57e039fd0b6d"
+    },
+    "eth:0xb70cb9bc8fce2e9b8bf48c386912a1d073ce3661": {
+      "t": "2026-12-24T01:26Z",
+      "symbol": "FLOKIMAS",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xd6669465f7b45d7fcd6a304bf06cc9b77b96cf0f58e1ff051236caea5ac4d028"
     }
   }
 }
