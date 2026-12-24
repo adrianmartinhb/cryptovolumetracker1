@@ -4598,6 +4598,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x02d50b93e65d4572af5db2eeb6dd3c6ff08fda09"
+    },
+    "3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump": {
+      "t": "2026-12-24T08:11Z",
+      "symbol": "KolMas",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "E4GphVwtNbH1YLiMune5dqho8pf4UvtegifWcJR1PjpW"
     }
   }
 }
