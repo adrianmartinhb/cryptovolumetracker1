@@ -4612,6 +4612,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0xddd23787a6b80a794d952f5fb036d0b31a8e6aff"
+    },
+    "eth:0x4c93b9fbf7fd1777ccbcbc538b1d0a8b58fb1ad6": {
+      "t": "2026-12-24T09:11Z",
+      "symbol": "STRATO",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x92c5fc4b31c84af7c85c1ef43463d21b6a72425149021e43bd76be695e4c258d"
     }
   }
 }
