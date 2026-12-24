@@ -4570,6 +4570,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "879F697iuDJGMevRkRcnW21fcXiAeLJK1ffsw2ATebce"
+    },
+    "eth:0xefdf8c073dbe1905942cab36ccbff285f4f14769": {
+      "t": "2026-12-24T04:11Z",
+      "symbol": "ZFI",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x4daacea61257fe8b2e7cf550c64c81632eabe573b46d4914caaab69b562277d4"
     }
   }
 }
