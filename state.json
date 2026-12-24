@@ -4633,6 +4633,13 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0x91dfb09aa9bdb2e2d3beff66078239383981ba38"
+    },
+    "robinhood:0x5c6ad901a9e9e6eaf5eb5beba5c95e518c879da8": {
+      "t": "2026-12-24T10:26Z",
+      "symbol": "Shoggoth",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x29c5dea894dcd283916d233826543b35d84adcb4"
     }
   }
 }
