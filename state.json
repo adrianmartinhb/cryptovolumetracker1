@@ -4724,6 +4724,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "9mh3zRJpb2W56ZZJPE58S9Z1akF2QuNMzxnLxw2gNArV"
+    },
+    "2FimStHzEEKVLBs9Z5iH8sthENYadHQMNJhzzkASpump": {
+      "t": "2026-12-24T15:56Z",
+      "symbol": "KEKIUS",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "DFt28PMD2Baa6BJ4zAXzQjuYU7nb1fBm4QG2foNmPnFJ"
     }
   }
 }
