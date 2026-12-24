@@ -4535,6 +4535,13 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0xe2b46c905e12ab8e2f864e4821a4325884c1b126"
+    },
+    "bsc:0x0c6302401aa5325c2e36f170f52c00b1d220b405": {
+      "t": "2026-12-24T00:56Z",
+      "symbol": "GANG",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x0bd5ded695d61c2db15c703c345d57e039fd0b6d"
     }
   }
 }
