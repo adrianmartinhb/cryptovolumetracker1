@@ -4626,6 +4626,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0xf17fdc85884d4278d4ff5786a71cf3d84fe3245e0c807940273bd2e0d8602c3e"
+    },
+    "robinhood:0xf0acae3acf141cc3eeec29bab695f2a161f55129": {
+      "t": "2026-12-24T09:56Z",
+      "symbol": "BRO",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x91dfb09aa9bdb2e2d3beff66078239383981ba38"
     }
   }
 }
