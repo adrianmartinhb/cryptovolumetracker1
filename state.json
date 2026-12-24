@@ -4619,6 +4619,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x92c5fc4b31c84af7c85c1ef43463d21b6a72425149021e43bd76be695e4c258d"
+    },
+    "eth:0x34f20855911cc65b3f763bfaa6748207966b423e": {
+      "t": "2026-12-24T09:41Z",
+      "symbol": "GRINCHMAS",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xf17fdc85884d4278d4ff5786a71cf3d84fe3245e0c807940273bd2e0d8602c3e"
     }
   }
 }
