@@ -4703,6 +4703,13 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0x41e8c3ce4c5da156c67a7706b8970fe2341f344a205392c3e9e8da679b62f5ad"
+    },
+    "2dSSA3yXmQ2s6nWCMGVa9X2PPrbsWonLkB7MiqxFrLBv": {
+      "t": "2026-12-24T14:41Z",
+      "symbol": "NETCHY",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "Enr437pGbUwnh4ZPjB3A9UmUWkcY6xyBJxtdbq43UpMZ"
     }
   }
 }
