@@ -4563,6 +4563,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "4GQJhkBA8b4jZ3L2P7VmfHUjzQpkQSzPLw9V6o35BbwX"
+    },
+    "MEW1gQWJ3nEXg2qgERiKu7FAFj79PHvQVREQUzScPP5": {
+      "t": "2026-12-24T02:28Z",
+      "symbol": "MEW",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "879F697iuDJGMevRkRcnW21fcXiAeLJK1ffsw2ATebce"
     }
   }
 }
