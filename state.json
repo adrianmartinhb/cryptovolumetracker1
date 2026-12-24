@@ -4584,6 +4584,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "GYqytuXSiX3GaPuCkLMY4jeRR3mAtyAuQqhD32d45g5y"
+    },
+    "eth:0x4911645f55b4506a1820202aa0e92bd14e729223": {
+      "t": "2026-12-24T06:11Z",
+      "symbol": "PEPEMAS",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x4991b216ea546832c28360114ee059d9e99f07d52fc0335f57e14add65f8a99a"
     }
   }
 }
