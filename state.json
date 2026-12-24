@@ -4640,6 +4640,13 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0x29c5dea894dcd283916d233826543b35d84adcb4"
+    },
+    "Hg8bKz4mvs8KNj9zew1cEF9tDw1x2GViB4RFZjVEmfrD": {
+      "t": "2026-12-24T10:41Z",
+      "symbol": "TDCCP",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "697oAPKpfeDCRSJLGwr1zfMtfBukfmjX1UENCANWPwVv"
     }
   }
 }
