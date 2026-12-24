@@ -4647,6 +4647,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "697oAPKpfeDCRSJLGwr1zfMtfBukfmjX1UENCANWPwVv"
+    },
+    "Hg5Ja55T5wESq4vyFoiVCMeHXtGyVA69X2UHq8hgpump": {
+      "t": "2026-12-24T10:56Z",
+      "symbol": "baton",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "Cb7ZRgPLhji3Th7htXyKEqbXvNjPpeTvckXuWakBUhXu"
     }
   }
 }
