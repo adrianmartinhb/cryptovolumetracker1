@@ -4710,6 +4710,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "Enr437pGbUwnh4ZPjB3A9UmUWkcY6xyBJxtdbq43UpMZ"
+    },
+    "4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump": {
+      "t": "2026-12-24T14:56Z",
+      "symbol": "JUNE",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "CFB6ZYXr2NxAagqnGz9Q25WnMMEsJxrjirMZgPijSrcx"
     }
   }
 }
