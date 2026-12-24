@@ -4689,6 +4689,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0xc446b87b514546cdc7e4bd7f343c7e311c61ceb6455358bacee557d8bb7bcbd4"
+    },
+    "eth:0xa2cd3d43c775978a96bdbf12d733d5a1ed94fb18": {
+      "t": "2026-12-24T13:19Z",
+      "symbol": "XCN",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x859f7092f56c43bb48bb46de7119d9c799716cdf"
     }
   }
 }
