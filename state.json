@@ -4745,6 +4745,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN"
+    },
+    "J3NKxxXZcnNiMjKw9hYb2K4LUxgwB6t1FtPtQVsv3KFr": {
+      "t": "2026-12-24T17:26Z",
+      "symbol": "SPX",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "9t1H1uDJ558iMPNkEPSN1fqkpC4XSPQ6cqSf6uEsTfTR"
     }
   }
 }
