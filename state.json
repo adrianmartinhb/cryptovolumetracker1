@@ -4605,6 +4605,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "E4GphVwtNbH1YLiMune5dqho8pf4UvtegifWcJR1PjpW"
+    },
+    "eth:0xa9e8acf069c58aec8825542845fd754e41a9489a": {
+      "t": "2026-12-24T08:56Z",
+      "symbol": "pepecoin",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xddd23787a6b80a794d952f5fb036d0b31a8e6aff"
     }
   }
 }
