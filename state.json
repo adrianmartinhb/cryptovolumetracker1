@@ -4717,6 +4717,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "CFB6ZYXr2NxAagqnGz9Q25WnMMEsJxrjirMZgPijSrcx"
+    },
+    "ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump": {
+      "t": "2026-12-24T15:26Z",
+      "symbol": "QSOLC",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "9mh3zRJpb2W56ZZJPE58S9Z1akF2QuNMzxnLxw2gNArV"
     }
   }
 }
