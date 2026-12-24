@@ -4654,6 +4654,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "Cb7ZRgPLhji3Th7htXyKEqbXvNjPpeTvckXuWakBUhXu"
+    },
+    "4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump": {
+      "t": "2026-12-24T11:11Z",
+      "symbol": "Ladder",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "6Ye6WWwsPgoxm9v5cF99qY9651wFv2jW8JFUqY8RqZjF"
     }
   }
 }
