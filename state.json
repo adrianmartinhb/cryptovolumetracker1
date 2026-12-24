@@ -4794,6 +4794,20 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "6QBZTrQjWFe5o57yVivdHbjizXoWRV4pw5nZ9iCSgBby"
+    },
+    "AbBkpmV3W7LdADZuAb5wMAps4kp2jNJJSzW4t1eZpump": {
+      "t": "2026-12-24T18:56Z",
+      "symbol": "bankrupt",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "D2Nd32naoU4y4DSFv7JRVykunPzTvNo7WLtHqhQcUPbN"
+    },
+    "robinhood:0x37688059e965ae9d35c32bf15b9d2a2c5c31bacc": {
+      "t": "2026-12-24T18:57Z",
+      "symbol": "EURC",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x7dd3b99d62f50d19eea352d7418157949309c4cb"
     }
   }
 }
