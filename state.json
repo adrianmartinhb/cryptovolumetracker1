@@ -4822,6 +4822,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0xbb5f0a2ec470b75fca06011ebdf4b38791a36cc16bd6d86693c8f405ebdd4994"
+    },
+    "H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ": {
+      "t": "2026-12-24T21:37Z",
+      "symbol": "DOUGH",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "6by2FHgAahy5YFaLuEDQWB6UimcFdVys2eZaAU8JuAc1"
     }
   }
 }
