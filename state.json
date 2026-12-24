@@ -4738,6 +4738,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0xc8c4ec62ee9aed213a68d3c49b2b64b630a26873c5b003f40db4d357834bfd96"
+    },
+    "FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler": {
+      "t": "2026-12-24T16:41Z",
+      "symbol": "Grinch",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "4jLR48sHM5ZvyLKXWbrnskjbMko8y64UgKHna6zyJqXN"
     }
   }
 }
