@@ -4682,6 +4682,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "imG3UwuWh2YQPgu6TjV7UHAqtSEMDyWQ7ux8zqUG3JH"
+    },
+    "eth:0x63d83af3b6d42e85dd945ac4e9f3bd161e94775c": {
+      "t": "2026-12-24T12:42Z",
+      "symbol": "NEX",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xc446b87b514546cdc7e4bd7f343c7e311c61ceb6455358bacee557d8bb7bcbd4"
     }
   }
 }
