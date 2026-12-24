@@ -4836,6 +4836,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0xa11c9335b26dff092acb59491509cdd7210fb8c5"
+    },
+    "eth:0x915ba2df37b30fa5d316321866b19003dc466283": {
+      "t": "2026-12-24T22:12Z",
+      "symbol": "FLOKIMAS",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x53b6967430f1d87341941ce956818f7fc8dbacb94b82a34da811455980d6fcaa"
     }
   }
 }
