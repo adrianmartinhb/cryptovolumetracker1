@@ -4556,6 +4556,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "HuiVESn55KSDiRtiUqBhwDK8wR3R41uch7MdAEiyT84p"
+    },
+    "WLFinEv6ypjkczcS83FZqFpgFZYwQXutRbxGe7oC16g": {
+      "t": "2026-12-24T01:56Z",
+      "symbol": "WLFI",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "4GQJhkBA8b4jZ3L2P7VmfHUjzQpkQSzPLw9V6o35BbwX"
     }
   }
 }
