@@ -4577,6 +4577,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x4daacea61257fe8b2e7cf550c64c81632eabe573b46d4914caaab69b562277d4"
+    },
+    "METvsvVRapdj9cFLzq4Tr43xK4tAjQfwX76z3n6mWQL": {
+      "t": "2026-12-24T05:56Z",
+      "symbol": "MET",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "GYqytuXSiX3GaPuCkLMY4jeRR3mAtyAuQqhD32d45g5y"
     }
   }
 }
