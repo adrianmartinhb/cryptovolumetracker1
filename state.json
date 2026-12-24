@@ -4696,6 +4696,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x859f7092f56c43bb48bb46de7119d9c799716cdf"
+    },
+    "robinhood:0xb0007d59fe4050a1636c2fa19038973d16481337": {
+      "t": "2026-12-24T14:26Z",
+      "symbol": "RYFT",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x41e8c3ce4c5da156c67a7706b8970fe2341f344a205392c3e9e8da679b62f5ad"
     }
   }
 }
