@@ -4591,6 +4591,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x4991b216ea546832c28360114ee059d9e99f07d52fc0335f57e14add65f8a99a"
+    },
+    "bsc:0xc35ef0564751a27b468f791113c686c8eebaa9ca": {
+      "t": "2026-12-24T07:41Z",
+      "symbol": "79AU",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x02d50b93e65d4572af5db2eeb6dd3c6ff08fda09"
     }
   }
 }
