@@ -4668,6 +4668,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x8a3cced7cac6bd9116fb43158459ab31b6ad55cacb430533db072f92770cc1ca"
+    },
+    "eth:0xe343167631d89b6ffc58b88d6b7fb0228795491d": {
+      "t": "2026-12-24T11:41Z",
+      "symbol": "USDG",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x2b604459687aa54bf45cc3cb84313609092ff86c"
     }
   }
 }
