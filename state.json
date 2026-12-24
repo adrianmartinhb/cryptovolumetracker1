@@ -4808,6 +4808,13 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0x7dd3b99d62f50d19eea352d7418157949309c4cb"
+    },
+    "PresTj4Yc2bAR197Er7wz4UUKSfqt6FryBEdAriBoQB": {
+      "t": "2026-12-24T20:41Z",
+      "symbol": "ANDURL",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "AAB2XATNJVDspbmFYA82TVWLrjrjBMdgQnJYmbpoUU78"
     }
   }
 }
