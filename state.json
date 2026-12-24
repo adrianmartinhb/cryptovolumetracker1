@@ -4766,6 +4766,20 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x5b8d431336727a82073bc55981e4fda0966f14a2"
+    },
+    "Cm6fNnMk7NfzStP9CZpsQA2v3jjzbcYGAxdJySmHpump": {
+      "t": "2026-12-24T18:11Z",
+      "symbol": "Buttcoin",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "FFcYgSSgWHforA9rXXkA48p8YFoz8TSW85Jpo3CQHDyS"
+    },
+    "robinhood:0x1937cad42b17d43bb2b347ce16d5288887c46c33": {
+      "t": "2026-12-24T18:12Z",
+      "symbol": "ANTHROPICx1L",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x09f9f97c04966c8ac9e99649599162e521aa1acaabfbd1cdf8910622534db11e"
     }
   }
 }
