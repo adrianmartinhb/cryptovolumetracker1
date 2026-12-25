@@ -4997,6 +4997,20 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x9ee33d9c1a602ea7437f645b592722ed62be8e0d"
+    },
+    "bsc:0x87acfa3fd7a6e0d48677d070644d76905c2bdc00": {
+      "t": "2026-12-25T15:26Z",
+      "symbol": "SPACE",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x2feb1d95d9c23134e33e7a587bd38cdbeb99802243d9217149a4eb0903f9a7ee"
+    },
+    "eth:0x1001271083c249bd771e1bb76c22d935809a61ee": {
+      "t": "2026-12-25T15:27Z",
+      "symbol": "FUKU",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xb3014e8171155e90aa2d9ca995db069a89aabe06"
     }
   }
 }
