@@ -4857,6 +4857,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0xe3fe800b0de664bf0bca8ad58ecbc73b259047b0"
+    },
+    "eth:0xd7efb00d12c2c13131fd319336fdf952525da2af": {
+      "t": "2026-12-25T00:26Z",
+      "symbol": "XPR",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x464bd7e6718a815c20a5ad529003d7a93a9676b3"
     }
   }
 }
