@@ -5046,6 +5046,13 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0x15267f9248f0f6fa06aa15e2f5f526245a16ad409e25522916a2647a7b73bad2"
+    },
+    "bsc:0x6ec90334d89dbdc89e08a133271be3d104128edb": {
+      "t": "2026-12-25T19:56Z",
+      "symbol": "WKC",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x933477eba23726ca95a957cb85dbb1957267ef85"
     }
   }
 }
