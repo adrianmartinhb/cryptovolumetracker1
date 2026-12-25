@@ -4983,6 +4983,20 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "J1LkS5V65Ln1GxMAWfFNZX7fuQEt17jpBWYVewa5uGKF"
+    },
+    "eth:0x445e8839307e954661ed1214fbabf7ed44a3b9a0": {
+      "t": "2026-12-25T15:11Z",
+      "symbol": "FUKU",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x0cc8449fc9995c4d6969b50d358ff288c0123f26"
+    },
+    "eth:0x2184b0d51b7388852b25d20475807e9da21316cd": {
+      "t": "2026-12-25T15:12Z",
+      "symbol": "FUKU",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x9ee33d9c1a602ea7437f645b592722ed62be8e0d"
     }
   }
 }
