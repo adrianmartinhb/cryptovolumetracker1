@@ -4962,6 +4962,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0xe85bc115847d7106b6335d067c6d2cf9b837ce50626a1df3f01d0012681a5db4"
+    },
+    "rbCxVXkYJGTCzmt3YTusQTCy63UmnTHoboXM9eGpump": {
+      "t": "2026-12-25T13:41Z",
+      "symbol": "MEOWCIA",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "2Zi5WRnFBVJUiKTmZ8WqNoBmdLySrY4X7USmEkTrfqqM"
     }
   }
 }
