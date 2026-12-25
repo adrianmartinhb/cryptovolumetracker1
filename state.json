@@ -5060,6 +5060,13 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0xecc90c8bd08ff7138856f4205e30ae38adfd529578ee925f010b0134f2c91f6a"
+    },
+    "eth:0x835daf1c0971abaf92a437f1b914906dcc0d59bc": {
+      "t": "2026-12-25T20:56Z",
+      "symbol": "ASTERMAS",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x10e9e367a22dfd0271dadaf27006ebe3eb0209286136035ec0152bc94dd12598"
     }
   }
 }
