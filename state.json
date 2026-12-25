@@ -4892,6 +4892,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "DFC8SFNA1saU7bKjPJoNgXXxUoh8N2eVNZbbCYYj5huX"
+    },
+    "2GDKok8kwNcfLWrtZ6AMeiecqt5WapzJhcLXaL4Qpump": {
+      "t": "2026-12-25T04:11Z",
+      "symbol": "Squishy",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "DeZw5pjPMDS1npWzHF3zz82qz2v8SvTmajRLbfMpUvp6"
     }
   }
 }
