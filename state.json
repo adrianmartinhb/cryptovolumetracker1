@@ -5025,6 +5025,13 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0x1ccc4ccd7ff8dcee1de1ffd11e190054f946ec5060f4cb5c5c592c196ec34be9"
+    },
+    "4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump": {
+      "t": "2026-12-25T16:26Z",
+      "symbol": "SANT",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "BLSEbsevyDYKJaoVsyby2nMDrisoDx2GZLAoB5pUqeE2"
     }
   }
 }
