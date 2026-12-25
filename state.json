@@ -5039,6 +5039,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0xbe26d0e86426f365a1fe963e58c77432911ac6a61a3141b341b774f00b4ce3d8"
+    },
+    "robinhood:0x52ebc3753efd91476102fbb261cc4c9a92de57a1": {
+      "t": "2026-12-25T18:13Z",
+      "symbol": "WETO",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x15267f9248f0f6fa06aa15e2f5f526245a16ad409e25522916a2647a7b73bad2"
     }
   }
 }
