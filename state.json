@@ -4927,6 +4927,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0xee2f63a49cb190962619183103d25af14ce5f538"
+    },
+    "EN2nnxrg8uUi6x2sJkzNPd2eT6rB9rdSoQNNaENA4RZA": {
+      "t": "2026-12-25T08:56Z",
+      "symbol": "SQUIRE",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "4CPVihvjKUUsXq3HFrS8wniUKffbpDqz2h6jHKjeXoYD"
     }
   }
 }
