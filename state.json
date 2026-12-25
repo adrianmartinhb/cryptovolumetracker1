@@ -5011,6 +5011,20 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0xb3014e8171155e90aa2d9ca995db069a89aabe06"
+    },
+    "7SL2VnfYsChvog5oQY9Nmtqu1wceaMiQzWoqoLQpump": {
+      "t": "2026-12-25T15:41Z",
+      "symbol": "NIO",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "B4Wmjc6PvjCtU3qSVS3eTT9Mr4M5V5jBkRQctWANTc71"
+    },
+    "robinhood:0xad63491038a58259b99fa5e0b9cae3c4aa722d70": {
+      "t": "2026-12-25T15:42Z",
+      "symbol": "KEKIUS",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x1ccc4ccd7ff8dcee1de1ffd11e190054f946ec5060f4cb5c5c592c196ec34be9"
     }
   }
 }
