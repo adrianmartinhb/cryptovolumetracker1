@@ -4878,6 +4878,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x010a8c81f5fdcf9997afede5ff96c2e8329a8de24aa966c534b1f2416dca3305"
+    },
+    "eth:0xb5b2a4d8d9ef91a06eb11abcd9ff0434b06b4671": {
+      "t": "2026-12-25T02:11Z",
+      "symbol": "RIZOMAS",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x6cb54b4663c08dc6405a22f7e8f00f0cd86296e45e2e7a5d7c6e36b0dc159abe"
     }
   }
 }
