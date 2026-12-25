@@ -4906,6 +4906,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x7cb113b487e025b3a69537fca579559433240cb5"
+    },
+    "bsc:0xa17df9706f3be0ae1bd3c90003f279d124577777": {
+      "t": "2026-12-25T06:41Z",
+      "symbol": "TeslaSI",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0xb842d65131f21d86141431df2d406ec05dfda97a"
     }
   }
 }
