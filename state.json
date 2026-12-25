@@ -4913,6 +4913,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0xb842d65131f21d86141431df2d406ec05dfda97a"
+    },
+    "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4": {
+      "t": "2026-12-25T07:26Z",
+      "symbol": "ZOGE",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "uQSejNKHSTUSxKz3a33G9ZT5F3YFN4HaUG1aYZMkFye"
     }
   }
 }
