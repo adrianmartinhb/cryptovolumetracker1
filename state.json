@@ -4969,6 +4969,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "2Zi5WRnFBVJUiKTmZ8WqNoBmdLySrY4X7USmEkTrfqqM"
+    },
+    "eth:0x7d5121505149065b562c789a0145ed750e6e8cdd": {
+      "t": "2026-12-25T13:56Z",
+      "symbol": "VR",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x4085cafb2c519e6bf69ad410d91dbb6139948366"
     }
   }
 }
