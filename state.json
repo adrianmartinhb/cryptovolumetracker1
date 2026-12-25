@@ -5081,6 +5081,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "ArNiAveXiA2HzddyAkvgBvFMTGZ5L1DtivWfqu7QZ6DZ"
+    },
+    "eth:0xea3e3e4e2bd9e7d01987f4e46c729d5fe7883fca": {
+      "t": "2026-12-25T23:56Z",
+      "symbol": "FUKU",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x516af487d0207ec4795cbbed098d810db54b39e6d6bc92af21b80fce94f71f92"
     }
   }
 }
