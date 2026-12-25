@@ -4934,6 +4934,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "4CPVihvjKUUsXq3HFrS8wniUKffbpDqz2h6jHKjeXoYD"
+    },
+    "8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump": {
+      "t": "2026-12-25T09:41Z",
+      "symbol": "JESUS",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "7WgbnzYPb82Zsg7HcLRrFeoH5AC3GnnEktrYx2ErUcNP"
     }
   }
 }
