@@ -4871,6 +4871,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "4bYF92ew91HdgTTe7QE4S6gzbkGAXUbKhxzWqC6prqDQ"
+    },
+    "eth:0x4d1c297d39c5c1277964d0e3f8aa901493664530": {
+      "t": "2026-12-25T01:42Z",
+      "symbol": "PUFFER",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x010a8c81f5fdcf9997afede5ff96c2e8329a8de24aa966c534b1f2416dca3305"
     }
   }
 }
