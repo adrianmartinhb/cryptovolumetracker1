@@ -4850,6 +4850,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x4b43f8fb1a3c884261ae6f1e0d6d3d16203475335bdefe45f547f32db15eceb0"
+    },
+    "eth:0x595832f8fc6bf59c85c527fec3740a1b7a361269": {
+      "t": "2026-12-25T00:11Z",
+      "symbol": "POWR",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xe3fe800b0de664bf0bca8ad58ecbc73b259047b0"
     }
   }
 }
