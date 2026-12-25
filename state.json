@@ -4885,6 +4885,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x6cb54b4663c08dc6405a22f7e8f00f0cd86296e45e2e7a5d7c6e36b0dc159abe"
+    },
+    "RZDqcYLUczpgmwdespxtXr4RcpS3zddMFHh1dQkpump": {
+      "t": "2026-12-25T03:26Z",
+      "symbol": "FCR",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "DFC8SFNA1saU7bKjPJoNgXXxUoh8N2eVNZbbCYYj5huX"
     }
   }
 }
