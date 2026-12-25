@@ -5074,6 +5074,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "BKRbcE4jNSxxp2GvNHUy9C3jBvzqoe8AEnV5xt74zWGs"
+    },
+    "FFGQzvcNAucVQXueT7gPZegS8fK4aghXHNzGEvxWpump": {
+      "t": "2026-12-25T23:26Z",
+      "symbol": "europoor",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "ArNiAveXiA2HzddyAkvgBvFMTGZ5L1DtivWfqu7QZ6DZ"
     }
   }
 }
