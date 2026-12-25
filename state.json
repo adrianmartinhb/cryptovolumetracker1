@@ -4976,6 +4976,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x4085cafb2c519e6bf69ad410d91dbb6139948366"
+    },
+    "3nQYxp7Tnhu2QVrm8i2DfdH85b13w1y9VMp2J61ypump": {
+      "t": "2026-12-25T14:41Z",
+      "symbol": "CEPE",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "J1LkS5V65Ln1GxMAWfFNZX7fuQEt17jpBWYVewa5uGKF"
     }
   }
 }
