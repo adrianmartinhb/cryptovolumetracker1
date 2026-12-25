@@ -5067,6 +5067,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x10e9e367a22dfd0271dadaf27006ebe3eb0209286136035ec0152bc94dd12598"
+    },
+    "MzUxrgP4k6huTD415pA9bKzBA8BvCgyu15TfbEnpump": {
+      "t": "2026-12-25T22:41Z",
+      "symbol": "OpenBot",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "BKRbcE4jNSxxp2GvNHUy9C3jBvzqoe8AEnV5xt74zWGs"
     }
   }
 }
