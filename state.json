@@ -5214,6 +5214,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah"
+    },
+    "DEFvuEAd15HA9xjJpg7WAKBKirJpaxJ1ox5ha7KPpump": {
+      "t": "2026-12-26T13:56Z",
+      "symbol": "SKYNETCAT",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "CcEqmTgazeH6WNF5jPRveXNCgHSCoNuwoHpKkw8Sd7oS"
     }
   }
 }
