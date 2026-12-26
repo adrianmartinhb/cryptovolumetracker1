@@ -5088,6 +5088,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x516af487d0207ec4795cbbed098d810db54b39e6d6bc92af21b80fce94f71f92"
+    },
+    "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL": {
+      "t": "2026-12-26T00:11Z",
+      "symbol": "JTO",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "2UhFnySoJi6c89aydGAGS7ZRemo2dbkFRhvSJqDX4gHJ"
     }
   }
 }
