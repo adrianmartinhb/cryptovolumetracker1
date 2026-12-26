@@ -5207,6 +5207,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x87163f56edc0ab7c5d39b338ec6c72d0a311606f0d23952bf90824a8cbff0c87"
+    },
+    "3oUZobaFH3gdcfTYG6vswQVBYtqpNBDj1faf3Mofpump": {
+      "t": "2026-12-26T13:41Z",
+      "symbol": "ARRAKEEN",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "DSsiYKmsC1Xz5m41iWPgBjeXs4f6EAdZZtAygsA7Csah"
     }
   }
 }
