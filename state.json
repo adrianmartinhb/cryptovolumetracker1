@@ -5172,6 +5172,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x3198ca64ebff6d008860f2c450cfcbf1faac7677"
+    },
+    "63jDWWFwp25ChLvsofbVRMprRbhiXuWoWVxrwFfypump": {
+      "t": "2026-12-26T10:41Z",
+      "symbol": "DEXDATA",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "6h2yPTQ4CaXcUjMYr6B6MkDmLqTzuLkZuh25aT4thrbZ"
     }
   }
 }
