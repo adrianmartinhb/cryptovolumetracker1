@@ -5277,6 +5277,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x176d37b3fabc1c127d6fb0443441a7d8adc7d230"
+    },
+    "BQQzEvYT4knThhkSPBvSKBLg1LEczisWLhx5ydJipump": {
+      "t": "2026-12-26T18:11Z",
+      "symbol": "Buckazoids",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "DUjFqjqJ69pSRQhGcZetD5QCaLANYY12TBWVFcpQXvKu"
     }
   }
 }
