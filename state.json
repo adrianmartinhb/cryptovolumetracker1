@@ -5158,6 +5158,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "Am6L7qY9xr5yaRyozcbonCMTCVmCwekXPHaKK54ThMwb"
+    },
+    "eth:0xd87d72248093597df8d56d2a53c1ab7c1a0cc8da": {
+      "t": "2026-12-26T09:26Z",
+      "symbol": "HaHa",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x7e3651eddcaaa8a50a2d11000c75cad27f3a5910"
     }
   }
 }
