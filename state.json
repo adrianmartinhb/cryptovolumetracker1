@@ -5200,6 +5200,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0xb576491f1e6e5e62f1d8f26062ee822b40b0e0d4"
+    },
+    "eth:0xe409fb6a19b11c9972184e8a1f8da98545613450": {
+      "t": "2026-12-26T12:56Z",
+      "symbol": "COPIUM",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x87163f56edc0ab7c5d39b338ec6c72d0a311606f0d23952bf90824a8cbff0c87"
     }
   }
 }
