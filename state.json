@@ -5298,6 +5298,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0xe59d17207bcb47f6a3c7a6fcac4809b9838e9128"
+    },
+    "eth:0x5dd1a7a369e8273371d2dbf9d83356057088082c": {
+      "t": "2026-12-26T22:12Z",
+      "symbol": "FT",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xddba4aaccda11adba5ef71343e42d0ca884e70e6"
     }
   }
 }
