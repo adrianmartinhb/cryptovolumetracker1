@@ -5130,6 +5130,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0xfd95cb1391999006eb91797a7c62acfe88b20292"
+    },
+    "2b1kV6DkPAnxd5ixfnxCpjxmKwqjjaYmCZfHsFu24GXo": {
+      "t": "2026-12-26T04:41Z",
+      "symbol": "PYUSD",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "9tXiuRRw7kbejLhZXtxDxYs2REe43uH2e7k1kocgdM9B"
     }
   }
 }
