@@ -5305,6 +5305,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0xddba4aaccda11adba5ef71343e42d0ca884e70e6"
+    },
+    "HmCxqpgxaQng3A73F7vLgJjc9sr6ACFt8CEJwWY2hMGR": {
+      "t": "2026-12-26T23:26Z",
+      "symbol": "OpiumBird",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "2AQY8FQfVxeAJAT1fQkPGbBzqEDCjp9iVcgGxvfydvdL"
     }
   }
 }
