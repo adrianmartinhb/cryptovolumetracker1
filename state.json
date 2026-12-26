@@ -5151,6 +5151,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "RcMGqbehv6xUJ5dwmHDKFKGzbxRpvCTQ8egRja26AFp"
+    },
+    "USNv3NkKA27Dh4nsHJDPhW4VoEcTQmjoZyJt2dqdwFu": {
+      "t": "2026-12-26T07:11Z",
+      "symbol": "USO",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "Am6L7qY9xr5yaRyozcbonCMTCVmCwekXPHaKK54ThMwb"
     }
   }
 }
