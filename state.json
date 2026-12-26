@@ -5193,6 +5193,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x0143b80d682d2b6fb8945f47b7d199841ab8184c"
+    },
+    "eth:0x4e3fbd56cd56c3e72c1403e103b45db9da5b9d2b": {
+      "t": "2026-12-26T12:26Z",
+      "symbol": "CVX",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xb576491f1e6e5e62f1d8f26062ee822b40b0e0d4"
     }
   }
 }
