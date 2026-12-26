@@ -5270,6 +5270,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "HzLxx6SoViXoqB2KYDGT1gWEckZ9ooRnv8n3xN6uvfez"
+    },
+    "bsc:0xdd5126d49b4c1e075c5b4249e289f1a00cc0a285": {
+      "t": "2026-12-26T17:57Z",
+      "symbol": "wBANKCx",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x176d37b3fabc1c127d6fb0443441a7d8adc7d230"
     }
   }
 }
