@@ -5256,6 +5256,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0xc744be8190e2a4d9058294afe86d43ad9fb118e7"
+    },
+    "robinhood:0x1273898a8e4b94561b93e8b042324465e09525f5": {
+      "t": "2026-12-26T16:41Z",
+      "symbol": "SKYNETCAT",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x94c41695276b049c9af2f4b29af49df62e5ba1922153339285b06673000923b5"
     }
   }
 }
