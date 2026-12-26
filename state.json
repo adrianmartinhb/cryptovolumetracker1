@@ -5137,6 +5137,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "9tXiuRRw7kbejLhZXtxDxYs2REe43uH2e7k1kocgdM9B"
+    },
+    "CFNunHXyEyAMn5VBHfgh4iUuePCdeuCc2rTG8Ppopump": {
+      "t": "2026-12-26T05:41Z",
+      "symbol": "POLYBEAR",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "5Nq4b1SjnzLQrciCVKDxeY3vbukG219QTjRjgM9k8YTW"
     }
   }
 }
