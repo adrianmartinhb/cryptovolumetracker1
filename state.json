@@ -5109,6 +5109,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x870d82eacef699418a83bbfec2500b2150673525690a165f5cefb9f81d3ce87a"
+    },
+    "robinhood:0xf3081494b87e8d5fb7960f066e931d1d0e6e3d67": {
+      "t": "2026-12-26T01:26Z",
+      "symbol": "TAO",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x572d51a3de7c220fdd19451e4e24183b9f2ecadc"
     }
   }
 }
