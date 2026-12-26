@@ -5291,6 +5291,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "G9YreLa65NA3xhzYDE1tQWmBE5YCNnMrzJi3F88zbx6C"
+    },
+    "bsc:0xdbef02ee0459439a3fddd113ea997b34ce0a7777": {
+      "t": "2026-12-26T21:11Z",
+      "symbol": "GMC",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0xe59d17207bcb47f6a3c7a6fcac4809b9838e9128"
     }
   }
 }
