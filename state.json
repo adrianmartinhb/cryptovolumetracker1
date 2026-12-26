@@ -5284,6 +5284,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "DUjFqjqJ69pSRQhGcZetD5QCaLANYY12TBWVFcpQXvKu"
+    },
+    "8oLGZoUEU8cUAoUe3Y2cDzSjqaGzPNzHPP2Rpp1wpump": {
+      "t": "2026-12-26T18:27Z",
+      "symbol": "GOAT",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "G9YreLa65NA3xhzYDE1tQWmBE5YCNnMrzJi3F88zbx6C"
     }
   }
 }
