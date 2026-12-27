@@ -5354,6 +5354,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0xc4704f13d5e08b27b039d53873e813dd2fad99d9"
+    },
+    "Dfh5DzRgSvvCFDoYc2ciTkMrbDfRKybA4SoFbPmApump": {
+      "t": "2026-12-27T07:41Z",
+      "symbol": "pippin",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "8WwcNqdZjCY5Pt7AkhupAFknV2txca9sq6YBkGzLbvdt"
     }
   }
 }
