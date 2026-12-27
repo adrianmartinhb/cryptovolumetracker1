@@ -5382,6 +5382,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x4888d73ef157b632d5a0142359d54e0fc548c515cae011c34fc2b22e86eafb39"
+    },
+    "robinhood:0xd8d81502a8542b22f5fd115e9915d273121ea9e3": {
+      "t": "2026-12-27T09:56Z",
+      "symbol": "CatCursor",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x335d9f718ed2fd13393bcd28c45487c48a8145910dfafe5113a9dd2b7425deea"
     }
   }
 }
