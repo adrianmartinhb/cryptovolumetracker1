@@ -5543,6 +5543,20 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0xa67d80465fc33c864c4eb731e5a502e8c3a25903a2d1b03d85b1be6193c6c63e"
+    },
+    "bsc:0x55ad16bd573b3365f43a9daeb0cc66a73821b4a5": {
+      "t": "2026-12-27T19:26Z",
+      "symbol": "AIOT",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0xb433ae7e7011a2fb9a4bbb86140e0f653dcfcfba"
+    },
+    "bsc:0x223a20e1b83aa3832e78d4b7b132df022e739222": {
+      "t": "2026-12-27T19:27Z",
+      "symbol": "R2",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0xfdbeffa804bc58e9edd720165f41a62b2ee251b6"
     }
   }
 }
