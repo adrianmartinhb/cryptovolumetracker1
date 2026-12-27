@@ -5515,6 +5515,20 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "GEF9WdZj9UzsMnNViGiRFqMYtxzHNQF5kwts9eMYHh6d"
+    },
+    "2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG": {
+      "t": "2026-12-27T18:42Z",
+      "symbol": "HELP",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "HtZPyCXWLnoMGpN4Fn18bBxivGeD99xSvwVHdqvHcQ44"
+    },
+    "eth:0x66fd8de541c0594b4dccdfc13bf3a390e50d3afd": {
+      "t": "2026-12-27T18:42Z",
+      "symbol": "TURTLE",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x6724c6f55b4ac0d4e7f26728fa9becfc92e9363f5f3d86e7cf56b453202079ef"
     }
   }
 }
