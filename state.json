@@ -5557,6 +5557,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0xfdbeffa804bc58e9edd720165f41a62b2ee251b6"
+    },
+    "bsc:0xea17df5cf6d172224892b5477a16acb111182478": {
+      "t": "2026-12-27T19:56Z",
+      "symbol": "elizaOS",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x56adadf82e3346eb8317628df5ce1f776f89014d"
     }
   }
 }
