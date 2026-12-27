@@ -5424,6 +5424,20 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0xf7f9fc41da4b8e0d52a642af2ad38509c3e40bf0"
+    },
+    "eth:0x628a3b2e302c7e896acc432d2d0dd22b6cb9bc88": {
+      "t": "2026-12-27T13:56Z",
+      "symbol": "LMWR",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x03296fdd8bf8e0f9def07fac3466b256fc8720b0"
+    },
+    "robinhood:0xd5f1afea47b1a9eab414d2ee740cf1d6d039e725": {
+      "t": "2026-12-27T13:57Z",
+      "symbol": "microduck",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0xa7b68ce0cf9eb5a3d3880d3a4853aa4c77db2567"
     }
   }
 }
