@@ -5326,6 +5326,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN"
+    },
+    "EPtvcFkQw2pU3U8xG9yvQ88NJQwEwAj2zN5YB8e2KRby": {
+      "t": "2026-12-27T01:41Z",
+      "symbol": "ROOTBIT",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "Gig445v9sm1xmEczxDqPh675JdmU86jrSq3Rrv78bm6j"
     }
   }
 }
