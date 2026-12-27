@@ -5445,6 +5445,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x5166508edf57c5218b0755acefd0fe25f253c084"
+    },
+    "Hu7o93UsaRNPFR6VYwBTZKbthdd9Yw3GgcWwZbCtpump": {
+      "t": "2026-12-27T14:56Z",
+      "symbol": "Hedwig",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "B6kc6jobReDbvVn8w58J7Vr1biFmDWp6wHvPe2N5fz2Q"
     }
   }
 }
