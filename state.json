@@ -5319,6 +5319,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x63844bd4bfad910b1643713302a1cc1ed20d50c3"
+    },
+    "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": {
+      "t": "2026-12-27T00:26Z",
+      "symbol": "TAPP",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "HQoce93WzqivuD65QCUzKJwTAoW1D1HeRWSSwqU4gBfN"
     }
   }
 }
