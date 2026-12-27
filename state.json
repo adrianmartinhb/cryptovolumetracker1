@@ -5564,6 +5564,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x56adadf82e3346eb8317628df5ce1f776f89014d"
+    },
+    "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump": {
+      "t": "2026-12-27T21:27Z",
+      "symbol": "TESTNET",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "7Xsa3Xy83rkH2bBDo47mScyG8kXCxKyg7D3enyRNQqMa"
     }
   }
 }
