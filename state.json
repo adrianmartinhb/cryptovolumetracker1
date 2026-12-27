@@ -5480,6 +5480,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "AgxsVbL9y1CEs68JF8N5aGUTauv9QtUXqGysChfHTsmv"
+    },
+    "SATqS9DYpLQsM2z51P4QCoqJRHa5wboV4qjJerJRUSH": {
+      "t": "2026-12-27T16:11Z",
+      "symbol": "RUSH",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "AFdizLL2M716aPcV8gu4azEL3JxFpT7wWFgjVwNU3RNm"
     }
   }
 }
