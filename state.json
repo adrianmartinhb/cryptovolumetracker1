@@ -5529,6 +5529,20 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x6724c6f55b4ac0d4e7f26728fa9becfc92e9363f5f3d86e7cf56b453202079ef"
+    },
+    "3umHFkiMHyphCkLxtbf8Aabie8r5hxn86QeBAovTpump": {
+      "t": "2026-12-27T19:11Z",
+      "symbol": "HUSS",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "FfnWWs4z2rrf3vxCWMTbzC1AjYWoUTpSC7X4M68Ecfcx"
+    },
+    "eth:0x42e1e9b51fd5233af6a4dae21d3d34ffbb51fa08": {
+      "t": "2026-12-27T19:12Z",
+      "symbol": "P3P3",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xa67d80465fc33c864c4eb731e5a502e8c3a25903a2d1b03d85b1be6193c6c63e"
     }
   }
 }
