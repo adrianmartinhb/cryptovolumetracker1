@@ -5578,6 +5578,13 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0xa367343e54decec63fbbc6deff2c29b0752fc796abf0188c92ad828b893941cb"
+    },
+    "robinhood:0x894e1ec2d74ffe5aef8dc8a9e84686accb964f2a": {
+      "t": "2026-12-27T23:42Z",
+      "symbol": "PLTR",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x851680416a4f4e1c463d45171d61acddbc8554c0"
     }
   }
 }
