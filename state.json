@@ -5438,6 +5438,13 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0xa7b68ce0cf9eb5a3d3880d3a4853aa4c77db2567"
+    },
+    "bsc:0xd28e716fa02543962b3129f9e4d919c65f434444": {
+      "t": "2026-12-27T14:12Z",
+      "symbol": "Libra",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x5166508edf57c5218b0755acefd0fe25f253c084"
     }
   }
 }
