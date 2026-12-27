@@ -5466,6 +5466,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x05616b7b6da03fb4c773b76663816b360ccaede4"
+    },
+    "bsc:0x21caef8a43163eea865baee23b9c2e327696a3bf": {
+      "t": "2026-12-27T15:41Z",
+      "symbol": "XAUt",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x83a0a8a723262651ae9c54bbba929f167443bc59"
     }
   }
 }
