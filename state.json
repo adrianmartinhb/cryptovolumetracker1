@@ -5508,6 +5508,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "6VxucyJRTbi6WzX3wSZe4bpW5eHHC4EeJrCcsJXhynPw"
+    },
+    "2AF7CqwieUjUPALL7icuZtL3X7wENdjUjGBMmfV2pump": {
+      "t": "2026-12-27T17:41Z",
+      "symbol": "TINY",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "GEF9WdZj9UzsMnNViGiRFqMYtxzHNQF5kwts9eMYHh6d"
     }
   }
 }
