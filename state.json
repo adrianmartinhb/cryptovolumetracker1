@@ -5648,6 +5648,20 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "3MuAdn4XziMwHBuj3eheBrZPuKUpAmPF14SK1zwzDJoJ"
+    },
+    "eth:0xaaa9214f675316182eaa21c85f0ca99160cc3aaa": {
+      "t": "2026-12-28T08:11Z",
+      "symbol": "QANX",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x09117bff68b5939319e61b226bf1f3f5f985eba1"
+    },
+    "robinhood:0x0ca4d78b4038b0511c84aaf25a05840d5eec0946": {
+      "t": "2026-12-28T08:12Z",
+      "symbol": "CHNKST",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0xa885f8de7ad68a02b56ed9d5925f518f3b2084eeb0d5158e3ca73c91d0a8f8a8"
     }
   }
 }
