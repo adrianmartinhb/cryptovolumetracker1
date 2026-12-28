@@ -5627,6 +5627,27 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0xe371505c174135d371e1a21794aebfc383aaf7f3"
+    },
+    "FgBMqU5LAftQtih1W4FwHLJKuQFRgR8uFk6vaCzwpump": {
+      "t": "2026-12-28T07:27Z",
+      "symbol": "LIBRE",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "CqGyCSjT2FnkWjjDgUeo94S3AbfcTXTjfXwS9VNBU2j5"
+    },
+    "27T4BetBEXjxfqeUb7WWcCz8rKPUJuxNu2CGzApPpump": {
+      "t": "2026-12-28T07:27Z",
+      "symbol": "CUBA",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "H8EgeAr77ddvHCjp4Te3ydUk53UxixjvtHYXMGn78bA"
+    },
+    "6n4ev4EuFt4E782kJm4kg4D1ENVJmPCzwSA9WiqaGrHh": {
+      "t": "2026-12-28T07:27Z",
+      "symbol": "Max",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "3MuAdn4XziMwHBuj3eheBrZPuKUpAmPF14SK1zwzDJoJ"
     }
   }
 }
