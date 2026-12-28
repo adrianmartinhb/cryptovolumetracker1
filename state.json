@@ -5781,6 +5781,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0xac909c96dfdc131b22c119496b88ff7fd43d79232770f788591dd46b2b92e779"
+    },
+    "robinhood:0xdab0e8ce3b999d16898709a6dfc44c953bfc43b1": {
+      "t": "2026-12-28T21:41Z",
+      "symbol": "GIWA",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x28f26fb95ef30218e0090d0776a5cdf65ba44e73"
     }
   }
 }
