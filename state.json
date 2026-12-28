@@ -5662,6 +5662,13 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0xa885f8de7ad68a02b56ed9d5925f518f3b2084eeb0d5158e3ca73c91d0a8f8a8"
+    },
+    "bsc:0x7a848a5a8169aa6a2f603d056a749f924f504444": {
+      "t": "2026-12-28T09:13Z",
+      "symbol": "CZ",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0xd55fa2c5e63ecac3a158ca3fed4c8c2185ed45b2"
     }
   }
 }
