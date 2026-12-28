@@ -5774,6 +5774,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "2eDSZaMashb2z35dThSzEbqpusVidQq8ix7KjvjfMvuJ"
+    },
+    "eth:0x708b49fd9f1a42a2ab934629506ed54bf8bf8bba": {
+      "t": "2026-12-28T20:26Z",
+      "symbol": "WW3",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xac909c96dfdc131b22c119496b88ff7fd43d79232770f788591dd46b2b92e779"
     }
   }
 }
