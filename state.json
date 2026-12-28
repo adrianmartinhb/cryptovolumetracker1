@@ -5718,6 +5718,20 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "CwJctwz1c1vVNutaFNftMhU9VxbJLc5B291fLu75CFv2"
+    },
+    "eth:0x35d8949372d46b7a3d5a56006ae77b215fc69bc0": {
+      "t": "2026-12-28T17:11Z",
+      "symbol": "USD0++",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xabfca96716cf2911bbb50a4cdbcbaffa2ef8ecda"
+    },
+    "eth:0x73a15fed60bf67631dc6cd7bc5b6e8da8190acf5": {
+      "t": "2026-12-28T17:12Z",
+      "symbol": "USD0",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x4e665157291dbcb25152ebb01061e4012f58add2"
     }
   }
 }
