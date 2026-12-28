@@ -5585,6 +5585,13 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0x851680416a4f4e1c463d45171d61acddbc8554c0"
+    },
+    "eth:0x8c9984b06281f1ca9416e493c2e602aab08513db": {
+      "t": "2026-12-28T01:13Z",
+      "symbol": "SECT",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xa12a11fc202827b7c734cf2019f2c7a6cf061d69"
     }
   }
 }
