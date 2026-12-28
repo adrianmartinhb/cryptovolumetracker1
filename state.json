@@ -5753,6 +5753,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "dxP2MwBEUY9e1yPLV5Gsf79oyxxRFKhGUW2fE6ptYit"
+    },
+    "robinhood:0x3acc80544ee35323f996e2338bfa548e8ffa79de": {
+      "t": "2026-12-28T19:41Z",
+      "symbol": "GAEJUKI",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0xd83ee0c469170139bbd2104498b290e8934830681b1b3bbf21998641d79caa7d"
     }
   }
 }
