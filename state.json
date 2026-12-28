@@ -5669,6 +5669,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0xd55fa2c5e63ecac3a158ca3fed4c8c2185ed45b2"
+    },
+    "3Ky4tHxpiaFrSwE3uM9Am4zTBCHf8rRU1LSrrp32pump": {
+      "t": "2026-12-28T12:27Z",
+      "symbol": "TROLLCLAWD",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "41C2j5wEWKN7W79KoWP6mnZWTG4ePnwMydd6nqbbMPTJ"
     }
   }
 }
