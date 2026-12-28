@@ -5592,6 +5592,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0xa12a11fc202827b7c734cf2019f2c7a6cf061d69"
+    },
+    "bsc:0xd41fdb03ba84762dd66a0af1a6c8540ff1ba5dfb": {
+      "t": "2026-12-28T01:26Z",
+      "symbol": "SFP",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x64ebb904e169cb94e9788fcb68283b4c894ed881"
     }
   }
 }
