@@ -5732,6 +5732,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x4e665157291dbcb25152ebb01061e4012f58add2"
+    },
+    "eth:0x6dea81c8171d0ba574754ef6f8b412f2ed88c54d": {
+      "t": "2026-12-28T18:26Z",
+      "symbol": "LQTY",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xd1d5a4c0ea98971894772dcd6d2f1dc71083c44e"
     }
   }
 }
