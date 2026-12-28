@@ -5613,6 +5613,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0xaa75ef32980beb40b449dd7c9d1dce046a1d293702111af02f112b68564dee64"
+    },
+    "eth:0x36bac0fbac38696274d660ead92a17a69a8264fc": {
+      "t": "2026-12-28T04:26Z",
+      "symbol": "FINE",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x5b93c491c14b4f032773330604d4b913a0f96761b74c1f6a38bdd9e8f246f65a"
     }
   }
 }
