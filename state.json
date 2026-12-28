@@ -5760,6 +5760,20 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0xd83ee0c469170139bbd2104498b290e8934830681b1b3bbf21998641d79caa7d"
+    },
+    "yXTfwHhD1eUQtzp6yNnEKFtzBZPdUh5ACbd6fW5pump": {
+      "t": "2026-12-28T20:11Z",
+      "symbol": "FCR",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "ARdKedhQCtqSAwcB91FK8CQfZEJRDr4yH4ZyCSXGxLrm"
+    },
+    "E2YHhUg4uzVc6p1H1b78jXzXdfQpJg1f6oZgqugWUSD": {
+      "t": "2026-12-28T20:12Z",
+      "symbol": "TRC20",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "2eDSZaMashb2z35dThSzEbqpusVidQq8ix7KjvjfMvuJ"
     }
   }
 }
