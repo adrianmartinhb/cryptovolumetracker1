@@ -5690,6 +5690,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0xb7fadbc7e6fe4e303ad21b301b8d8b3564a4b45f"
+    },
+    "6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR": {
+      "t": "2026-12-28T16:28Z",
+      "symbol": "OBLIT",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "CMsaLDspUGLJnVS8fCe3b5dYAv66xodSNhJFWR9n2UKa"
     }
   }
 }
