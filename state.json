@@ -5697,6 +5697,27 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "CMsaLDspUGLJnVS8fCe3b5dYAv66xodSNhJFWR9n2UKa"
+    },
+    "USDvUSpnhCr9yBgj3UyVrD239HRUv4RsHwH2FxsWuMk": {
+      "t": "2026-12-28T16:42Z",
+      "symbol": "USDv",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "EYJkpMH4KJy8XDQyK59DM2xBUodvPkerDxKMCwyL1ber"
+    },
+    "5kaXfQUep7LDEueG5emg2EwFyD6PaBCh2PRq3vcTpump": {
+      "t": "2026-12-28T16:42Z",
+      "symbol": "PCT",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "GT1cci1w3HEAFriVJEQcDdaS4hckc5VZcBKZAtqkCdfp"
+    },
+    "RDDTGbhHwVXfyCvQMXzzowKjf5qrYBZAnehoXW83ooh": {
+      "t": "2026-12-28T16:42Z",
+      "symbol": "RDDT",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "CwJctwz1c1vVNutaFNftMhU9VxbJLc5B291fLu75CFv2"
     }
   }
 }
