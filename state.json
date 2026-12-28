@@ -5816,6 +5816,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "CX6rBZrxjmy7WUEnXzyUq9StqDnAFEBr4RUAmPDrrLyF"
+    },
+    "bsc:0xfb6115445bff7b52feb98650c87f44907e58f802": {
+      "t": "2026-12-28T23:56Z",
+      "symbol": "AAVE",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x8b22c20cb60ae915524fb46e1c1b101b50168445"
     }
   }
 }
