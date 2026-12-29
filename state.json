@@ -6033,6 +6033,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x896f9772345a1fc3eb98aed0c129dfc4c8de3654b603ea50d70ae56395876756"
+    },
+    "eth:0xaf750a913dae84e6874dffefb8bfb64cc403b048": {
+      "t": "2026-12-29T22:11Z",
+      "symbol": "2027",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xb8965e61610aceb63d6f8665cc498bdd33350090eb0c18b2d7a77f6011982bf8"
     }
   }
 }
