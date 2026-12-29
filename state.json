@@ -5970,6 +5970,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "HEWDTtA4yRhNNdK3xCQarp8Yw663pHmYna821FTtTPUV"
+    },
+    "bsc:0xd55c9fb62e176a8eb6968f32958fefdd0962727e": {
+      "t": "2026-12-29T14:57Z",
+      "symbol": "FHE",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x5ef8249dc300d1c74a9a228609e1be36bbd13c69"
     }
   }
 }
