@@ -5893,6 +5893,20 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x167c88898537ea7dc756d9b0bf7489a068f0b497"
+    },
+    "8CkvUyhuGPnJj8pdMMhDEc7UkEbajSjLUTytvWMhpump": {
+      "t": "2026-12-29T07:56Z",
+      "symbol": "COLONY",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "Bqz7TGRXGX54PshVXAFinhx8koNiHPy8iWQH3595r28E"
+    },
+    "bsc:0x8b9ee39195ea99d6ddd68030f44131116bc218f6": {
+      "t": "2026-12-29T07:56Z",
+      "symbol": "PEAQ",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0xa6181157bed24d033cd3482f8718171603dd6a53a85fb9315d85014632bf87db"
     }
   }
 }
