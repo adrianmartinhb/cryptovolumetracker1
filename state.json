@@ -5823,6 +5823,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x8b22c20cb60ae915524fb46e1c1b101b50168445"
+    },
+    "bsc:0xb0ad9c2313b9719ea0ccd43d7e7e1fd07e7cbd90": {
+      "t": "2026-12-29T00:58Z",
+      "symbol": "DBT",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0xba2eab70102e8e1ca982dce825328cadf1cd33ca4e0d1bb4e7408fe9bcdecec4"
     }
   }
 }
