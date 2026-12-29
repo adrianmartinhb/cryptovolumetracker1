@@ -5928,6 +5928,13 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0x72646ac4603f179c4a1ddf9ad84fe8f2302f5c166e1511481f0a7e323e8c0e63"
+    },
+    "tbyJpEkVBWeDEsCLmrctGvtKCPRpKWARdTnhysepump": {
+      "t": "2026-12-29T09:41Z",
+      "symbol": "MALFOID",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "GzteXbuS1ZRJ3feGZ92EosKg7xd7TXppFA2rvXjfbDYk"
     }
   }
 }
