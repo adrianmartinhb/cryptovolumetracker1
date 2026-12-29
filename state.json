@@ -5851,6 +5851,13 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0xcfe04bc182706f8683f4f486104b52fb6a4115cfe9e4471c468fca65703f9b9d"
+    },
+    "eth:0xe72b141df173b999ae7c1adcbf60cc9833ce56a8": {
+      "t": "2026-12-29T01:56Z",
+      "symbol": "ETH+",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x7fb53345f1b21ab5d9510adb38f7d3590be6364b"
     }
   }
 }
