@@ -5830,6 +5830,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0xba2eab70102e8e1ca982dce825328cadf1cd33ca4e0d1bb4e7408fe9bcdecec4"
+    },
+    "eth:0x33b3ff8c814ecb2dbf8f2ce876c4d96a2e6057fc": {
+      "t": "2026-12-29T01:11Z",
+      "symbol": "PEPIUS",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x40ed3cc60990a980aaac337724adad49f1570ef702be8c035df68deea6b26d4a"
     }
   }
 }
