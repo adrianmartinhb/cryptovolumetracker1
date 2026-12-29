@@ -5921,6 +5921,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0xefb47fcfcad4f96c83d4ca676842fb03ef20a477"
+    },
+    "robinhood:0x4a99cf1a11e04cdcec11350ff2e7e36f77c78f0f": {
+      "t": "2026-12-29T08:41Z",
+      "symbol": "GOPINU",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x72646ac4603f179c4a1ddf9ad84fe8f2302f5c166e1511481f0a7e323e8c0e63"
     }
   }
 }
