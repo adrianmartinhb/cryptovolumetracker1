@@ -6047,6 +6047,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "5imMdVjpsBM84z9JvYw1aHfNF8zTA3unrmWeYUQKkiQs"
+    },
+    "2egvfkeDNvEShcRkRCyWitcm7eR5pRxJaarHyyXRperc": {
+      "t": "2026-12-29T23:13Z",
+      "symbol": "PERC",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "53croVXNrGUCW9JpnMPHnrREHr5eCsduJShM7U7m7FZv"
     }
   }
 }
