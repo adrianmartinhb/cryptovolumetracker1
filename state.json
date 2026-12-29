@@ -5949,6 +5949,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "7ih3vpx5AQcsFXijt9bTzqfBc1QPioHDEyscUcJepNm3"
+    },
+    "kwD1EmJwCxw7McLoQ3ayQh4zjBHZzXBqULGQGtJpump": {
+      "t": "2026-12-29T12:26Z",
+      "symbol": "HOGWARTS",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "CfunZa8LNqcCNqjm3xJKqmQiQ9qBujwGV3JgWt4wmYLe"
     }
   }
 }
