@@ -5963,6 +5963,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x33a93bd484053615933502cb1299f77de48036c8"
+    },
+    "CFdRm7hZ3acJfnn7goZ5mLx6hmafWgyzRur4hGJcpump": {
+      "t": "2026-12-29T14:13Z",
+      "symbol": "SI",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "HEWDTtA4yRhNNdK3xCQarp8Yw663pHmYna821FTtTPUV"
     }
   }
 }
