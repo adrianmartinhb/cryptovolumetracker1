@@ -5865,6 +5865,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x16d7c51e9c59be9f18b19b608d53b37fa9890b8a"
+    },
+    "A2LXTyRDX8moyT8MmDondp7gpSLSFpUw9bUNSCE8QF9r": {
+      "t": "2026-12-29T03:41Z",
+      "symbol": "NUKE",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "6ZW8MPfFVEJgvD11VvJdeUbFJXrFmWXBkCh17M9bScsE"
     }
   }
 }
