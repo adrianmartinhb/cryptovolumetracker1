@@ -5837,6 +5837,20 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x40ed3cc60990a980aaac337724adad49f1570ef702be8c035df68deea6b26d4a"
+    },
+    "eth:0x527466a950b89585a3cde35f79b01a29312fb9ff": {
+      "t": "2026-12-29T01:41Z",
+      "symbol": "PEPEX",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x807c4c55098700d553da1428810e556ad087af5bbedd5f62be0715e824f2fd1e"
+    },
+    "robinhood:0x30de7ae4c9578d110a97367ede9f7765cdce06ea": {
+      "t": "2026-12-29T01:42Z",
+      "symbol": "PANGEA",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0xcfe04bc182706f8683f4f486104b52fb6a4115cfe9e4471c468fca65703f9b9d"
     }
   }
 }
