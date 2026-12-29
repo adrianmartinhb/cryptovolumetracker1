@@ -6054,6 +6054,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "53croVXNrGUCW9JpnMPHnrREHr5eCsduJShM7U7m7FZv"
+    },
+    "eth:0x582d872a1b094fc48f5de31d3b73f2d9be47def1": {
+      "t": "2026-12-29T23:41Z",
+      "symbol": "TONCOIN",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x4b62fa30fea125e43780dc425c2be5acb4ba743b"
     }
   }
 }
