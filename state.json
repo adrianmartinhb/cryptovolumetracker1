@@ -5935,6 +5935,20 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "GzteXbuS1ZRJ3feGZ92EosKg7xd7TXppFA2rvXjfbDYk"
+    },
+    "SZUyJyCRu28Hz6KUmsezVHYUn956tijRBmUjGxPpump": {
+      "t": "2026-12-29T12:11Z",
+      "symbol": "VETO",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "9Hc3hbS94GrpocX1FBgQYwQTa4YtEUDtoqqEeDCD5TwZ"
+    },
+    "hnnqquBhsDMByZ8mX2WUoxBTPGH8oL9Z7EbpsiCpump": {
+      "t": "2026-12-29T12:12Z",
+      "symbol": "WLCCC",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "7ih3vpx5AQcsFXijt9bTzqfBc1QPioHDEyscUcJepNm3"
     }
   }
 }
