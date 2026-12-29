@@ -6040,6 +6040,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0xb8965e61610aceb63d6f8665cc498bdd33350090eb0c18b2d7a77f6011982bf8"
+    },
+    "Fh7mLxtPAysdvHcMcJ37A3vc6WvBVh7JVDwxmwk6pump": {
+      "t": "2026-12-29T22:26Z",
+      "symbol": "GBACK",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "5imMdVjpsBM84z9JvYw1aHfNF8zTA3unrmWeYUQKkiQs"
     }
   }
 }
