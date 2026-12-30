@@ -6082,6 +6082,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0xd86426bb0f93f06c5c9e64d0343cdc49704a7b68"
+    },
+    "bsc:0x78573ab46e5436e126d3ea1fdef8766cce4efd2b": {
+      "t": "2026-12-30T02:26Z",
+      "symbol": "SHIB",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x3dca077eb687df96cc987da0035c8fad89ae716c"
     }
   }
 }
