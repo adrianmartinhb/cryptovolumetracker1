@@ -6096,6 +6096,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "HwQNN471rE9yZPGRkA8GGZp7P8oDci8SD2nxwmVjb6Xt"
+    },
+    "MBcHpJ6HUkgVfWeJgUiryMBzgHLv2rEsqmMvA7qpump": {
+      "t": "2026-12-30T03:11Z",
+      "symbol": "UGR",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "Dr4SV2shW6o4NW7HHEPXzTQ4yWQPxgBTAihTguF5gJCs"
     }
   }
 }
