@@ -6229,6 +6229,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x1fa2cbbbb823a702a3622629bf297b75edbbf10f"
+    },
+    "eth:0x761d38e5ddf6ccf6cf7c55759d5210750b5d60f3": {
+      "t": "2026-12-30T23:11Z",
+      "symbol": "ELON",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x7b73644935b8e68019ac6356c40661e1bc315860"
     }
   }
 }
