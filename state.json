@@ -6110,6 +6110,13 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0x1a75970ccb9c7e2937c4ba0334bef56f757a79180cb01e5707d2a4693e463c68"
+    },
+    "gwcF9YUA8MUvAko2kP3wUp86emisNjgAkYGquwapump": {
+      "t": "2026-12-30T04:56Z",
+      "symbol": "UGR",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "EbNBBvuJLsV6g7rr5uKhd3Ddsr3wzzZS5HVf8zfmbmZQ"
     }
   }
 }
