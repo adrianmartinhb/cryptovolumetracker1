@@ -6166,6 +6166,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0xdaa3fe7b6b8aba32844d4f73450d6c65922519535f18a6e19fb93be0f3945c90"
+    },
+    "eth:0xc1f33e0cf7e40a67375007104b929e49a581bafe": {
+      "t": "2026-12-30T11:11Z",
+      "symbol": "SPOT",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x898adc9aa0c23dce3fed6456c34dbe2b57784325"
     }
   }
 }
