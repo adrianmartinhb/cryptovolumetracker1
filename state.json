@@ -6180,6 +6180,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "7yMhxapzceFUo24KNgP77mGj1crdAv8ayYfqGvB5skZf"
+    },
+    "7GCihgDB8fe6KNjn2MYtkzZcRjQy3t9GHdC8uHYmW2hr": {
+      "t": "2026-12-30T13:11Z",
+      "symbol": "POPCAT",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "FRhB8L7Y9Qq41qZXYLtC2nw8An1RJfLLxRF2x9RwLLMo"
     }
   }
 }
