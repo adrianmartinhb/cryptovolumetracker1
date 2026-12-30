@@ -6145,6 +6145,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x8ccb4544b3030dacf3d4d71c658f04e8688e25b1"
+    },
+    "4DQuaTikwvKPQVm6rnsAz6WuccXS6tLgdhsyNguupump": {
+      "t": "2026-12-30T09:26Z",
+      "symbol": "FIDEL",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "Yrbx4c9HthD3BaLkdLwoFu8UdG12jjKgQX79E5FkP79"
     }
   }
 }
