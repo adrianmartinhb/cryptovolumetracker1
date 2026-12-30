@@ -6075,6 +6075,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x21a5393a0e8971286716bf6c6fa2ec0311a64ca3"
+    },
+    "bsc:0xd3675761249463eecd666990a064e253f125916a": {
+      "t": "2026-12-30T01:00Z",
+      "symbol": "\u5584\u7ef5\u7ef5",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0xd86426bb0f93f06c5c9e64d0343cdc49704a7b68"
     }
   }
 }
