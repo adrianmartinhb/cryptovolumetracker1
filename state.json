@@ -6089,6 +6089,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x3dca077eb687df96cc987da0035c8fad89ae716c"
+    },
+    "zPZeroW6crdUm26yDqf2VF5A2L3RJWhqTvBVGKQpump": {
+      "t": "2026-12-30T02:42Z",
+      "symbol": "TINA",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "HwQNN471rE9yZPGRkA8GGZp7P8oDci8SD2nxwmVjb6Xt"
     }
   }
 }
