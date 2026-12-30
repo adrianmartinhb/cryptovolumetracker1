@@ -6215,6 +6215,20 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "Fex8CSkNXfaxAPRqQARKGchYAMVfwDg28sfmBXXGkNGX"
+    },
+    "euro5sNHrZC2wu2RoLvy6xxoVMc3Qnd1vjxoWf4MftA": {
+      "t": "2026-12-30T22:54Z",
+      "symbol": "EUROP",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "FzG7qARL4Xnu7s55Jk7J3XJwP6NDCmttNEq62h4nYmLd"
+    },
+    "bsc:0x4d2d32d8652058bf98c772953e1df5c5c85d9f45": {
+      "t": "2026-12-30T22:54Z",
+      "symbol": "DAO",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x1fa2cbbbb823a702a3622629bf297b75edbbf10f"
     }
   }
 }
