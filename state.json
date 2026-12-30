@@ -6173,6 +6173,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x898adc9aa0c23dce3fed6456c34dbe2b57784325"
+    },
+    "463SK47VkB7uE7XenTHKiVcMtxRsfNE2X4Q9wByaURVA": {
+      "t": "2026-12-30T11:41Z",
+      "symbol": "TSUKI",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "7yMhxapzceFUo24KNgP77mGj1crdAv8ayYfqGvB5skZf"
     }
   }
 }
