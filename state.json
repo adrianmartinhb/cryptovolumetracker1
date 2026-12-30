@@ -6187,6 +6187,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "FRhB8L7Y9Qq41qZXYLtC2nw8An1RJfLLxRF2x9RwLLMo"
+    },
+    "4rHDzksmiLC7Lr9T1uxim9bmFHz7d5Y4wNMWe67zpump": {
+      "t": "2026-12-30T13:26Z",
+      "symbol": "mimbo",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "GFWECnVYVhPfZhF5yEvPDPJ18UzKdXxVUqhugBv3ig3D"
     }
   }
 }
