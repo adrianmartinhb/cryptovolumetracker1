@@ -6103,6 +6103,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "Dr4SV2shW6o4NW7HHEPXzTQ4yWQPxgBTAihTguF5gJCs"
+    },
+    "robinhood:0x6e4af7bdf16e434feb884567d94f581c7204bb36": {
+      "t": "2026-12-30T04:26Z",
+      "symbol": "WRAT",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x1a75970ccb9c7e2937c4ba0334bef56f757a79180cb01e5707d2a4693e463c68"
     }
   }
 }
