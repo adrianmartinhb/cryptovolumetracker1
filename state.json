@@ -6138,6 +6138,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x6ec31af1bb9a72aacec12e4ded508861b05f4503"
+    },
+    "bsc:0x4b0f1812e5df2a09796481ff14017e6005508003": {
+      "t": "2026-12-30T09:11Z",
+      "symbol": "TWT",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x8ccb4544b3030dacf3d4d71c658f04e8688e25b1"
     }
   }
 }
