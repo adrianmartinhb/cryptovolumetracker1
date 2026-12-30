@@ -6201,6 +6201,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "5oKPr4jaMPmbXpojYAi4BEuAd8D8joxV8FQkwxUKuLqJ"
+    },
+    "bsc:0xaaa9214f675316182eaa21c85f0ca99160cc3aaa": {
+      "t": "2026-12-30T18:56Z",
+      "symbol": "QANX",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x21597370c2b598c4e781bb7368fddeaaabb38789"
     }
   }
 }
