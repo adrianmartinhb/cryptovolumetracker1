@@ -6208,6 +6208,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x21597370c2b598c4e781bb7368fddeaaabb38789"
+    },
+    "9Pfync3ejPC9eHqVzq3nYQJAhyhjqpnB9UsaSfLxpump": {
+      "t": "2026-12-30T22:26Z",
+      "symbol": "KET",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "Fex8CSkNXfaxAPRqQARKGchYAMVfwDg28sfmBXXGkNGX"
     }
   }
 }
