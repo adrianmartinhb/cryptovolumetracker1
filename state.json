@@ -6320,6 +6320,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x8e4318e2cb1ae291254b187001a59a1f8ac78cef"
+    },
+    "rVmKGZHXkAcscFKp3EKe6ehDsn9uNmbeE9EtgHspump": {
+      "t": "2026-12-31T12:11Z",
+      "symbol": "P27",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "4YVVfuzJhdR5jGKvsgC8UFGotUwbD2kGPAQBfCVdDmB5"
     }
   }
 }
