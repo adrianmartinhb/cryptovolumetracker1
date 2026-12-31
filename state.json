@@ -6425,6 +6425,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x14ca9d552ed2cf0d5dfd1f89bc6793a464e2ed16"
+    },
+    "5H4voZhzySsVvwVYDAKku8MZGuYBC7cXaBKDPW4YHWW1": {
+      "t": "2026-12-31T21:57Z",
+      "symbol": "VGBP",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "3ezjynGVQww9wpLnT6n6rjYKHeT9TgBaND2LY5fUp64w"
     }
   }
 }
