@@ -6278,6 +6278,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "9n3dSLrERZQp95dHXywft7xV8D8xnGFLaUHtEhQVaXaC"
+    },
+    "CzLTZppPdZtTjyq3WGpHLstoc3GLhu7zH5Zg6xUa6Gv5": {
+      "t": "2026-12-31T03:11Z",
+      "symbol": "COPX",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "6QdEtPQNqqoY3vG5kqSYESK6taaBy4yFGmejDUJYTavF"
     }
   }
 }
