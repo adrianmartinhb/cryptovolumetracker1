@@ -6348,6 +6348,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0xd3609e5589741265640836d8f90bb5af165fe5b4"
+    },
+    "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump": {
+      "t": "2026-12-31T15:26Z",
+      "symbol": "FIONA",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB"
     }
   }
 }
