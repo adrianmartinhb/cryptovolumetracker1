@@ -6404,6 +6404,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "2AhqmQeALGSUQfWyN3LKk9ByLzJzKhDyLS47AnxrMAkw"
+    },
+    "bsc:0x4f0ed1f48beaa4797a62202a21804cadc2170d6b": {
+      "t": "2026-12-31T20:43Z",
+      "symbol": "SHOPINX",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x3079ae2e87dc2e0c75c9b98d65bc622ad10f326c"
     }
   }
 }
