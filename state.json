@@ -6313,6 +6313,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x0f434b57589599d28555b4ce8ca0332d62b9db0a"
+    },
+    "eth:0xb58e61c3098d85632df34eecfb899a1ed80921cb": {
+      "t": "2026-12-31T08:56Z",
+      "symbol": "ZCHF",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x8e4318e2cb1ae291254b187001a59a1f8ac78cef"
     }
   }
 }
