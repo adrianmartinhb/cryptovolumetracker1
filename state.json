@@ -6257,6 +6257,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x000ba527862e5b82cff0f7c66b646af023274aa1"
+    },
+    "kYviW4zcJdkZ4ChbCurxr1aZPKCtSgWwLgqceqjpump": {
+      "t": "2026-12-31T01:41Z",
+      "symbol": "AINN",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "8hQmHW8rAgQ9DfkQGJVr7qTr9WgAUG5MazYw3963phL8"
     }
   }
 }
