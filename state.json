@@ -6306,6 +6306,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "DWWGLXadcrAQ819QXN3DpY8xc3wwjFqM9hdAMo3Qvf4p"
+    },
+    "bsc:0x94043565e59e9fbdd1ddde79939b6718d1917777": {
+      "t": "2026-12-31T08:41Z",
+      "symbol": "ODK",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x0f434b57589599d28555b4ce8ca0332d62b9db0a"
     }
   }
 }
