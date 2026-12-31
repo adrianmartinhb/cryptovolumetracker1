@@ -6334,6 +6334,20 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "71GvfE8hk84paYq1syyxs9rkQcQ1FtZCk8jLw7hZcYiw"
+    },
+    "bsc:0x72eff1574f9042adaea5a9832a182735fcd97777": {
+      "t": "2026-12-31T13:13Z",
+      "symbol": "\u5e78\u8fd0\u7f8a",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0xa1980bb0413ffbccfc0ac74c512f2cef5c1c570a"
+    },
+    "eth:0x846e57af29fd21391919318a044191b8725822c2": {
+      "t": "2026-12-31T13:13Z",
+      "symbol": "ETHARDIO",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xd3609e5589741265640836d8f90bb5af165fe5b4"
     }
   }
 }
