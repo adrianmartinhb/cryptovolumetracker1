@@ -6327,6 +6327,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "4YVVfuzJhdR5jGKvsgC8UFGotUwbD2kGPAQBfCVdDmB5"
+    },
+    "8fFuArcnhVPFcqF5tZkh3rMvfZwMbwQsj54xRFA1pump": {
+      "t": "2026-12-31T12:56Z",
+      "symbol": "SATP",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "71GvfE8hk84paYq1syyxs9rkQcQ1FtZCk8jLw7hZcYiw"
     }
   }
 }
