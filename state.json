@@ -6285,6 +6285,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "6QdEtPQNqqoY3vG5kqSYESK6taaBy4yFGmejDUJYTavF"
+    },
+    "robinhood:0x5317c0d077d2eeb639448939b930d49c4984b63b": {
+      "t": "2026-12-31T03:26Z",
+      "symbol": "COPPERINU",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0xcd51086ef5c5426d3f412020749161035b5b4291dcf4fba30ef74b56e0b8addd"
     }
   }
 }
