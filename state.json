@@ -6376,6 +6376,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x92247860a03f48d5c6425c7ca35cdcfcb1013aa1"
+    },
+    "eth:0x228bec415ade4b61d7caf0adf8c91eac587ba369": {
+      "t": "2026-12-31T17:41Z",
+      "symbol": "TRIA",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xf31c54cb6f15a5a807dc33d9dacc2471303d182e"
     }
   }
 }
