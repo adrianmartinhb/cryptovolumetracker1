@@ -6586,6 +6586,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "91axdGmMoqQQg2MPUXKxT3bdqX4p2RMLXqZSQgXn2JpM"
+    },
+    "7bK4jRMa3aY85wJMQEQqWsmY9mmrRT32AFWZ23cBpump": {
+      "t": "2027-01-01T19:41Z",
+      "symbol": "TinyWorld",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "HXFDxwervt35vNJq91y57P8vzfpocK3Qm8dC8kmBLwiH"
     }
   }
 }
