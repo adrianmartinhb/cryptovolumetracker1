@@ -6544,6 +6544,13 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0x1f28c0c3938fd48947bdb02c43377534ef0a3ffb23945e68052bcaaec1d2e676"
+    },
+    "7M4JXANsFVBB7MwF3BGE13Fr86k1nTAb2oKZvTDBSXaC": {
+      "t": "2027-01-01T16:11Z",
+      "symbol": "ZAZU",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "AqJcMaDt5GKxqnL9VRMLW5JsXePCvGSnbpg3ZB9Zvyf"
     }
   }
 }
