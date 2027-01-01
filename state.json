@@ -6516,6 +6516,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0xd31d41dffa3589bb0c0183e46a1eed983a5e5978"
+    },
+    "bsc:0x5845684b49aef79a5c0f887f50401c247dca7ac6": {
+      "t": "2027-01-01T13:26Z",
+      "symbol": "CYC",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0xcb3f6c0431c03b69905c300d8ff1da516ae4d5e7"
     }
   }
 }
