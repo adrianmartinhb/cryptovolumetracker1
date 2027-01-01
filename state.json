@@ -6467,6 +6467,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "F42tZnKPavq1VUcrL6ymhc6YqVpt84fWwgzbNTv2wb3W"
+    },
+    "63LfDmNb3MQ8mw9MtZ2To9bEA2M71kZUUGq5tiJxcqj9": {
+      "t": "2027-01-01T02:56Z",
+      "symbol": "GIGA",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "4xxM4cdb6MEsCxM52xvYqkNbzvdeWWsPDZrBcTqVGUar"
     }
   }
 }
