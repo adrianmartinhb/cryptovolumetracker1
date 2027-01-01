@@ -6481,6 +6481,20 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x1dfeda122c3a2affe6fb1363c6c66fd1fbaa92f1"
+    },
+    "EbPduxQhFfsmNDJcay3AZqxEUycR3hmNsmRAED279oku": {
+      "t": "2027-01-01T08:26Z",
+      "symbol": "QUANT",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "3keqDqFRHRKnwYS541QHjpsTK5ZYio8B6AhMrgxgzwY8"
+    },
+    "eth:0xa6c0c097741d55ecd9a3a7def3a8253fd022ceb9": {
+      "t": "2027-01-01T08:26Z",
+      "symbol": "AVA",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x41e570fc65d0f9efe89a6145306e2ba7b8a0fa6b"
     }
   }
 }
