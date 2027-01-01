@@ -6495,6 +6495,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x41e570fc65d0f9efe89a6145306e2ba7b8a0fa6b"
+    },
+    "bsc:0xeb2b7d5691878627eff20492ca7c9a71228d931d": {
+      "t": "2027-01-01T09:56Z",
+      "symbol": "CREPE",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x7d90deedb9f15c1f8fdaccc3b6bc52dc208e9c9a"
     }
   }
 }
