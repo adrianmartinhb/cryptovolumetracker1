@@ -6565,6 +6565,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "6ExKfWXEwpMeFuzdqx8QHrBoHKxQ8Kp1MGHpLQuWrQX7"
+    },
+    "ED5nyyWEzpPPiWimP8vYm7sD7TD3LAt3Q3gRTWHzPJBY": {
+      "t": "2027-01-01T17:26Z",
+      "symbol": "MOODENG",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "22WrmyTj8x2TRVQen3fxxi2r4Rn6JDHWoMTpsSmn8RUd"
     }
   }
 }
