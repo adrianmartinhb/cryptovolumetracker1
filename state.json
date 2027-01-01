@@ -6502,6 +6502,20 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x7d90deedb9f15c1f8fdaccc3b6bc52dc208e9c9a"
+    },
+    "bsc:0x0df0587216a4a1bb7d5082fdc491d93d2dd4b413": {
+      "t": "2027-01-01T10:56Z",
+      "symbol": "Cheems",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x38231d4ef9d33ebea944c75a21301ff6986499c3"
+    },
+    "eth:0xbe0ed4138121ecfc5c0e56b40517da27e6c5226b": {
+      "t": "2027-01-01T10:56Z",
+      "symbol": "ATH",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0xd31d41dffa3589bb0c0183e46a1eed983a5e5978"
     }
   }
 }
