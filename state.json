@@ -6607,6 +6607,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x0196d365448c076bec48dbf99a5575c1f081ae89a23de1fdaee1d5934c0b9699"
+    },
+    "5C2PmN3aHgiXLysmsWafgQGiy3znLHt1MtAKvgjzpump": {
+      "t": "2027-01-01T22:11Z",
+      "symbol": "$LEANBOY",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "Bsxm5NEDzdFV3cdpv9Ak59Fzx2C1SSKf87R4gkx5c1Ja"
     }
   }
 }
