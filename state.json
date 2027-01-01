@@ -6579,6 +6579,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "7rUgqyTLN3aQtr9EMnFKFGsXkyS2yZgXn76LxhWFU33H"
+    },
+    "hntyVP6YFm1Hg25TN9WGLqM12b8TQmcknKrdu1oxWux": {
+      "t": "2027-01-01T18:56Z",
+      "symbol": "HNT",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "91axdGmMoqQQg2MPUXKxT3bdqX4p2RMLXqZSQgXn2JpM"
     }
   }
 }
