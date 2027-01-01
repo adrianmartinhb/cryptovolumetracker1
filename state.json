@@ -6593,6 +6593,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "HXFDxwervt35vNJq91y57P8vzfpocK3Qm8dC8kmBLwiH"
+    },
+    "bsc:0x4798c11c7108a51ccbb31547fa71f629e2456489": {
+      "t": "2027-01-01T19:57Z",
+      "symbol": "BAAAAA",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x3c2ed2479edf8fc15fb4cfc8fdf3f6db83812e05"
     }
   }
 }
