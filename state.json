@@ -6523,6 +6523,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0xcb3f6c0431c03b69905c300d8ff1da516ae4d5e7"
+    },
+    "Ge87EtsjwRQbHaqQmKRno69RFTwh9bfSsm99XNxTpump": {
+      "t": "2027-01-01T14:26Z",
+      "symbol": "Jimothy",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "5PGhKctym6odbHGo2tKMST2AjmJsb2uZBQrKkn4ZuFT5"
     }
   }
 }
