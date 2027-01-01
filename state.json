@@ -6600,6 +6600,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x3c2ed2479edf8fc15fb4cfc8fdf3f6db83812e05"
+    },
+    "eth:0xb30fe1cf884b48a22a50d22a9282004f2c5e9406": {
+      "t": "2027-01-01T21:51Z",
+      "symbol": "GROVE",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x0196d365448c076bec48dbf99a5575c1f081ae89a23de1fdaee1d5934c0b9699"
     }
   }
 }
