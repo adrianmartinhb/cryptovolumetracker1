@@ -6684,6 +6684,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0x219cf5fc877f3dc7e5105496249797ed34cdfb4b"
+    },
+    "4ZzxVoNQDVwLAGBiQ74HDS6bWtJAdfQXwAJ2Lqkrpump": {
+      "t": "2027-01-02T12:41Z",
+      "symbol": "CINDERWAKE",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "9aAUAfZfJnBC7GRd4E4KHpuMxFLaxqYNnJ7zeGs7qgpF"
     }
   }
 }
