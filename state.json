@@ -6670,6 +6670,20 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "2tAzKnL58y3oanjkJuEQuHpS8X4GdAYB2eFejcqkDwSu"
+    },
+    "71Jvq4Epe2FCJ7JFSF7jLXdNk1Wy4Bhqd9iL6bEFELvg": {
+      "t": "2027-01-02T09:26Z",
+      "symbol": "GOR",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "H66r4cb3LrvEZowN6eJZxMVbjrzxmRzPRT7Z6aMEXunb"
+    },
+    "bsc:0x8c321c2e323bc26c01df0dc62311482a1256fdf5": {
+      "t": "2027-01-02T09:26Z",
+      "symbol": "ZENT",
+      "chain": "bsc",
+      "trigger": "surge",
+      "pool": "0x219cf5fc877f3dc7e5105496249797ed34cdfb4b"
     }
   }
 }
