@@ -6691,6 +6691,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "9aAUAfZfJnBC7GRd4E4KHpuMxFLaxqYNnJ7zeGs7qgpF"
+    },
+    "A6oPdSiPfooesLHUaf6q5dc6Zssri7nFoGhNrYL2pump": {
+      "t": "2027-01-02T13:12Z",
+      "symbol": "DIABLO",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "6J5kchnaKiLM8b7ZQe8HZ71io2jG3XTzFC7ZP3YUrxYm"
     }
   }
 }
