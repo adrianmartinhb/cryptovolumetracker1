@@ -6719,6 +6719,13 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0x268662ec5b898b0f30facb3d05ab183429c69a6bf26921d5b78bc54e1f54b54c"
+    },
+    "3uNM6kPk8QKut216se7wpJJ5gVhjycuJtgE5gCjjpump": {
+      "t": "2027-01-02T14:26Z",
+      "symbol": "GROKBOY",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "4qp48KpL1gPHHjwMSnJD9BiE8Ar4HWWxKRkW1gPkJXu9"
     }
   }
 }
