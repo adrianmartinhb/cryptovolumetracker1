@@ -6635,6 +6635,13 @@
       "chain": "eth",
       "trigger": "surge",
       "pool": "0x2af41d838763e3c5cad6adc111af9c5da19b9afa"
+    },
+    "robinhood:0x117cc2133c37b721f49de2a7a74833232b3b4c0c": {
+      "t": "2027-01-02T00:41Z",
+      "symbol": "SPY",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x43343e5881c9382bbdc7b8fb44e837d7a6c254ad"
     }
   }
 }
