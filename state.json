@@ -6663,6 +6663,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "CeaZcxBNLpJWtxzt58qQmfMBtJY8pQLvursXTJYGQpbN"
+    },
+    "8sxXWBdybdDgbT34Pea2Rj2L6vtvJUPkNEdgdNZopump": {
+      "t": "2027-01-02T04:26Z",
+      "symbol": "CREATE",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "2tAzKnL58y3oanjkJuEQuHpS8X4GdAYB2eFejcqkDwSu"
     }
   }
 }
