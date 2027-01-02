@@ -6698,6 +6698,20 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "6J5kchnaKiLM8b7ZQe8HZ71io2jG3XTzFC7ZP3YUrxYm"
+    },
+    "eth:0x067def80d66fb69c276e53b641f37ff7525162f6": {
+      "t": "2027-01-02T13:26Z",
+      "symbol": "oGPU",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x3415e25b637686bbece1d0f798934772101486f6"
+    },
+    "robinhood:0xd7321801caae694090694ff55a9323139f043b88": {
+      "t": "2027-01-02T13:26Z",
+      "symbol": "JUGGERNAUT",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x588b0785f50063260003b7790c42f1ef74902746"
     }
   }
 }
