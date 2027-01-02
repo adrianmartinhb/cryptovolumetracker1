@@ -6712,6 +6712,13 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0x588b0785f50063260003b7790c42f1ef74902746"
+    },
+    "robinhood:0x211e89b908c1bbf46f1d340f5361a78900999797": {
+      "t": "2027-01-02T13:56Z",
+      "symbol": "NEMOTRON",
+      "chain": "robinhood",
+      "trigger": "surge",
+      "pool": "0x268662ec5b898b0f30facb3d05ab183429c69a6bf26921d5b78bc54e1f54b54c"
     }
   }
 }
