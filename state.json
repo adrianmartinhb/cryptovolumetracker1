@@ -6628,6 +6628,13 @@
       "chain": "bsc",
       "trigger": "surge",
       "pool": "0xb4bd7ec1df39806df478d0ce540580a118671eea"
+    },
+    "eth:0x48c3399719b582dd63eb5aadf12a40b4c3f52fa2": {
+      "t": "2027-01-02T00:11Z",
+      "symbol": "SWISE",
+      "chain": "eth",
+      "trigger": "surge",
+      "pool": "0x2af41d838763e3c5cad6adc111af9c5da19b9afa"
     }
   }
 }
