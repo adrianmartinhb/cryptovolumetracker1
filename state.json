@@ -6656,6 +6656,13 @@
       "chain": "solana",
       "trigger": "surge",
       "pool": "7X4obx1BtkQKYyB26hvNetQF13xp2QMTyJ62KTwS9E4i"
+    },
+    "cbbtcf3aa214zXHbiAZQwf4122FBYbraNdFqgw4iMij": {
+      "t": "2027-01-02T03:26Z",
+      "symbol": "cbBTC",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "CeaZcxBNLpJWtxzt58qQmfMBtJY8pQLvursXTJYGQpbN"
     }
   }
 }
