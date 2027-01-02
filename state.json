@@ -6642,6 +6642,13 @@
       "chain": "robinhood",
       "trigger": "surge",
       "pool": "0x43343e5881c9382bbdc7b8fb44e837d7a6c254ad"
+    },
+    "4QsNTBKwHgyYUUHq9tDzk1CCVu7y5hK7z3GE9R36pump": {
+      "t": "2027-01-02T02:26Z",
+      "symbol": "nub",
+      "chain": "solana",
+      "trigger": "surge",
+      "pool": "BMh3pFZw5M4PvQvENd9yRQFKePjjUM2zTtKrKTvXMYSt"
     }
   }
 }
